@@ -1,0 +1,6 @@
+{% extends 'panel/base.html' %}{% block titulo %}Ingresar{% endblock %}{% block contenido %}
+<div class="caja" style="max-width:380px;margin:40px auto"><h1>Frutika · Panel de calidad</h1>
+<form method="post">{% csrf_token %}{% if form.errors %}<div class="msg error">Usuario o contraseña incorrectos.</div>{% endif %}
+<p><input name="username" placeholder="Usuario" autofocus style="width:100%"></p><p><input name="password" type="password" placeholder="Contraseña" style="width:100%"></p>
+<button style="width:100%">Ingresar</button></form>
+<p><small>La aplicación de terreno para tablets está en <a href="/app/">/app/</a>.</small></p></div>{% endblock %}

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frutika · Prueba de almacenamiento</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#2E5C8A">
+<style>
+  :root { --azul:#2E5C8A; --verde:#1f7a3a; --rojo:#b3261e; --gris:#5b6470; --fondo:#f4f6f8; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--fondo); color:#1c2430; }
+  header { background:var(--azul); color:#fff; padding:14px 16px; }
+  header h1 { margin:0; font-size:1.15rem; }
+  header p { margin:4px 0 0; font-size:.85rem; opacity:.9; }
+  main { padding:16px; max-width:720px; margin:0 auto; }
+  section { background:#fff; border-radius:10px; padding:14px; margin-bottom:14px; box-shadow:0 1px 2px rgba(0,0,0,.08); }
+  h2 { font-size:1rem; margin:0 0 8px; }
+  button { font-size:1rem; padding:12px 14px; border-radius:8px; border:0; background:var(--azul); color:#fff; width:100%; margin:6px 0; }
+  button.sec { background:#e4e9ef; color:#1c2430; }
+  label { display:flex; gap:8px; align-items:center; margin:8px 0; }
+  table { width:100%; border-collapse:collapse; font-size:.9rem; }
+  td { padding:5px 4px; border-bottom:1px solid #eceff3; vertical-align:top; }
+  td:first-child { color:var(--gris); width:45%; }
+  .ok { color:var(--verde); font-weight:600; }
+  .mal { color:var(--rojo); font-weight:600; }
+  ol { padding-left:20px; margin:6px 0; } li { margin:4px 0; }
+  pre { white-space:pre-wrap; background:#f0f2f5; padding:10px; border-radius:8px; font-size:.78rem; max-height:260px; overflow:auto; }
+  .grande { font-size:1.4rem; font-weight:700; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Frutika · Prueba de almacenamiento persistente</h1>
+  <p>Prueba 3.4 / PR-01 / KPI-02: ¿los registros sobreviven al cierre y al reinicio sin red?</p>
+</header>
+<main>
+  <section>
+    <h2>Dispositivo y navegador</h2>
+    <table id="tablaDisp"></table>
+  </section>
+
+  <section>
+    <h2>Pasos</h2>
+    <ol>
+      <li>Con internet, abre esta página y <b>instálala</b> (menú del navegador › “Agregar a la pantalla de inicio” o “Instalar app”).</li>
+      <li>Abre la app instalada y pulsa <b>1. Pedir almacenamiento persistente</b>.</li>
+      <li>Activa el <b>modo avión</b>.</li>
+      <li>Pulsa <b>2. Guardar 60 registros</b> (marca “con fotos” para probar también el espacio).</li>
+      <li>Cierra la app desde el selector de apps y <b>reinicia el teléfono</b>.</li>
+      <li>Con el modo avión aún activo, abre la app y pulsa <b>3. Verificar registros</b>.</li>
+      <li>Haz una captura de pantalla del resultado y pulsa <b>Copiar resultado</b>.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Prueba</h2>
+    <button id="btnPersist">1. Pedir almacenamiento persistente</button>
+    <label><input type="checkbox" id="chkFotos"> Con fotos simuladas de 300 KB por registro (≈18 MB)</label>
+    <button id="btnGuardar">2. Guardar 60 registros</button>
+    <button id="btnVerificar">3. Verificar registros</button>
+    <div id="resultado" class="grande"></div>
+    <button class="sec" id="btnCopiar">Copiar resultado</button>
+    <button class="sec" id="btnBorrar">Borrar datos de la prueba</button>
+  </section>
+
+  <section>
+    <h2>Historial de esta prueba</h2>
+    <pre id="log">Sin eventos.</pre>
+  </section>
+</main>
+<script>
+const DB = 'frutika-prueba', N = 60;
+const $ = (id) => document.getElementById(id);
+let ultimo = null;
+
+function abrir() {
+  return new Promise((ok, mal) => {
+    const r = indexedDB.open(DB, 1);
+    r.onupgradeneeded = () => {
+      const db = r.result;
+      db.createObjectStore('registros', { keyPath: 'id' });
+      db.createObjectStore('eventos', { keyPath: 'n', autoIncrement: true });
+    };
+    r.onsuccess = () => ok(r.result);
+    r.onerror = () => mal(r.error);
+  });
+}
+function tx(db, store, modo, fn) {
+  return new Promise((ok, mal) => {
+    const t = db.transaction(store, modo);
+    const res = fn(t.objectStore(store));
+    t.oncomplete = () => ok(res && res.result !== undefined ? res.result : undefined);
+    t.onerror = () => mal(t.error);
+    t.onabort = () => mal(t.error);
+  });
+}
+async function sha256(texto) {
+  const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(texto));
+  return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
+}
+async function evento(tipo, datos) {
+  const db = await abrir();
+  const e = { tipo, fecha: new Date().toISOString(), online: navigator.onLine, ...datos };
+  await tx(db, 'eventos', 'readwrite', s => s.add(e));
+  await mostrarLog();
+  return e;
+}
+async function mostrarLog() {
+  const db = await abrir();
+  const ev = await tx(db, 'eventos', 'readonly', s => s.getAll());
+  $('log').textContent = ev.length ? ev.map(e => JSON.stringify(e)).join('\n') : 'Sin eventos.';
+}
+async function infoDispositivo() {
+  const filas = [];
+  const ua = navigator.userAgent;
+  filas.push(['Agente de usuario', ua]);
+  if (navigator.userAgentData) {
+    try {
+      const h = await navigator.userAgentData.getHighEntropyValues(['platformVersion', 'model', 'fullVersionList']);
+      filas.push(['Sistema', `${navigator.userAgentData.platform} ${h.platformVersion || ''}`]);
+      if (h.model) filas.push(['Modelo', h.model]);
+      const nav = (h.fullVersionList || []).filter(b => !/Not/.test(b.brand)).map(b => `${b.brand} ${b.version}`).join(', ');
+      if (nav) filas.push(['Navegador', nav]);
+    } catch (e) {}
+  }
+  const instalada = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  filas.push(['Abierta como app instalada', instalada ? 'Sí' : 'No']);
+  filas.push(['Conexión', navigator.onLine ? 'En línea' : 'Sin conexión']);
+  filas.push(['Contexto seguro (HTTPS)', isSecureContext ? 'Sí' : 'No']);
+  if (navigator.storage && navigator.storage.persisted) {
+    filas.push(['Almacenamiento persistente', (await navigator.storage.persisted()) ? 'Concedido' : 'No concedido']);
+  } else filas.push(['Almacenamiento persistente', 'API no disponible']);
+  if (navigator.storage && navigator.storage.estimate) {
+    const e = await navigator.storage.estimate();
+    filas.push(['Uso / cuota', `${(e.usage / 1048576).toFixed(1)} MB / ${(e.quota / 1048576).toFixed(0)} MB`]);
+  }
+  filas.push(['Service worker', navigator.serviceWorker && navigator.serviceWorker.controller ? 'Activo (carga sin red)' : 'Aún no controla la página']);
+  $('tablaDisp').innerHTML = filas.map(([a, b]) => `<tr><td>${a}</td><td>${b}</td></tr>`).join('');
+  return Object.fromEntries(filas);
+}
+
+$('btnPersist').onclick = async () => {
+  if (!navigator.storage || !navigator.storage.persist) { await evento('persist', { resultado: 'API no disponible' }); return; }
+  const r = await navigator.storage.persist();
+  await evento('persist', { concedido: r });
+  $('resultado').innerHTML = r ? '<span class="ok">Persistencia concedida</span>' : '<span class="mal">Persistencia NO concedida</span>';
+  infoDispositivo();
+};
+
+$('btnGuardar').onclick = async () => {
+  const conFotos = $('chkFotos').checked;
+  const db = await abrir();
+  const corrida = crypto.randomUUID();
+  const t0 = performance.now();
+  for (let i = 1; i <= N; i++) {
+    const datos = {
+      lote: 'L-' + String(1000 + i), variedad: 'Legacy', muestra_g: 1000,
+      temperatura_c: +(10 + Math.random() * 10).toFixed(1), brix: +(10 + Math.random() * 5).toFixed(1),
+      firmeza: +(60 + Math.random() * 30).toFixed(1), relleno: 'x'.repeat(1800)
+    };
+    const texto = JSON.stringify(datos);
+    const reg = { id: crypto.randomUUID(), corrida, n: i, creado: new Date().toISOString(), texto, hash: await sha256(texto) };
+    if (conFotos) {
+      const bytes = new Uint8Array(300 * 1024); crypto.getRandomValues(bytes.subarray(0, 65536));
+      reg.foto = new Blob([bytes], { type: 'image/jpeg' });
+    }
+    await tx(db, 'registros', 'readwrite', s => s.put(reg));
+  }
+  const ms = Math.round(performance.now() - t0);
+  await evento('guardar', { corrida, registros: N, con_fotos: conFotos, ms });
+  $('resultado').innerHTML = `<span class="ok">${N} registros guardados</span> en ${ms} ms`;
+  infoDispositivo();
+};
+
+$('btnVerificar').onclick = async () => {
+  const db = await abrir();
+  const regs = await tx(db, 'registros', 'readonly', s => s.getAll());
+  let integros = 0, fotos = 0;
+  for (const r of regs) {
+    if (await sha256(r.texto) === r.hash) integros++;
+    if (r.foto && r.foto.size === 300 * 1024) fotos++;
+  }
+  const corridas = [...new Set(regs.map(r => r.corrida))];
+  const info = await infoDispositivo();
+  ultimo = await evento('verificar', { encontrados: regs.length, integros, fotos, esperados: N, corridas: corridas.length,
+    persistente: info['Almacenamiento persistente'], instalada: info['Abierta como app instalada'] });
+  const okk = regs.length === N && integros === N;
+  $('resultado').innerHTML = okk
+    ? `<span class="ok">${integros}/${N} registros íntegros</span>${fotos ? ` · ${fotos} fotos` : ''}`
+    : `<span class="mal">${integros}/${N} íntegros (encontrados ${regs.length})</span>`;
+};
+
+$('btnCopiar').onclick = async () => {
+  const info = await infoDispositivo();
+  const db = await abrir();
+  const ev = await tx(db, 'eventos', 'readonly', s => s.getAll());
+  const txt = JSON.stringify({ prueba: 'Frutika 3.4 almacenamiento persistente', dispositivo: info, eventos: ev }, null, 2);
+  try { await navigator.clipboard.writeText(txt); $('resultado').innerHTML = '<span class="ok">Resultado copiado</span>'; }
+  catch (e) { $('log').textContent = txt; }
+};
+
+$('btnBorrar').onclick = async () => {
+  if (!confirm('¿Borrar todos los registros y el historial de la prueba?')) return;
+  indexedDB.deleteDatabase(DB);
+  $('resultado').textContent = 'Datos borrados.'; $('log').textContent = 'Sin eventos.';
+  setTimeout(infoDispositivo, 300);
+};
+
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').then(() => setTimeout(infoDispositivo, 800));
+window.addEventListener('online', infoDispositivo); window.addEventListener('offline', infoDispositivo);
+infoDispositivo(); mostrarLog();
+</script>
+</body>
+</html>

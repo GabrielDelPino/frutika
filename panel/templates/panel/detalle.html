@@ -1,0 +1,19 @@
+{% extends 'panel/base.html' %}{% block titulo %}Inspección{% endblock %}{% block contenido %}
+<h1>Inspección del lote {{ i.lote.codigo }} <span class="{{ i.resultado }}">{{ i.resultado }}</span></h1>
+<div class="grid2"><div class="caja"><dl>
+<dt>Productor</dt><dd>{{ i.lote.productor|default:"—" }} {% if i.lote.csg %}(CSG {{ i.lote.csg }}){% endif %}</dd><dt>Guía de despacho</dt><dd>{{ i.lote.guia_despacho|default:"—" }}</dd>
+<dt>Variedad</dt><dd>{{ i.lote.variedad }}</dd><dt>Destino</dt><dd>{{ i.mercado|default:"—" }}</dd>
+<dt>Registrada</dt><dd>{{ i.registrada_en|date:"d-m-Y H:i:s" }} en {{ i.dispositivo|default:"—" }}</dd><dt>Operario</dt><dd>{{ i.operario }}</dd>
+<dt>Muestra</dt><dd>{{ i.muestra_g }} g</dd><dt>Temperatura</dt><dd>{{ i.temperatura_c|default:"—" }} °C</dd><dt>Brix</dt><dd>{{ i.brix|default:"—" }}</dd>
+<dt>Firmeza</dt><dd>{{ i.firmeza|default:"—" }}</dd><dt>Peso promedio</dt><dd>{{ i.peso_fruto_g|default:"—" }} g</dd><dt>Calibre</dt><dd>{{ i.calibre_mm|default:"—" }} mm</dd><dt>Bloom</dt><dd>{{ i.bloom_pct|default:"—" }} %</dd>
+<dt>Sin daño</dt><dd>{{ i.sin_dano_pct }} %</dd><dt>Calidad</dt><dd>{{ i.defectos_calidad_pct }} %</dd><dt>Condición</dt><dd>{{ i.defectos_condicion_pct }} %</dd>
+<dt>Observaciones</dt><dd>{{ i.observaciones|default:"—" }}</dd><dt>Versión</dt><dd>{{ i.version_actual }}</dd></dl>
+{% if puede_corregir %}<p><a class="boton" href="{% url 'corregir' i.pk %}">Corregir con motivo</a></p>{% endif %}</div>
+<div class="caja"><h2 style="margin-top:0">Alertas</h2>{% for a in i.alertas %}<div class="{% if a.tipo == 'mercado' %}mal{% else %}aviso{% endif %}">{{ a.mensaje }}</div>{% empty %}<div class="ok">Sin alertas.</div>{% endfor %}
+<h2>Defectos</h2><table><tr><th>Código</th><th>Defecto</th><th>Tipo</th><th>Gramos</th></tr>{% for d in defectos %}<tr><td>{{ d.tipo_defecto.codigo }}</td><td>{{ d.tipo_defecto.nombre }}</td><td>{{ d.tipo_defecto.get_categoria_display }}</td><td>{{ d.gramos }}</td></tr>{% empty %}<tr><td colspan="4">Sin defectos.</td></tr>{% endfor %}</table>
+<h2>Fotos</h2>{% for f in fotos %}<a href="{% url 'foto' f.pk %}"><img class="foto" src="{% url 'foto' f.pk %}" alt="Foto de la muestra"></a>{% empty %}<small>Sin fotos.</small>{% endfor %}</div></div>
+<h2>Historial de versiones</h2><table><tr><th>Versión</th><th>Fecha</th><th>Usuario</th><th>Origen</th><th>Motivo</th><th>Valores anteriores</th></tr>
+{% for v in versiones %}<tr><td>{{ v.numero }}</td><td>{{ v.creada_en|date:"d-m-Y H:i" }}</td><td>{{ v.usuario }}</td><td>{{ v.origen }}</td><td>{{ v.motivo }}</td><td><small>{{ v.datos }}</small></td></tr>{% empty %}<tr><td colspan="6">Sin correcciones.</td></tr>{% endfor %}</table>
+{% if conflictos %}<h2>Conflictos de sincronización</h2><table><tr><th>Campo</th><th>Valor en servidor</th><th>Valor recibido</th><th>Ganador</th><th>Fecha</th></tr>
+{% for c in conflictos %}<tr><td>{{ c.campo }}</td><td>{{ c.valor_servidor }}</td><td>{{ c.valor_recibido }}</td><td>{{ c.ganador }}</td><td>{{ c.creado_en|date:"d-m H:i:s" }}</td></tr>{% endfor %}</table>{% endif %}
+{% endblock %}

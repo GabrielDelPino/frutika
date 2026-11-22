@@ -1,0 +1,14 @@
+{% extends 'panel/base.html' %}{% block titulo %}Corregir{% endblock %}{% block contenido %}
+<h1>Corregir inspección del lote {{ i.lote.codigo }} (versión {{ i.version_actual }})</h1>
+<form method="post" class="caja">{% csrf_token %}<div class="grid2"><div><dl>
+<dt>Destino</dt><dd><select name="mercado_id"><option value="">—</option>{% for m in mercados %}<option value="{{ m.id }}" {% if m.id == i.mercado_id %}selected{% endif %}>{{ m }}</option>{% endfor %}</select></dd>
+<dt>Muestra (g)</dt><dd><input name="muestra_g" value="{{ i.muestra_g|default_if_none:''|stringformat:'s' }}"></dd>
+<dt>Temperatura (°C)</dt><dd><input name="temperatura_c" value="{{ i.temperatura_c|default_if_none:''|stringformat:'s' }}"></dd>
+<dt>Brix</dt><dd><input name="brix" value="{{ i.brix|default_if_none:''|stringformat:'s' }}"></dd>
+<dt>Firmeza</dt><dd><input name="firmeza" value="{{ i.firmeza|default_if_none:''|stringformat:'s' }}"></dd>
+<dt>Peso fruto (g)</dt><dd><input name="peso_fruto_g" value="{{ i.peso_fruto_g|default_if_none:''|stringformat:'s' }}"></dd>
+<dt>Calibre (mm)</dt><dd><input name="calibre_mm" value="{{ i.calibre_mm|default_if_none:''|stringformat:'s' }}"></dd>
+<dt>Bloom (%)</dt><dd><input name="bloom_pct" value="{{ i.bloom_pct|default_if_none:''|stringformat:'s' }}"></dd>
+<dt>Observaciones</dt><dd><textarea name="observaciones" rows="3">{{ i.observaciones }}</textarea></dd></dl></div>
+<div><table><tr><th>Defecto</th><th>Gramos</th></tr>{% for t, g in tipos %}<tr><td>{{ t.codigo }} {{ t.nombre }} <small>({{ t.get_categoria_display }})</small></td><td><input name="def_{{ t.id }}" value="{{ g|stringformat:'s' }}" size="6"></td></tr>{% endfor %}</table></div></div>
+<p><b>Motivo de la corrección (obligatorio)</b><br><textarea name="motivo" rows="2" style="width:100%" required></textarea></p><button>Guardar nueva versión</button> <a href="{% url 'detalle' i.pk %}">Cancelar</a></form>{% endblock %}

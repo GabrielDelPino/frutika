@@ -1,0 +1,47 @@
+# Integración continua: en cada push y pull request a main corre migraciones, pruebas de Python
+# (con PostgreSQL real, para probar RLS), pruebas de reglas en JavaScript y búsqueda de secretos.
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    services:
+      db:
+        image: postgres:18
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-retries 20
+    env:
+      DB_HOST: localhost
+      DJANGO_SECRET_KEY: solo-ci
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Rol de la aplicación (no superusuario, sujeto a RLS)
+        run: psql -h localhost -U postgres -f db/init.sql
+        env:
+          PGPASSWORD: postgres
+      - run: pip install -r requirements.txt
+      - run: python manage.py makemigrations --check --dry-run
+      - run: python -m pytest
+      - run: node pruebas/js/reglas.test.mjs
+  secretos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

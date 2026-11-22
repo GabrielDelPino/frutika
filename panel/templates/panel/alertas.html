@@ -1,0 +1,6 @@
+{% extends 'panel/base.html' %}{% block titulo %}Alertas{% endblock %}{% block contenido %}
+<h1>Alertas por lote</h1><p><small>Se genera una alerta cuando el promedio de defectos de un lote supera el umbral de su variedad.</small></p>
+<table><tr><th>Generada</th><th>Lote</th><th>Variedad</th><th>Defectos del lote</th><th>Umbral</th><th>Estado</th><th></th></tr>
+{% for a in alertas %}<tr><td>{{ a.generada_en|date:"d-m-Y H:i" }}</td><td><a href="{% url 'trazabilidad' %}?lote={{ a.lote.codigo }}">{{ a.lote.codigo }}</a></td><td>{{ a.lote.variedad }}</td><td class="mal">{{ a.defectos_pct_lote }} %</td><td>{{ a.umbral.defectos_pct_max }} %</td><td>{{ a.estado }}</td>
+<td>{% if a.estado == 'pendiente' and user.rol == 'supervisor' %}<form method="post">{% csrf_token %}<input type="hidden" name="alerta" value="{{ a.id }}"><button>Marcar revisada</button></form>{% endif %}</td></tr>
+{% empty %}<tr><td colspan="7">Sin alertas.</td></tr>{% endfor %}</table>{% endblock %}

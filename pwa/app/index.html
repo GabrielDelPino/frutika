@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Frutika · Inspección</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#2E5C8A">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header>
+  <div><b>Frutika</b> <span id="hdrUsuario"></span></div>
+  <div><span id="estadoRed" class="chip"></span> <span id="estadoCola" class="chip"></span></div>
+</header>
+
+<main>
+  <!-- Ingreso -->
+  <section id="vIngreso" class="vista">
+    <h1>Inspección de calidad</h1>
+    <form id="fIngreso" class="caja">
+      <label>Usuario <input name="usuario" autocomplete="username" required></label>
+      <label>Contraseña <input name="clave" type="password" autocomplete="current-password" required></label>
+      <button>Ingresar</button>
+      <p id="errIngreso" class="error"></p>
+      <p class="nota">El ingreso requiere conexión una vez. Después la aplicación funciona sin red.</p>
+    </form>
+  </section>
+
+  <!-- Inicio -->
+  <section id="vInicio" class="vista">
+    <div class="acciones">
+      <button id="btnNueva" class="grande">+ Nueva inspección</button>
+      <button id="btnSync" class="sec">Sincronizar ahora</button>
+    </div>
+    <p id="ultimaSync" class="nota"></p>
+    <h2>Registros en esta tablet</h2>
+    <div id="lista"></div>
+    <details class="caja"><summary>Diagnóstico y conciliación</summary>
+      <p class="nota" id="diagInfo"></p>
+      <button id="btnConciliar" class="sec">Conciliar con el servidor</button>
+      <button id="btnPersist" class="sec">Pedir almacenamiento persistente</button>
+      <button id="btnCopiarDiag" class="sec">Copiar diagnóstico</button>
+      <pre id="diag"></pre>
+      <button id="btnSalir" class="peligro">Cerrar sesión y borrar datos locales</button>
+    </details>
+  </section>
+
+  <!-- Formulario -->
+  <section id="vForm" class="vista">
+    <form id="fInsp">
+      <div class="caja">
+        <h2>Lote</h2>
+        <div class="fila">
+          <label>Código de lote <input name="lote_codigo" required autocapitalize="characters" placeholder="L2611"></label>
+          <label>Variedad <select name="variedad_id" required></select></label>
+        </div>
+        <div class="fila">
+          <label>Productor <input name="productor"></label>
+          <label>CSG <input name="csg" inputmode="numeric"></label>
+          <label>Guía de despacho <input name="guia_despacho" inputmode="numeric"></label>
+        </div>
+        <label>Destino <select name="mercado_id" required></select></label>
+        <p class="nota" id="infoMercado"></p>
+      </div>
+      <div class="caja">
+        <h2>Muestra</h2>
+        <div class="fila">
+          <label>Muestra (g) <input name="muestra_g" type="number" step="0.01" min="1" value="1000" inputmode="decimal"></label>
+          <label>Temperatura (°C) <input name="temperatura_c" type="number" step="0.1" inputmode="decimal"></label>
+          <label>Brix <input name="brix" type="number" step="0.1" inputmode="decimal"></label>
+        </div>
+        <div class="fila">
+          <label>Firmeza <input name="firmeza" type="number" step="0.1" inputmode="decimal"></label>
+          <label>Peso prom. fruto (g) <input name="peso_fruto_g" type="number" step="0.01" inputmode="decimal"></label>
+          <label>Calibre (mm) <input name="calibre_mm" type="number" step="0.1" inputmode="decimal"></label>
+          <label>Bloom (%) <input name="bloom_pct" type="number" step="1" inputmode="decimal"></label>
+        </div>
+      </div>
+      <div class="caja"><h2>Defectos de calidad (g)</h2><div id="defCalidad" class="defectos"></div></div>
+      <div class="caja"><h2>Defectos de condición (g)</h2><div id="defCondicion" class="defectos"></div></div>
+      <div class="caja">
+        <h2>Foto y observaciones</h2>
+        <label class="foto">Foto de la muestra (opcional) <input name="foto" type="file" accept="image/*" capture="environment"></label>
+        <img id="vistaFoto" alt="" hidden>
+        <label>Observaciones <textarea name="observaciones" rows="2"></textarea></label>
+      </div>
+      <div class="caja resumen" id="resumen"></div>
+      <div class="acciones">
+        <button class="grande" id="btnGuardar">Guardar</button>
+        <button type="button" class="sec" id="btnCancelar">Cancelar</button>
+      </div>
+    </form>
+  </section>
+</main>
+<div id="aviso" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

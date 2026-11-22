@@ -1,0 +1,30 @@
+[
+ {
+  "t": "14:29:15",
+  "paso": "Ingreso y catálogo descargado"
+ },
+ {
+  "t": "14:29:15",
+  "paso": "Red desactivada"
+ },
+ {
+  "t": "14:29:15",
+  "paso": "Formulario completo sin red, con alertas locales"
+ },
+ {
+  "t": "14:29:15",
+  "paso": "Recarga sin red: la app abre desde el service worker"
+ },
+ {
+  "t": "14:29:15",
+  "paso": "Red activada"
+ },
+ {
+  "t": "14:29:15",
+  "paso": "Registro sincronizado"
+ },
+ {
+  "t": "14:29:16",
+  "paso": "Visible en el panel del supervisor"
+ }
+]

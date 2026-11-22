@@ -1,0 +1,17 @@
+{% extends 'panel/base.html' %}{% block titulo %}Inicio{% endblock %}{% block contenido %}
+<h1>Resumen del día</h1>
+<div class="tarjetas">
+<div class="tarjeta"><div class="n">{{ hoy.total }}</div><div class="l">Inspecciones de hoy</div></div>
+<div class="tarjeta"><div class="n mal">{{ hoy.objetadas }}</div><div class="l">Objetadas hoy</div></div>
+<div class="tarjeta"><div class="n aviso">{{ hoy.fuera }}</div><div class="l">Con valores fuera de rango hoy</div></div>
+<div class="tarjeta"><div class="n">{{ total }}</div><div class="l">Inspecciones en total</div></div>
+<div class="tarjeta"><div class="n">{{ conflictos }}</div><div class="l">Conflictos de sincronización registrados</div></div>
+</div>
+<div class="grid2"><div><h2>Alertas pendientes por lote</h2>
+<table><tr><th>Lote</th><th>Variedad</th><th>Defectos del lote</th><th>Umbral</th></tr>
+{% for a in alertas %}<tr><td><a href="{% url 'trazabilidad' %}?lote={{ a.lote.codigo }}">{{ a.lote.codigo }}</a></td><td>{{ a.umbral.variedad }}</td><td class="mal">{{ a.defectos_pct_lote }} %</td><td>{{ a.umbral.defectos_pct_max }} %</td></tr>
+{% empty %}<tr><td colspan="4">Sin alertas pendientes.</td></tr>{% endfor %}</table></div>
+<div><h2>Últimas sincronizaciones</h2><table><tr><th>Hora</th><th>Usuario</th><th>Dispositivo</th><th>Recibidos</th><th>Estado</th></tr>
+{% for s in sincs %}<tr><td>{{ s.iniciada_en|date:"d-m H:i:s" }}</td><td>{{ s.usuario }}</td><td>{{ s.dispositivo }}</td><td>{{ s.n_registros }} ({{ s.n_creados }} nuevos, {{ s.n_sin_cambios }} repetidos)</td><td>{{ s.estado }}</td></tr>
+{% empty %}<tr><td colspan="5">Aún no hay sincronizaciones.</td></tr>{% endfor %}</table></div></div>
+<h2>Últimas inspecciones</h2>{% include 'panel/_tabla.html' with lista=ultimas %}{% endblock %}

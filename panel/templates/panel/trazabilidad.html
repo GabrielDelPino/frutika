@@ -1,0 +1,9 @@
+{% extends 'panel/base.html' %}{% block titulo %}Trazabilidad{% endblock %}{% block contenido %}
+<h1>Trazabilidad por lote</h1>
+<form class="filtros"><input name="lote" list="lotes" placeholder="Código de lote" value="{{ codigo }}"><datalist id="lotes">{% for l in lotes %}<option value="{{ l.codigo }}">{% endfor %}</datalist><button>Buscar</button>
+{% if lote %}<a class="boton" href="?lote={{ lote.codigo }}&formato=csv">Exportar CSV</a>{% endif %}</form>
+{% if lote %}<div class="caja"><dl><dt>Lote</dt><dd>{{ lote.codigo }}</dd><dt>Productor</dt><dd>{{ lote.productor|default:"—" }} {% if lote.csg %}· CSG {{ lote.csg }}{% endif %}</dd>
+<dt>Guía de despacho</dt><dd>{{ lote.guia_despacho|default:"—" }}</dd><dt>Variedad</dt><dd>{{ lote.variedad }}</dd><dt>Recepción</dt><dd>{{ lote.creado_en|date:"d-m-Y H:i" }}</dd></dl></div>
+<h2>Camino del lote</h2><table><tr><th>Inspección</th><th>Operario y dispositivo</th><th>Destino</th><th>Calidad / condición</th><th>Resultado</th><th>Fotos</th><th>Versiones</th></tr>
+{% for i in insps %}<tr><td><a href="{% url 'detalle' i.pk %}">{{ i.registrada_en|date:"d-m-Y H:i" }}</a></td><td>{{ i.operario }} · {{ i.dispositivo }}</td><td>{{ i.mercado|default:"—" }}</td><td>{{ i.defectos_calidad_pct }} % / {{ i.defectos_condicion_pct }} %</td><td class="{{ i.resultado }}">{{ i.resultado }}</td><td>{{ i.fotos.count }}</td><td>{{ i.version_actual }}</td></tr>{% endfor %}</table>
+{% elif codigo %}<p>No se encontró el lote {{ codigo }}.</p>{% endif %}{% endblock %}

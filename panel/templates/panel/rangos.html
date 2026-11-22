@@ -1,0 +1,9 @@
+{% extends 'panel/base.html' %}{% block titulo %}Rangos{% endblock %}{% block contenido %}
+<h1>Rangos de calidad por variedad</h1>
+<form class="filtros"><select name="variedad" onchange="this.form.submit()">{% for v in variedades %}<option value="{{ v.id }}" {% if v == variedad %}selected{% endif %}>{{ v }}</option>{% endfor %}</select></form>
+<form method="post" class="caja">{% csrf_token %}<table><tr><th>Parámetro</th><th>Mínimo</th><th>Máximo</th><th>Última modificación</th></tr>
+{% for p, nombre, r in filas %}<tr><td>{{ nombre }}</td><td><input name="{{ p }}_min" value="{{ r.minimo|default_if_none:''|stringformat:'s' }}" size="7"></td><td><input name="{{ p }}_max" value="{{ r.maximo|default_if_none:''|stringformat:'s' }}" size="7"></td><td><small>{{ r.actualizado_en|date:"d-m-Y H:i"|default:"—" }}</small></td></tr>{% endfor %}</table>
+<p><button>Guardar rangos de {{ variedad }}</button></p></form>
+<h2>Tolerancias por mercado</h2><table><tr><th>Mercado</th><th>Inspección SAG</th><th>Calidad máx.</th><th>Condición máx.</th><th>Total máx.</th><th>Calibre mín.</th></tr>
+{% for m in mercados %}<tr><td>{{ m }}</td><td>{{ m.get_inspeccion_sag_display }}</td><td>{{ m.tolerancia_calidad_pct }} %</td><td>{{ m.tolerancia_condicion_pct }} %</td><td>{{ m.tolerancia_total_pct }} %</td><td>{{ m.calibre_min_mm|default:"—" }} mm</td></tr>{% endfor %}</table>
+<p><small>Valores de ejemplo para el prototipo; se validan con el asesor agronómico y el cliente.</small></p>{% endblock %}

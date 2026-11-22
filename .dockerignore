@@ -1,0 +1,6 @@
+.git
+.env
+media
+staticfiles
+__pycache__
+pruebas/evidencias

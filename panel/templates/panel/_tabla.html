@@ -1,0 +1,5 @@
+<table><tr><th>Registrada</th><th>Lote</th><th>Variedad</th><th>Destino</th><th>Calidad</th><th>Condición</th><th>Rango</th><th>Resultado</th><th>Operario</th><th>Ver.</th></tr>
+{% for i in lista %}<tr><td><a href="{% url 'detalle' i.pk %}">{{ i.registrada_en|date:"d-m-Y H:i" }}</a></td><td>{{ i.lote.codigo }}</td><td>{{ i.lote.variedad }}</td><td>{{ i.mercado|default:"—" }}</td>
+<td>{{ i.defectos_calidad_pct }} %</td><td>{{ i.defectos_condicion_pct }} %</td><td>{% if i.fuera_de_rango %}<span class="aviso">Alerta</span>{% else %}OK{% endif %}</td>
+<td class="{{ i.resultado }}">{{ i.resultado }}</td><td>{{ i.operario }}</td><td>{{ i.version_actual }}</td></tr>
+{% empty %}<tr><td colspan="10">No hay inspecciones.</td></tr>{% endfor %}</table>
