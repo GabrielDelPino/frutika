@@ -67,5 +67,5 @@ REST_FRAMEWORK = {
                                        'rest_framework.authentication.SessionAuthentication'],
     'DEFAULT_PERMISSION_CLASSES': ['rest_framework.permissions.IsAuthenticated'],
 }
-LOGGING = {'version': 1, 'handlers': {'c': {'class': 'logging.StreamHandler'}},
-           'loggers': {'frutika': {'handlers': ['c'], 'level': 'INFO'}}}
+LOGGING = {'version': 1, 'disable_existing_loggers': False, 'handlers': {'c': {'class': 'logging.StreamHandler'}},
+           'loggers': {'frutika': {'handlers': ['c'], 'level': 'INFO'}, 'django': {'handlers': ['c'], 'level': 'WARNING'}}}
