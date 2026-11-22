@@ -185,9 +185,9 @@ $('btnVerificar').onclick = async () => {
   const info = await infoDispositivo();
   ultimo = await evento('verificar', { encontrados: regs.length, integros, fotos, esperados: N, corridas: corridas.length,
     persistente: info['Almacenamiento persistente'], instalada: info['Abierta como app instalada'] });
-  const okk = regs.length === N && integros === N;
+  const okk = regs.length > 0 && integros === regs.length && regs.length % N === 0;
   $('resultado').innerHTML = okk
-    ? `<span class="ok">${integros}/${N} registros íntegros</span>${fotos ? ` · ${fotos} fotos` : ''}`
+    ? `<span class="ok">${integros}/${regs.length} registros íntegros</span> (${corridas.length} corrida${corridas.length > 1 ? 's' : ''} de ${N})${fotos ? ` · ${fotos} fotos` : ''}`
     : `<span class="mal">${integros}/${N} íntegros (encontrados ${regs.length})</span>`;
 };
 
@@ -202,9 +202,11 @@ $('btnCopiar').onclick = async () => {
 
 $('btnBorrar').onclick = async () => {
   if (!confirm('¿Borrar todos los registros y el historial de la prueba?')) return;
-  indexedDB.deleteDatabase(DB);
+  // La conexión abierta bloquea el borrado: se cierra antes y se espera la confirmación.
+  const db = await abrir(); db.close();
+  await new Promise((ok) => { const r = indexedDB.deleteDatabase(DB); r.onsuccess = r.onerror = r.onblocked = () => ok(); });
   $('resultado').textContent = 'Datos borrados.'; $('log').textContent = 'Sin eventos.';
-  setTimeout(infoDispositivo, 300);
+  infoDispositivo();
 };
 
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').then(() => setTimeout(infoDispositivo, 800));
