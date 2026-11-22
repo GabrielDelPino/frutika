@@ -21,6 +21,7 @@ class VistaCliente(APIView):
 
 
 class Ingresar(ObtainAuthToken):
+    authentication_classes = []
     def post(self, request, *args, **kwargs):
         s = self.serializer_class(data=request.data, context={'request': request})
         s.is_valid(raise_exception=True)
