@@ -62,6 +62,19 @@ node pruebas/js/reglas.test.mjs                   # reglas de la tablet (requier
 python pruebas/e2e/flujo_sin_conexion.py http://localhost:8000   # recorrido con Playwright
 ```
 
+Pruebas de capacidad y continuidad (se ejecutan a mano, no en la integración continua):
+
+```
+python manage.py poblar_volumen                   # carga unas 32.000 inspecciones de ejemplo
+pip install locust==2.47.0
+locust -f pruebas/carga/locustfile.py --headless -u 13 -r 3 -t 300s --host http://localhost:8000 --csv carga
+python pruebas/restauracion/prueba_restauracion.py http://localhost:8000   # respaldo, borrado, restauración y reenvío
+```
+
+La prueba de restauración usa `pg_dump`, `dropdb` y `pg_restore` locales; con Docker se cambian los comandos con las
+variables `CMD_RESPALDO`, `CMD_BORRAR`, `CMD_RESTAURAR`, `CMD_DETENER` y `CMD_INICIAR` (ver el inicio del archivo).
+Los resultados del 22-11-2026 están en `pruebas/evidencias/carga/` y `pruebas/evidencias/restauracion_*.json`.
+
 La integración continua (`.github/workflows/ci.yml`) corre lo mismo en cada push a `main`, con PostgreSQL real
 para probar RLS, y busca secretos con gitleaks. Dependabot revisa dependencias cada semana.
 

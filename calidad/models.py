@@ -146,6 +146,8 @@ class Inspeccion(DelCliente):
 
     class Meta:
         ordering = ['-registrada_en']
+        # El panel filtra y ordena por fecha dentro de cada cliente (RLS agrega el filtro por cliente).
+        indexes = [models.Index(fields=['cliente', '-registrada_en'], name='insp_cliente_fecha')]
 
 
 class InspeccionDefecto(DelCliente):
@@ -164,7 +166,7 @@ def ruta_foto(instancia, nombre):
 class Foto(DelCliente):
     id = models.UUIDField(primary_key=True, editable=False)
     inspeccion = models.ForeignKey(Inspeccion, on_delete=models.CASCADE, related_name='fotos')
-    archivo = models.FileField(upload_to=ruta_foto)
+    archivo = models.FileField(upload_to=ruta_foto, max_length=200)  # la ruta con tres uuid supera los 100 por defecto
     tomada_en = models.DateTimeField()
     bytes = models.PositiveIntegerField(default=0)
 

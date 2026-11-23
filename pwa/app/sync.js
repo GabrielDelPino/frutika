@@ -3,7 +3,7 @@
 import * as db from './db.js';
 
 const LOTE = 50;
-let enCurso = false, espera = 5000, temporizador = null;
+let enCurso = false, otraVez = false, espera = 5000, temporizador = null;
 const oyentes = new Set();
 export const alCambiar = (fn) => oyentes.add(fn);
 const avisar = (e) => oyentes.forEach(fn => fn(e));
@@ -49,9 +49,12 @@ function cuerpo(insp) {
 }
 
 export async function sincronizar(motivo = 'manual') {
-  if (enCurso || !navigator.onLine) return null;
-  if (!(await db.leerConfig('token'))) return null;
-  enCurso = true; avisar({ tipo: 'inicio' });
+  if (!navigator.onLine) return null;
+  // Si ya hay un envío en curso, se repite al terminar: así no se pierde lo que quedó pendiente mientras tanto.
+  if (enCurso) { otraVez = true; return null; }
+  enCurso = true; otraVez = false;  // se marca antes de cualquier espera para que no corran dos envíos a la vez
+  if (!(await db.leerConfig('token'))) { enCurso = false; return null; }
+  avisar({ tipo: 'inicio' });
   const dispositivo = await db.leerConfig('dispositivo');
   const inicio = new Date(), t0 = performance.now();
   const resumen = { motivo, inicio: inicio.toISOString(), enviados: 0, confirmados: 0, rechazados: 0, fotos: 0, errores: [] };
@@ -101,7 +104,7 @@ export async function sincronizar(motivo = 'manual') {
     historial.unshift(resumen);
     await db.guardarConfig('historial_sync', historial.slice(0, 50));
     avisar({ tipo: 'fin', resumen });
-    programar();
+    if (otraVez && !resumen.errores.length) setTimeout(() => sincronizar(motivo), 0); else programar();
   }
   return resumen;
 }
@@ -112,9 +115,10 @@ export async function programar() {
   if (quedan && navigator.onLine) temporizador = setTimeout(() => sincronizar('reintento'), espera);
 }
 
-export async function conciliar() {
+export async function conciliar(reenviar = true) {
   const dispositivo = await db.leerConfig('dispositivo');
-  const r = await api('conciliacion/');
+  // Solo los registros de esta tablet: es lo que ella puede comparar y reenviar.
+  const r = await api('conciliacion/?dispositivo=' + encodeURIComponent(dispositivo));
   if (!r.ok) throw new Error('No se pudo consultar el servidor');
   const remotos = await r.json();
   const locales = await db.inspecciones();
@@ -142,10 +146,25 @@ export async function conciliar() {
       && defs(r.defectos) === defs(l.defectos);
     if (!iguales) distintos.push(l.id);
   }
-  const deEste = remotos.filter(x => x.dispositivo === dispositivo).length;
+  // Fotos: cada foto ya enviada de un registro que sí está en el servidor debe figurar allí.
+  const fotosFaltan = [];
+  for (const l of locales.filter(x => x.estado === 'sincronizado' && mapa.has(x.id))) {
+    const enServidor = new Set(mapa.get(l.id).fotos || []);
+    for (const f of await db.fotosDe(l.id)) if (f.estado === 'sincronizada' && !enServidor.has(f.id)) fotosFaltan.push(f.id);
+  }
+  // Tras una restauración del servidor a un estado anterior, lo confirmado después del respaldo ya no está:
+  // esos registros (y sus fotos) vuelven a pendiente y se reenvían. No duplican porque conservan su id.
+  if (reenviar && faltan.length) {
+    for (const id of faltan) {
+      await db.actualizarInspeccion(id, { estado: 'pendiente', motivo: 'Reenviado tras conciliación' });
+      for (const f of await db.fotosDe(id)) await db.marcarFoto(f.id, 'pendiente');
+    }
+  }
+  if (reenviar) for (const id of fotosFaltan) await db.marcarFoto(id, 'pendiente');
+  if (reenviar && (faltan.length || fotosFaltan.length)) sincronizar('conciliación');
   return { fecha: new Date().toISOString(), dispositivo, locales: locales.length, pendientes,
-    sincronizados_locales: locales.length - pendientes, en_servidor_total: remotos.length,
-    en_servidor_de_este_dispositivo: deEste, faltan_en_servidor: faltan, duplicados_en_servidor: duplicados, diferencias_de_contenido: distintos };
+    sincronizados_locales: locales.length - pendientes,
+    en_servidor_de_este_dispositivo: remotos.length, faltan_en_servidor: faltan, reenviados: reenviar ? faltan.length : 0, fotos_faltan_en_servidor: fotosFaltan.length, duplicados_en_servidor: duplicados, diferencias_de_contenido: distintos };
 }
 
 window.addEventListener('online', () => sincronizar('red disponible'));

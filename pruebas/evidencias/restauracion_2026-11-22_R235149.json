@@ -1,0 +1,95 @@
+{
+ "fecha": "2026-11-22 23:51:49",
+ "pasos": [
+  {
+   "hora": "23:51:54",
+   "paso": "Antes del respaldo: 5 inspecciones por tablet confirmadas",
+   "servidor": {
+    "inspecciones": 10,
+    "ids_distintos": 10,
+    "fotos": 0
+   }
+  },
+  {
+   "hora": "23:51:55",
+   "paso": "Respaldo tomado (pg_dump formato custom)",
+   "segundos": 0.42,
+   "tamano_mb": 4.9
+  },
+  {
+   "hora": "23:51:59",
+   "paso": "Después del respaldo: 5 inspecciones más por tablet, con foto, confirmadas",
+   "servidor": {
+    "inspecciones": 20,
+    "ids_distintos": 20,
+    "fotos": 10
+   }
+  },
+  {
+   "hora": "23:52:00",
+   "paso": "Incidente simulado: se detiene la aplicación y se borra la base",
+   "segundos": 1.12
+  },
+  {
+   "hora": "23:52:02",
+   "paso": "Base restaurada desde el respaldo",
+   "segundos": 1.56,
+   "servidor": {
+    "inspecciones": 10,
+    "ids_distintos": 10,
+    "fotos": 0
+   }
+  },
+  {
+   "hora": "23:52:06",
+   "paso": "Aplicación iniciada",
+   "segundos": 4.16
+  },
+  {
+   "hora": "23:52:08",
+   "paso": "tablet A: conciliación detecta faltantes y los reenvía",
+   "faltan": 5,
+   "fotos_faltan": 0,
+   "reenviados": 5
+  },
+  {
+   "hora": "23:52:13",
+   "paso": "tablet B: conciliación detecta faltantes y los reenvía",
+   "faltan": 5,
+   "fotos_faltan": 0,
+   "reenviados": 5
+  },
+  {
+   "hora": "23:52:16",
+   "paso": "Después del reenvío",
+   "servidor": {
+    "inspecciones": 20,
+    "ids_distintos": 20,
+    "fotos": 10
+   }
+  },
+  {
+   "hora": "23:52:16",
+   "paso": "tablet A: segunda conciliación",
+   "faltan": 0,
+   "fotos_faltan": 0,
+   "duplicados": 0,
+   "diferencias": 0
+  },
+  {
+   "hora": "23:52:16",
+   "paso": "tablet B: segunda conciliación",
+   "faltan": 0,
+   "fotos_faltan": 0,
+   "duplicados": 0,
+   "diferencias": 0
+  }
+ ],
+ "resumen": {
+  "servicio_restablecido_s": 6.9,
+  "datos_completos_s": 17.2,
+  "perdidos": 0,
+  "duplicados": 0,
+  "diferencias_de_contenido": 0
+ }
+}
