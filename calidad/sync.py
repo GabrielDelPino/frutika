@@ -110,6 +110,8 @@ def procesar_registro(reg, usuario, sinc, dispositivo):
             cliente_id=usuario.cliente_id, codigo=lote_d['codigo'].strip().upper(),
             defaults=dict(variedad=variedad, productor=lote_d.get('productor', ''), csg=lote_d.get('csg', ''),
                           guia_despacho=lote_d.get('guia_despacho', '')))
+        if lote.variedad_id != variedad.id:
+            raise Rechazo(f'El lote {lote.codigo} es de la variedad {lote.variedad}; corrija la variedad o el código de lote')
         insp = Inspeccion(id=reg['id'], cliente_id=usuario.cliente_id, lote=lote, operario=usuario,
                           dispositivo=dispositivo, sincronizacion=sinc,
                           registrada_en=_ts(reg.get('registrada_en')) or ahora,

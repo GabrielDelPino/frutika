@@ -89,5 +89,6 @@ class Conciliacion(VistaCliente):
         if disp:
             qs = qs.filter(dispositivo=disp)
         return Response([{'id': str(i.id), 'version': i.version_actual, 'lote': i.lote.codigo,
+                          'registrada_en': i.registrada_en.isoformat(),
                           'dispositivo': i.dispositivo, 'valores': foto_de_valores(i),
                           'fotos': [str(f.id) for f in i.fotos.all()]} for i in qs])

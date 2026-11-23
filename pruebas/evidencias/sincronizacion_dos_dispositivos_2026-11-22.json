@@ -1,0 +1,14 @@
+{"prueba":"Sincronización con dos dispositivos reales (spec 002, KPI-03)","ejecutada_por":"Gabriel Del Pino","fecha":"2026-11-22 (hora de Chile 21:44 a 21:52)",
+"entorno":"Servidor Docker en notebook (Windows 11, Docker Desktop con WSL 2; Django 5.2 con gunicorn, PostgreSQL 18) expuesto por túnel HTTPS de Cloudflare",
+"dispositivos":[{"id":"tablet-3467","equipo":"Redmi Note 9 Pro, Android 12, Chrome 158","usuario":"operario1"},{"id":"tablet-e375","equipo":"iPhone, iOS 27.2, Safari 27.2, app web instalada","usuario":"operario2"}],
+"pasos":"Ambos en modo avión registran 3 inspecciones del lote L5001; se cierran y reabren las apps (registros siguen pendientes); se quita el modo avión; sincronización automática; conciliación en cada dispositivo; revisión en el panel del supervisor.",
+"resultados":{
+ "tablet-e375":{"sincronizacion":{"inicio":"2026-11-23T00:51:14.445Z","fin":"2026-11-23T00:51:17.326Z","ms":2880,"enviados":3,"confirmados":3,"rechazados":0,"errores":[]},
+   "conciliacion":{"locales":3,"pendientes":0,"sincronizados_locales":3,"en_servidor_de_este_dispositivo":3,"faltan_en_servidor":[],"duplicados_en_servidor":1}},
+ "tablet-3467":{"sincronizacion":{"inicio":"2026-11-23T00:51:36.213Z","fin":"2026-11-23T00:51:36.729Z","ms":515,"enviados":3,"confirmados":3,"rechazados":0,"errores":[]},
+   "conciliacion":{"locales":3,"pendientes":0,"sincronizados_locales":3,"en_servidor_de_este_dispositivo":3,"faltan_en_servidor":[],"duplicados_en_servidor":1}},
+ "panel":"Lote L5001 con 6 inspecciones (3 de operario1 y 3 de operario2), versión 1, sin repetidos"},
+"hallazgos":[
+ "El indicador duplicados_en_servidor = 1 fue un falso positivo de la herramienta de conciliación: comparaba valores y dos inspecciones distintas del Android tenían los mismos valores (destino China, sin variables ni defectos). En el servidor había 6 registros con 6 id distintos. Corregido: ahora un duplicado es el mismo dispositivo con la misma hora de registro, y se agregó la comparación de contenido local contra servidor.",
+ "Se registraron inspecciones del mismo lote con variedades distintas (Brigitta, Legacy, Emerald, Duke) y el servidor las aceptó asignándolas a la variedad del primer registro (Brigitta). Defecto de integridad. Corregido: el servidor rechaza la inspección con el motivo y la tablet la deja para corregir (prueba test_variedad_distinta_en_lote_existente_se_rechaza)."
+]}

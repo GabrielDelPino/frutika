@@ -84,3 +84,14 @@ def test_alerta_por_lote(a):
     sincronizar(a['usuarios']['operario'], regs, 't1')
     from calidad.models import Alerta
     assert Alerta.objects.filter(lote__codigo='LX', estado='pendiente').count() == 1
+
+
+@pytest.mark.django_db
+def test_variedad_distinta_en_lote_existente_se_rechaza(a):
+    from calidad.models import Variedad
+    otra = Variedad.objects.create(cliente=a['cliente'], nombre='Duke')
+    r1 = registro(a, 'L7')
+    r2 = registro(a, 'L7'); r2['lote']['variedad_id'] = str(otra.id)
+    _, r = sincronizar(a['usuarios']['operario'], [r1, r2], 't1')
+    assert [x['estado'] for x in r] == ['creado', 'rechazado']
+    assert 'es de la variedad Legacy' in r[1]['motivo']

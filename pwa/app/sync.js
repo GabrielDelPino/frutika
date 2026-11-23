@@ -121,16 +121,31 @@ export async function conciliar() {
   const mapa = new Map(remotos.map(x => [x.id, x]));
   const faltan = locales.filter(l => l.estado === 'sincronizado' && !mapa.has(l.id)).map(l => l.id);
   const pendientes = locales.filter(l => l.estado !== 'sincronizado').length;
-  const claves = new Map();
+  // Un duplicado es el mismo registro (mismo dispositivo y misma hora de registro) guardado con dos id distintos.
+  // Dos inspecciones distintas pueden tener los mismos valores; por eso no se comparan los valores.
+  const claves = new Set();
   let duplicados = 0;
   for (const x of remotos) {
-    const k = x.dispositivo + '|' + x.lote + '|' + JSON.stringify(x.valores);
-    if (claves.has(k)) duplicados++; else claves.set(k, x.id);
+    const k = x.dispositivo + '|' + new Date(x.registrada_en).getTime();
+    if (claves.has(k)) duplicados++; else claves.add(k);
+  }
+  // Contenido: cada registro sincronizado debe tener en el servidor los mismos valores que en la tablet.
+  const n = (v) => (v === null || v === undefined || v === '' ? null : Number(v));
+  const defs = (ds) => JSON.stringify(ds.map(d => [String(d[0] ?? d.tipo_defecto_id), n(d[1] ?? d.gramos)]).sort());
+  const distintos = [];
+  for (const l of locales.filter(x => x.estado === 'sincronizado' && mapa.has(x.id))) {
+    const r = mapa.get(l.id).valores;
+    const iguales = ['muestra_g', 'temperatura_c', 'brix', 'firmeza', 'peso_fruto_g', 'calibre_mm', 'bloom_pct']
+      .every(c => n(r[c]) === n(c === 'muestra_g' ? (l.valores[c] ?? 1000) : l.valores[c]))
+      && (r.mercado_id || null) === (l.valores.mercado_id || null)
+      && (r.observaciones || '') === (l.valores.observaciones || '')
+      && defs(r.defectos) === defs(l.defectos);
+    if (!iguales) distintos.push(l.id);
   }
   const deEste = remotos.filter(x => x.dispositivo === dispositivo).length;
   return { fecha: new Date().toISOString(), dispositivo, locales: locales.length, pendientes,
     sincronizados_locales: locales.length - pendientes, en_servidor_total: remotos.length,
-    en_servidor_de_este_dispositivo: deEste, faltan_en_servidor: faltan, duplicados_en_servidor: duplicados };
+    en_servidor_de_este_dispositivo: deEste, faltan_en_servidor: faltan, duplicados_en_servidor: duplicados, diferencias_de_contenido: distintos };
 }
 
 window.addEventListener('online', () => sincronizar('red disponible'));
