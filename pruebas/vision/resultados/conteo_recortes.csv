@@ -1,0 +1,7 @@
+origen,particion,maduro,rojo,verde
+propio,test_packing,51,31,18
+propio,train,530,528,360
+propio,val,18,17,3
+público,test_publico,577,86,447
+público,train,4776,782,3657
+público,val,1521,229,1213

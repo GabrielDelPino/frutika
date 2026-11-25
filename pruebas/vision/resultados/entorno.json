@@ -1,0 +1,11 @@
+{
+ "fecha": "2026-11-24 04:02",
+ "python": "3.13.16",
+ "torch": "2.14.1+cu130",
+ "torchvision": "0.29.1+cu130",
+ "ultralytics": "8.4.218",
+ "onnxruntime": "1.32.0",
+ "scikit-learn": "1.6.1",
+ "gpu": "Tesla T4",
+ "cpu": "x86_64"
+}

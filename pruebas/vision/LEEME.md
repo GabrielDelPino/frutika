@@ -1,0 +1,24 @@
+# Ensayo de modelos de visión (PR-20, Anexo F del informe)
+
+Prueba de clasificación de madurez del arándano (maduro, rojo, verde) con ocho modelos,
+ejecutada el 24-11-2026 en Google Colab con GPU Tesla T4. No es código del producto: la
+integración del modelo en la aplicación quedó fuera del alcance (paquete 7.5).
+
+| Archivo | Qué es |
+|---|---|
+| `Frutika_ensayo_vision.ipynb` | Notebook ejecutado: código, explicación y salidas de cada paso. |
+| `resultados/entorno.json` | Versiones usadas (Python, PyTorch, torchvision, Ultralytics, ONNX Runtime) y GPU. |
+| `resultados/conteo_recortes.csv` | Recortes por origen, partición y clase (Tabla F1). |
+| `resultados/metricas_por_modelo.csv` | Precisión, exhaustividad y F1 por clase y modelo. |
+| `resultados/resumen_modelos.csv` | F1 macro, tamaño y latencia de cada modelo (Tabla 13 y F3). |
+| `resultados/prueba_tamano_imagen.csv` | Prueba de tamaño de imagen: 64, 128 y 224 píxeles (Tabla F5). |
+| `resultados/historial_entrenamiento.csv` | Pérdida y exactitud por época. |
+| `resultados/*.png` | Muestra de recortes, matrices de confusión, curvas y calidad frente a costo (Figuras F1 a F4). |
+
+Resultado: se eligió YOLOv8n-cls (F1 macro 0,968 en la prueba de packing y 0,929 en la pública,
+5,5 MB, 2,3 ms por imagen en CPU).
+
+Datos: el conjunto público de Roboflow Universe y las fotos propias del packing etiquetadas en
+el proyecto privado de Roboflow «Frutika madurez arandanos» no se suben al repositorio. Los
+modelos exportados a ONNX (unos 160 MB) se guardan fuera del repositorio por su tamaño; se
+vuelven a generar ejecutando el notebook.
