@@ -44,8 +44,13 @@ export async function descargarCatalogo() {
 }
 
 function cuerpo(insp) {
+  // Solo viajan las horas de los campos editados después de la última confirmación del servidor: así, si el
+  // supervisor corrigió otro campo en el panel, ese campo no se toma como una edición de la tablet (PR-04b).
+  const ts = insp.confirmado_en
+    ? Object.fromEntries(Object.entries(insp.campos_ts || {}).filter(([, t]) => t > insp.confirmado_en))
+    : insp.campos_ts;
   return { id: insp.id, registrada_en: insp.registrada_en, lote: insp.lote, valores: insp.valores,
-    defectos: insp.defectos, campos_ts: insp.campos_ts };
+    defectos: insp.defectos, campos_ts: ts };
 }
 
 export async function sincronizar(motivo = 'manual') {

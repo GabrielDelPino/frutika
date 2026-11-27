@@ -1,5 +1,5 @@
 // Service worker: guarda la aplicación para que abra sin red. La API nunca se guarda en caché.
-const VERSION = 'frutika-app-v5';
+const VERSION = 'frutika-app-v6';
 const ARCHIVOS = ['./', './index.html', './app.js', './db.js', './sync.js', './reglas.js', './estilos.css',
   './manifest.json', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(ARCHIVOS))); self.skipWaiting(); });

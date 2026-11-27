@@ -6,6 +6,7 @@ dispositivo (campos_ts). Reglas:
 - Si existe y un campo trae el mismo valor, no se toca: reenviar no duplica ni cambia nada ("sin_cambios").
 - Si el valor difiere, gana la edición más reciente. Si el servidor tenía una edición de otro origen,
   se registra un conflicto con ambos valores y el ganador.
+- Un campo sin hora de edición no lo editó la tablet desde su última confirmación: se conserva el valor del servidor.
 - Cada cambio sobre un registro existente guarda la versión anterior (version_inspeccion).
 - Si el registro no pasa las validaciones, se rechaza con el motivo y queda pendiente en la tablet.
 """
@@ -131,6 +132,10 @@ def procesar_registro(reg, usuario, sinc, dispositivo):
             continue
         t_srv = _ts(insp.campos_ts.get(campo))
         t_new = ts_in.get(campo)
+        if t_new is None:
+            # La tablet no editó este campo desde su última confirmación: trae el valor que conocía y se
+            # conserva el del servidor, sin registrar un conflicto que no existe (PR-04b).
+            continue
         gana_recibido = t_new is not None and (t_srv is None or t_new > t_srv)
         origen_srv = insp.campos_ts.get(f'_disp_{campo}', insp.dispositivo)
         if origen_srv != dispositivo:
