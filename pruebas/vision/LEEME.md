@@ -14,6 +14,7 @@ integración del modelo en la aplicación quedó fuera del alcance (paquete 7.5)
 | `resultados/prueba_tamano_imagen.csv` | Prueba de tamaño de imagen: 64, 128 y 224 píxeles (Tabla F5). |
 | `resultados/historial_entrenamiento.csv` | Pérdida y exactitud por época. |
 | `resultados/*.png` | Muestra de recortes, matrices de confusión, curvas y calidad frente a costo (Figuras F1 a F4). |
+| `resultados/predicciones_yolov8n.png` | Paso 8 (27-11-2026): predicciones del modelo elegido en la prueba de packing (Figura F6). |
 
 Resultado: se eligió YOLOv8n-cls (F1 macro 0,968 en la prueba de packing y 0,929 en la pública,
 5,5 MB, 2,3 ms por imagen en CPU).
