@@ -75,6 +75,22 @@ La prueba de restauración usa `pg_dump`, `dropdb` y `pg_restore` locales; con D
 variables `CMD_RESPALDO`, `CMD_BORRAR`, `CMD_RESTAURAR`, `CMD_DETENER` y `CMD_INICIAR` (ver el inicio del archivo).
 Los resultados del 22-11-2026 están en `pruebas/evidencias/carga/` y `pruebas/evidencias/restauracion_*.json`.
 
+Pruebas del 27-11-2026 (Anexo E del informe, PR-03b, PR-11b, PR-12b, PR-12c y PR-23 a PR-27):
+
+```
+sudo pruebas/carga/entorno_azure.sh iniciar           # PostgreSQL 18.6 y Python 3.14 con los límites de Azure B1 y B1ms (Linux, cgroups v1)
+sudo pruebas/carga/correr_azure.sh                    # carga en ese entorno: uso esperado, base sin créditos y estrés
+python pruebas/carga/prueba_tablets_y_panel.py http://127.0.0.1:8000           # 3 tablets a la vez y carga completa del panel
+python pruebas/sincronizacion/prueba_turno_red_limitada.py http://127.0.0.1:8000 --reps 5   # turno de 60 con foto a 5 Mbps
+python pruebas/sincronizacion/prueba_corte_escritura.py http://127.0.0.1:8000  # cortes durante la escritura
+python pruebas/e2e/requisitos_app.py http://127.0.0.1:8000                     # catálogo, foto de 1.280 px y edición durante el envío
+python pruebas/e2e/accesibilidad.py http://127.0.0.1:8000                      # WCAG 2.2 AA con axe-core
+```
+
+Los resultados están en `pruebas/evidencias/carga_azure/`, `pruebas/evidencias/sincronizacion/` y en los JSON
+`requisitos_app_*` y `accesibilidad_*` de `pruebas/evidencias/`. Con PostgreSQL 18.6 y Python 3.14 pasan las 37
+pruebas de pytest.
+
 La integración continua (`.github/workflows/ci.yml`) corre lo mismo en cada push a `main`, con PostgreSQL real
 para probar RLS, y busca secretos con gitleaks. Dependabot revisa dependencias cada semana.
 
