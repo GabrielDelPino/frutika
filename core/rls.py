@@ -7,7 +7,7 @@ de la petición (ATOMIC_REQUESTS). Si no se fija, las consultas no devuelven fil
 from functools import wraps
 from django.contrib.auth.decorators import login_required
 from django.db import connection
-from django.http import HttpResponseForbidden
+from django.shortcuts import render
 
 
 def fijar_cliente(cliente_id):
@@ -22,7 +22,8 @@ def con_cliente(accion):
         @wraps(vista)
         def envuelta(request, *a, **kw):
             if not request.user.puede(accion):
-                return HttpResponseForbidden('Su rol no permite esta acción.')
+                # Página con título e idioma (WCAG 2.2, PR-27) y el mismo código 403.
+                return render(request, 'panel/sin_permiso.html', status=403)
             fijar_cliente(request.user.cliente_id)
             return vista(request, *a, **kw)
         return envuelta

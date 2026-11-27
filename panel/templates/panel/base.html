@@ -24,6 +24,6 @@ small{color:var(--gris)}
 <a href="{% url 'trazabilidad' %}">Trazabilidad</a><a href="{% url 'asistente' %}">Asistente</a>
 {% if user.rol == 'administrador' %}<a href="{% url 'rangos' %}">Rangos</a>{% endif %}
 <span class="der">{{ user.get_full_name|default:user.username }} · {{ user.get_rol_display }} · {{ user.cliente }}
-<form method="post" action="{% url 'salir' %}" style="display:inline">{% csrf_token %}<button style="padding:3px 8px;margin-left:8px;background:#ffffff33">Salir</button></form></span></nav>{% endif %}
+<form method="post" action="{% url 'salir' %}" style="display:inline">{% csrf_token %}<button style="padding:3px 8px;margin-left:8px;background:#1d4268;border:1px solid #fff">Salir</button></form></span></nav>{% endif %}
 <main>{% for m in messages %}<div class="msg {{ m.tags }}">{{ m }}</div>{% endfor %}{% block contenido %}{% endblock %}</main>
 </body></html>

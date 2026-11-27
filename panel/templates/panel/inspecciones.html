@@ -1,7 +1,7 @@
 {% extends 'panel/base.html' %}{% block titulo %}Inspecciones{% endblock %}{% block contenido %}
 <h1>Inspecciones</h1>
-<form class="filtros"><input name="lote" placeholder="Lote" value="{{ f.lote }}"><input name="productor" placeholder="Productor o CSG" value="{{ f.productor }}">
-<select name="variedad"><option value="">Todas las variedades</option>{% for v in variedades %}<option value="{{ v.id }}" {% if f.variedad == v.id|stringformat:"s" %}selected{% endif %}>{{ v }}</option>{% endfor %}</select>
-<select name="resultado"><option value="">Todo resultado</option><option {% if f.resultado == 'APROBADO' %}selected{% endif %}>APROBADO</option><option {% if f.resultado == 'OBJETADO' %}selected{% endif %}>OBJETADO</option></select>
-<input type="date" name="desde" value="{{ f.desde }}"><input type="date" name="hasta" value="{{ f.hasta }}"><button>Filtrar</button></form>
+<form class="filtros"><input name="lote" placeholder="Lote" aria-label="Lote" value="{{ f.lote }}"><input name="productor" placeholder="Productor o CSG" aria-label="Productor o CSG" value="{{ f.productor }}">
+<select name="variedad" aria-label="Variedad"><option value="">Todas las variedades</option>{% for v in variedades %}<option value="{{ v.id }}" {% if f.variedad == v.id|stringformat:"s" %}selected{% endif %}>{{ v }}</option>{% endfor %}</select>
+<select name="resultado" aria-label="Resultado"><option value="">Todo resultado</option><option {% if f.resultado == 'APROBADO' %}selected{% endif %}>APROBADO</option><option {% if f.resultado == 'OBJETADO' %}selected{% endif %}>OBJETADO</option></select>
+<input type="date" name="desde" aria-label="Desde" value="{{ f.desde }}"><input type="date" name="hasta" aria-label="Hasta" value="{{ f.hasta }}"><button>Filtrar</button></form>
 {% include 'panel/_tabla.html' with lista=inspecciones %}{% endblock %}

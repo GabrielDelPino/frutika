@@ -1,0 +1,128 @@
+{
+ "fecha": "2026-11-27 14:42",
+ "base": "http://127.0.0.1:8000",
+ "panel_sin_carga": {
+  "Inicio": {
+   "n": 5,
+   "api_p50": 165,
+   "api_p95": 172,
+   "completa_p50": 180,
+   "completa_p95": 191
+  },
+  "Lista (300 filas)": {
+   "n": 5,
+   "api_p50": 226,
+   "api_p95": 252,
+   "completa_p50": 273,
+   "completa_p95": 310
+  },
+  "Filtro por lote": {
+   "n": 5,
+   "api_p50": 60,
+   "api_p95": 64,
+   "completa_p50": 89,
+   "completa_p95": 97
+  },
+  "Detalle": {
+   "n": 5,
+   "api_p50": 61,
+   "api_p95": 154,
+   "completa_p50": 123,
+   "completa_p95": 511
+  },
+  "Trazabilidad": {
+   "n": 5,
+   "api_p50": 71,
+   "api_p95": 315,
+   "completa_p50": 99,
+   "completa_p95": 340
+  },
+  "Alertas": {
+   "n": 5,
+   "api_p50": 50,
+   "api_p95": 55,
+   "completa_p50": 64,
+   "completa_p95": 74
+  }
+ },
+ "tres_tablets_simultaneas": {
+  "segundos_hasta_la_ultima": 37.1,
+  "tablets": [
+   {
+    "segundos_registros": 3.4,
+    "segundos_total": 36.4,
+    "en_servidor": 60,
+    "faltan": 0,
+    "duplicados": 0,
+    "diferencias": 0,
+    "fotos_faltan": 0,
+    "errores": []
+   },
+   {
+    "segundos_registros": 3.4,
+    "segundos_total": 36.8,
+    "en_servidor": 60,
+    "faltan": 0,
+    "duplicados": 0,
+    "diferencias": 0,
+    "fotos_faltan": 0,
+    "errores": []
+   },
+   {
+    "segundos_registros": 3.7,
+    "segundos_total": 36.8,
+    "en_servidor": 60,
+    "faltan": 0,
+    "duplicados": 0,
+    "diferencias": 0,
+    "fotos_faltan": 0,
+    "errores": []
+   }
+  ]
+ },
+ "panel_durante_la_sincronizacion": {
+  "Inicio": {
+   "n": 31,
+   "api_p50": 205,
+   "api_p95": 270,
+   "completa_p50": 228,
+   "completa_p95": 286
+  },
+  "Lista (300 filas)": {
+   "n": 31,
+   "api_p50": 275,
+   "api_p95": 442,
+   "completa_p50": 331,
+   "completa_p95": 478
+  },
+  "Filtro por lote": {
+   "n": 31,
+   "api_p50": 69,
+   "api_p95": 105,
+   "completa_p50": 104,
+   "completa_p95": 148
+  },
+  "Detalle": {
+   "n": 31,
+   "api_p50": 64,
+   "api_p95": 75,
+   "completa_p50": 138,
+   "completa_p95": 155
+  },
+  "Trazabilidad": {
+   "n": 31,
+   "api_p50": 78,
+   "api_p95": 126,
+   "completa_p50": 105,
+   "completa_p95": 153
+  },
+  "Alertas": {
+   "n": 31,
+   "api_p50": 57,
+   "api_p95": 99,
+   "completa_p50": 77,
+   "completa_p95": 119
+  }
+ },
+ "aprobado": true
+}

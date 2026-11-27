@@ -1,0 +1,69 @@
+{
+ "fecha": "2026-11-27 14:47",
+ "herramienta": "axe-core 4.10.3",
+ "etiquetas": [
+  "wcag2a",
+  "wcag2aa",
+  "wcag21a",
+  "wcag21aa",
+  "wcag22aa"
+ ],
+ "paginas": {
+  "App: ingreso": {
+   "reglas_aprobadas": 12,
+   "incompletas_revisar_a_mano": 0,
+   "violaciones": []
+  },
+  "App: inicio y lista": {
+   "reglas_aprobadas": 10,
+   "incompletas_revisar_a_mano": 0,
+   "violaciones": []
+  },
+  "App: formulario de inspección": {
+   "reglas_aprobadas": 12,
+   "incompletas_revisar_a_mano": 1,
+   "violaciones": []
+  },
+  "Panel: ingreso": {
+   "reglas_aprobadas": 15,
+   "incompletas_revisar_a_mano": 0,
+   "violaciones": []
+  },
+  "Panel: inicio": {
+   "reglas_aprobadas": 14,
+   "incompletas_revisar_a_mano": 0,
+   "violaciones": []
+  },
+  "Panel: inspecciones": {
+   "reglas_aprobadas": 22,
+   "incompletas_revisar_a_mano": 0,
+   "violaciones": []
+  },
+  "Panel: alertas": {
+   "reglas_aprobadas": 14,
+   "incompletas_revisar_a_mano": 0,
+   "violaciones": []
+  },
+  "Panel: trazabilidad": {
+   "reglas_aprobadas": 18,
+   "incompletas_revisar_a_mano": 0,
+   "violaciones": []
+  },
+  "Panel: sin permiso (rangos con rol supervisor)": {
+   "reglas_aprobadas": 12,
+   "incompletas_revisar_a_mano": 0,
+   "violaciones": []
+  },
+  "Panel: detalle": {
+   "reglas_aprobadas": 16,
+   "incompletas_revisar_a_mano": 0,
+   "violaciones": []
+  },
+  "Panel: rangos (administrador)": {
+   "reglas_aprobadas": 22,
+   "incompletas_revisar_a_mano": 0,
+   "violaciones": []
+  }
+ },
+ "total_violaciones": 0
+}

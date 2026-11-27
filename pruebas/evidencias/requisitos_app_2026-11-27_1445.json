@@ -1,0 +1,57 @@
+{
+ "fecha": "2026-11-27 14:45",
+ "base": "http://127.0.0.1:8000",
+ "PR-24_catalogo": {
+  "guardado_en_la_tablet": {
+   "variedades": 4,
+   "mercados": 4,
+   "defectos": 17,
+   "variedades_con_rangos": 4
+  },
+  "ofrecido_sin_red": {
+   "variedades": 4,
+   "mercados": 4,
+   "defectos": 17
+  },
+  "aprobado": true
+ },
+ "PR-25_foto": {
+  "original": {
+   "ancho": 4000,
+   "alto": 3000,
+   "bytes": 1147409
+  },
+  "guardada": {
+   "inspeccion": true,
+   "foto_de_la_inspeccion": true,
+   "ancho": 1280,
+   "alto": 960,
+   "bytes": 18140
+  },
+  "aprobado": true
+ },
+ "PR-26_edicion_durante_envio": {
+  "brix_en_cada_envio": [
+   {
+    "ebf50ec6-cbc9-482b-88d9-8528a68550c9": 11
+   },
+   {
+    "ebf50ec6-cbc9-482b-88d9-8528a68550c9": 14.5
+   }
+  ],
+  "primer_envio": {
+   "enviados": 2,
+   "confirmados": 1,
+   "errores": []
+  },
+  "estado_final": {
+   "estado": "sincronizado",
+   "version": 2
+  },
+  "brix_en_el_servidor": "14.50",
+  "duplicados": 0,
+  "diferencias": [],
+  "aprobado": true
+ },
+ "errores_js": []
+}
