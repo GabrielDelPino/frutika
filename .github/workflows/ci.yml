@@ -6,6 +6,10 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+# El token del flujo solo puede leer el repositorio.
+permissions:
+  contents: read
+  pull-requests: read
 jobs:
   pruebas:
     runs-on: ubuntu-latest
@@ -45,3 +49,15 @@ jobs:
       - uses: gitleaks/gitleaks-action@v2
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  seguridad:
+    # Análisis estático del código (bandit, falla con hallazgos de severidad media o alta) y de vulnerabilidades
+    # conocidas en las dependencias (pip-audit, falla si alguna tiene una vulnerabilidad publicada).
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - run: pip install bandit pip-audit
+      - run: bandit -r api asistente calidad core frutika panel -ll -x '*/migrations/*'
+      - run: pip-audit -r requirements.txt
