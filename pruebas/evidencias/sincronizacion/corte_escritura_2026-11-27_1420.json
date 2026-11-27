@@ -1,0 +1,249 @@
+{
+ "fecha": "2026-11-27 14:19",
+ "base": "http://127.0.0.1:8000",
+ "A_corte_en_la_tablet": [
+  {
+   "corrida": 1,
+   "lote": "K14191",
+   "corte_s": 0.55,
+   "guardados_segun_la_app_antes_del_corte": 25,
+   "procesos_terminados": 1,
+   "tras_reabrir": {
+    "registros": 27,
+    "fotos": 27,
+    "sin_foto": 0,
+    "fotos_sueltas": 0,
+    "tamanos_foto": [
+     282696,
+     293436,
+     299072,
+     310603,
+     296746,
+     307237
+    ],
+    "incompletos": 0
+   },
+   "integro": true,
+   "segundos_sincronizar": 2.2,
+   "estado_final": {
+    "total": 27,
+    "reg": 27,
+    "fotos": 27
+   },
+   "conciliacion": {
+    "locales": 27,
+    "en_servidor_de_este_dispositivo": 27,
+    "faltan_en_servidor": [],
+    "fotos_faltan_en_servidor": 0,
+    "duplicados_en_servidor": 0,
+    "diferencias_de_contenido": []
+   },
+   "aprobado": true
+  },
+  {
+   "corrida": 2,
+   "lote": "K14192",
+   "corte_s": 0.59,
+   "guardados_segun_la_app_antes_del_corte": 24,
+   "procesos_terminados": 1,
+   "tras_reabrir": {
+    "registros": 25,
+    "fotos": 25,
+    "sin_foto": 0,
+    "fotos_sueltas": 0,
+    "tamanos_foto": [
+     296746,
+     299072,
+     282696,
+     307237,
+     310603,
+     293436
+    ],
+    "incompletos": 0
+   },
+   "integro": true,
+   "segundos_sincronizar": 2.2,
+   "estado_final": {
+    "total": 25,
+    "reg": 25,
+    "fotos": 25
+   },
+   "conciliacion": {
+    "locales": 25,
+    "en_servidor_de_este_dispositivo": 25,
+    "faltan_en_servidor": [],
+    "fotos_faltan_en_servidor": 0,
+    "duplicados_en_servidor": 0,
+    "diferencias_de_contenido": []
+   },
+   "aprobado": true
+  },
+  {
+   "corrida": 3,
+   "lote": "K14193",
+   "corte_s": 0.77,
+   "guardados_segun_la_app_antes_del_corte": 33,
+   "procesos_terminados": 1,
+   "tras_reabrir": {
+    "registros": 36,
+    "fotos": 36,
+    "sin_foto": 0,
+    "fotos_sueltas": 0,
+    "tamanos_foto": [
+     307237,
+     310603,
+     282696,
+     299072,
+     293436,
+     296746
+    ],
+    "incompletos": 0
+   },
+   "integro": true,
+   "segundos_sincronizar": 3.1,
+   "estado_final": {
+    "total": 36,
+    "reg": 36,
+    "fotos": 36
+   },
+   "conciliacion": {
+    "locales": 36,
+    "en_servidor_de_este_dispositivo": 36,
+    "faltan_en_servidor": [],
+    "fotos_faltan_en_servidor": 0,
+    "duplicados_en_servidor": 0,
+    "diferencias_de_contenido": []
+   },
+   "aprobado": true
+  },
+  {
+   "corrida": 4,
+   "lote": "K14194",
+   "corte_s": 0.24,
+   "guardados_segun_la_app_antes_del_corte": 9,
+   "procesos_terminados": 1,
+   "tras_reabrir": {
+    "registros": 10,
+    "fotos": 10,
+    "sin_foto": 0,
+    "fotos_sueltas": 0,
+    "tamanos_foto": [
+     282696,
+     307237,
+     296746,
+     310603,
+     299072,
+     293436
+    ],
+    "incompletos": 0
+   },
+   "integro": true,
+   "segundos_sincronizar": 0.9,
+   "estado_final": {
+    "total": 10,
+    "reg": 10,
+    "fotos": 10
+   },
+   "conciliacion": {
+    "locales": 10,
+    "en_servidor_de_este_dispositivo": 10,
+    "faltan_en_servidor": [],
+    "fotos_faltan_en_servidor": 0,
+    "duplicados_en_servidor": 0,
+    "diferencias_de_contenido": []
+   },
+   "aprobado": true
+  },
+  {
+   "corrida": 5,
+   "lote": "K14195",
+   "corte_s": 0.15,
+   "guardados_segun_la_app_antes_del_corte": 5,
+   "procesos_terminados": 1,
+   "tras_reabrir": {
+    "registros": 6,
+    "fotos": 6,
+    "sin_foto": 0,
+    "fotos_sueltas": 0,
+    "tamanos_foto": [
+     310603,
+     282696,
+     293436,
+     296746,
+     307237,
+     299072
+    ],
+    "incompletos": 0
+   },
+   "integro": true,
+   "segundos_sincronizar": 0.6,
+   "estado_final": {
+    "total": 6,
+    "reg": 6,
+    "fotos": 6
+   },
+   "conciliacion": {
+    "locales": 6,
+    "en_servidor_de_este_dispositivo": 6,
+    "faltan_en_servidor": [],
+    "fotos_faltan_en_servidor": 0,
+    "duplicados_en_servidor": 0,
+    "diferencias_de_contenido": []
+   },
+   "aprobado": true
+  }
+ ],
+ "B_confirmacion_perdida": {
+  "respuesta_perdida_status": [
+   200
+  ],
+  "segundos": 16.7,
+  "estado_final": {
+   "total": 60,
+   "reg": 60,
+   "fotos": 60
+  },
+  "conciliacion": {
+   "locales": 60,
+   "en_servidor_de_este_dispositivo": 60,
+   "faltan_en_servidor": [],
+   "fotos_faltan_en_servidor": 0,
+   "duplicados_en_servidor": 0,
+   "diferencias_de_contenido": []
+  },
+  "errores_vistos_por_la_tablet": [
+   "Failed to fetch"
+  ],
+  "aprobado": true
+ },
+ "C_caida_del_servidor": {
+  "caidas": [
+   {
+    "hora": "14:20:18",
+    "procesos": 2,
+    "registros_visibles_al_caer": 0,
+    "registros_en_el_servidor_1_s_despues": 0
+   }
+  ],
+  "registros_por_envio_en_el_servidor": [
+   50,
+   10
+  ],
+  "segundos": 6.5,
+  "estado_final": {
+   "total": 60,
+   "reg": 60,
+   "fotos": 60
+  },
+  "conciliacion": {
+   "locales": 60,
+   "en_servidor_de_este_dispositivo": 60,
+   "faltan_en_servidor": [],
+   "fotos_faltan_en_servidor": 0,
+   "duplicados_en_servidor": 0,
+   "diferencias_de_contenido": []
+  },
+  "errores_vistos_por_la_tablet": [],
+  "aprobado": true
+ }
+}

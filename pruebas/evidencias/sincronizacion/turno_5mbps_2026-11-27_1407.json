@@ -1,0 +1,116 @@
+{
+ "fecha": "2026-11-27 14:10",
+ "base": "http://127.0.0.1:8000",
+ "red": {
+  "subida_mbps": 5.0,
+  "bajada_mbps": 10.0,
+  "latencia_navegador_ms": 20.0
+ },
+ "repeticiones": 5,
+ "completas": 5,
+ "segundos_total": {
+  "min": 32.97,
+  "mediana": 33.12,
+  "max": 33.2,
+  "desv_est": 0.1
+ },
+ "segundos_registros_max": 1.37,
+ "mb_por_turno": 17.9,
+ "resultados": [
+  {
+   "rep": 1,
+   "lote": "T14071",
+   "registros": 60,
+   "bytes_fotos": 17897900,
+   "segundos_registros": 1.37,
+   "segundos_total": 32.99,
+   "cumple_120s": true,
+   "envios": 1,
+   "errores_en_envios": [],
+   "errores_js": [],
+   "conciliacion": {
+    "en_servidor_de_este_dispositivo": 60,
+    "faltan_en_servidor": [],
+    "fotos_faltan_en_servidor": 0,
+    "duplicados_en_servidor": 0,
+    "diferencias_de_contenido": []
+   }
+  },
+  {
+   "rep": 2,
+   "lote": "T14082",
+   "registros": 60,
+   "bytes_fotos": 17897900,
+   "segundos_registros": 1.37,
+   "segundos_total": 33.2,
+   "cumple_120s": true,
+   "envios": 1,
+   "errores_en_envios": [],
+   "errores_js": [],
+   "conciliacion": {
+    "en_servidor_de_este_dispositivo": 60,
+    "faltan_en_servidor": [],
+    "fotos_faltan_en_servidor": 0,
+    "duplicados_en_servidor": 0,
+    "diferencias_de_contenido": []
+   }
+  },
+  {
+   "rep": 3,
+   "lote": "T14083",
+   "registros": 60,
+   "bytes_fotos": 17897900,
+   "segundos_registros": 1.36,
+   "segundos_total": 33.16,
+   "cumple_120s": true,
+   "envios": 1,
+   "errores_en_envios": [],
+   "errores_js": [],
+   "conciliacion": {
+    "en_servidor_de_este_dispositivo": 60,
+    "faltan_en_servidor": [],
+    "fotos_faltan_en_servidor": 0,
+    "duplicados_en_servidor": 0,
+    "diferencias_de_contenido": []
+   }
+  },
+  {
+   "rep": 4,
+   "lote": "T14094",
+   "registros": 60,
+   "bytes_fotos": 17897900,
+   "segundos_registros": 1.36,
+   "segundos_total": 33.12,
+   "cumple_120s": true,
+   "envios": 1,
+   "errores_en_envios": [],
+   "errores_js": [],
+   "conciliacion": {
+    "en_servidor_de_este_dispositivo": 60,
+    "faltan_en_servidor": [],
+    "fotos_faltan_en_servidor": 0,
+    "duplicados_en_servidor": 0,
+    "diferencias_de_contenido": []
+   }
+  },
+  {
+   "rep": 5,
+   "lote": "T14105",
+   "registros": 60,
+   "bytes_fotos": 17897900,
+   "segundos_registros": 1.14,
+   "segundos_total": 32.97,
+   "cumple_120s": true,
+   "envios": 1,
+   "errores_en_envios": [],
+   "errores_js": [],
+   "conciliacion": {
+    "en_servidor_de_este_dispositivo": 60,
+    "faltan_en_servidor": [],
+    "fotos_faltan_en_servidor": 0,
+    "duplicados_en_servidor": 0,
+    "diferencias_de_contenido": []
+   }
+  }
+ ]
+}

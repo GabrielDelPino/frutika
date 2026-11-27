@@ -1,0 +1,171 @@
+{
+ "fecha": "2026-11-27 14:15",
+ "base": "http://127.0.0.1:8000",
+ "red": {
+  "variable": true,
+  "subida_mbps": 5,
+  "bajada_mbps": 10,
+  "latencia_navegador_ms": 20
+ },
+ "repeticiones": 3,
+ "completas": 3,
+ "segundos_total": {
+  "min": 39.67,
+  "mediana": 41.31,
+  "max": 43.55,
+  "desv_est": 1.95
+ },
+ "segundos_registros_max": 1.38,
+ "mb_por_turno": 17.9,
+ "resultados": [
+  {
+   "rep": 1,
+   "lote": "T14131",
+   "registros": 60,
+   "bytes_fotos": 17897900,
+   "segundos_registros": 1.13,
+   "segundos_total": 39.67,
+   "cumple_120s": true,
+   "envios": 2,
+   "cambios_de_red": [
+    {
+     "t": 5.1,
+     "subida_mbps": 4.7
+    },
+    {
+     "t": 10.1,
+     "subida_mbps": 5.4
+    },
+    {
+     "t": 15.2,
+     "red": "corte"
+    },
+    {
+     "t": 25.1,
+     "subida_mbps": 7.5
+    },
+    {
+     "t": 30.2,
+     "subida_mbps": 4.8
+    },
+    {
+     "t": 35.3,
+     "subida_mbps": 5.0
+    }
+   ],
+   "errores_en_envios": [
+    "Failed to fetch"
+   ],
+   "errores_js": [],
+   "conciliacion": {
+    "en_servidor_de_este_dispositivo": 60,
+    "faltan_en_servidor": [],
+    "fotos_faltan_en_servidor": 0,
+    "duplicados_en_servidor": 0,
+    "diferencias_de_contenido": []
+   }
+  },
+  {
+   "rep": 2,
+   "lote": "T14142",
+   "registros": 60,
+   "bytes_fotos": 17897900,
+   "segundos_registros": 1.38,
+   "segundos_total": 41.31,
+   "cumple_120s": true,
+   "envios": 2,
+   "cambios_de_red": [
+    {
+     "t": 5.1,
+     "subida_mbps": 5.5
+    },
+    {
+     "t": 10.2,
+     "subida_mbps": 3.1
+    },
+    {
+     "t": 15.1,
+     "red": "corte"
+    },
+    {
+     "t": 25.0,
+     "subida_mbps": 5.1
+    },
+    {
+     "t": 30.1,
+     "subida_mbps": 5.8
+    },
+    {
+     "t": 35.2,
+     "subida_mbps": 6.8
+    },
+    {
+     "t": 40.2,
+     "subida_mbps": 2.6
+    }
+   ],
+   "errores_en_envios": [
+    "Failed to fetch"
+   ],
+   "errores_js": [],
+   "conciliacion": {
+    "en_servidor_de_este_dispositivo": 60,
+    "faltan_en_servidor": [],
+    "fotos_faltan_en_servidor": 0,
+    "duplicados_en_servidor": 0,
+    "diferencias_de_contenido": []
+   }
+  },
+  {
+   "rep": 3,
+   "lote": "T14153",
+   "registros": 60,
+   "bytes_fotos": 17897900,
+   "segundos_registros": 1.36,
+   "segundos_total": 43.55,
+   "cumple_120s": true,
+   "envios": 2,
+   "cambios_de_red": [
+    {
+     "t": 5.1,
+     "subida_mbps": 3.8
+    },
+    {
+     "t": 10.2,
+     "subida_mbps": 2.5
+    },
+    {
+     "t": 15.2,
+     "red": "corte"
+    },
+    {
+     "t": 25.1,
+     "subida_mbps": 6.9
+    },
+    {
+     "t": 30.1,
+     "subida_mbps": 6.2
+    },
+    {
+     "t": 35.2,
+     "subida_mbps": 2.3
+    },
+    {
+     "t": 40.2,
+     "subida_mbps": 7.9
+    }
+   ],
+   "errores_en_envios": [
+    "Failed to fetch"
+   ],
+   "errores_js": [],
+   "conciliacion": {
+    "en_servidor_de_este_dispositivo": 60,
+    "faltan_en_servidor": [],
+    "fotos_faltan_en_servidor": 0,
+    "duplicados_en_servidor": 0,
+    "diferencias_de_contenido": []
+   }
+  }
+ ]
+}

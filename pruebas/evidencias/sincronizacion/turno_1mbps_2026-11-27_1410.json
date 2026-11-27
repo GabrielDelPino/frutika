@@ -1,0 +1,40 @@
+{
+ "fecha": "2026-11-27 14:13",
+ "base": "http://127.0.0.1:8000",
+ "red": {
+  "subida_mbps": 1.0,
+  "bajada_mbps": 2.0,
+  "latencia_navegador_ms": 20.0
+ },
+ "repeticiones": 1,
+ "completas": 1,
+ "segundos_total": {
+  "min": 148.46,
+  "mediana": 148.46,
+  "max": 148.46,
+  "desv_est": 0
+ },
+ "segundos_registros_max": 1.59,
+ "mb_por_turno": 17.9,
+ "resultados": [
+  {
+   "rep": 1,
+   "lote": "T14101",
+   "registros": 60,
+   "bytes_fotos": 17897900,
+   "segundos_registros": 1.59,
+   "segundos_total": 148.46,
+   "cumple_120s": false,
+   "envios": 1,
+   "errores_en_envios": [],
+   "errores_js": [],
+   "conciliacion": {
+    "en_servidor_de_este_dispositivo": 60,
+    "faltan_en_servidor": [],
+    "fotos_faltan_en_servidor": 0,
+    "duplicados_en_servidor": 0,
+    "diferencias_de_contenido": []
+   }
+  }
+ ]
+}
