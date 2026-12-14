@@ -1,17 +1,33 @@
-{% extends 'panel/base.html' %}{% block titulo %}Inicio{% endblock %}{% block contenido %}
-<h1>Resumen del día</h1>
-<div class="tarjetas">
-<div class="tarjeta"><div class="n">{{ hoy.total }}</div><div class="l">Inspecciones de hoy</div></div>
-<div class="tarjeta"><div class="n mal">{{ hoy.objetadas }}</div><div class="l">Objetadas hoy</div></div>
-<div class="tarjeta"><div class="n aviso">{{ hoy.fuera }}</div><div class="l">Con valores fuera de rango hoy</div></div>
-<div class="tarjeta"><div class="n">{{ total }}</div><div class="l">Inspecciones en total</div></div>
-<div class="tarjeta"><div class="n">{{ conflictos }}</div><div class="l">Conflictos de sincronización registrados</div></div>
+{% extends 'panel/base.html' %}{% block titulo %}Control operativo{% endblock %}{% block contenido %}
+<h1>Control operativo de calidad</h1>
+<p class="sub"><small>Lo que requiere su revisión hoy. Desde el detalle de cada inspección puede corregirla con motivo.</small></p>
+<style>.tarjetas.sup .tarjeta:nth-child(n){border-top-color:var(--primario)}.tarjetas.sup .tarjeta:nth-child(2){border-top-color:var(--rojo)}.tarjetas.sup .tarjeta:nth-child(3){border-top-color:#c98a00}.tarjetas.sup .tarjeta:nth-child(4){border-top-color:var(--verde)}
+.atencion{background:#fff;border-radius:var(--radio);box-shadow:var(--sombra);padding:6px 18px;margin:8px 0 18px}
+.atencion .fila{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid #e6eaf3}.atencion .fila:last-child{border-bottom:0}
+.atencion .fila .info{flex:1}.atencion .fila b{font-size:1.02rem}.atencion .fila small{display:block;color:var(--gris);margin-top:2px}
+.rapidos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:8px 0 22px}
+.rapidos a{background:#fff;border-radius:var(--radio);box-shadow:var(--sombra);padding:14px 16px;text-decoration:none;color:var(--primario-osc);font-weight:600;border:1px solid #e1e6f2}.rapidos a:hover{background:#eef2ff}</style>
+<div class="tarjetas sup">
+<div class="tarjeta"><div class="n">{{ hoy }}</div><div class="l">Inspecciones de hoy</div></div>
+<div class="tarjeta"><div class="n mal">{{ n_sin_corregir }}</div><div class="l">Objetadas por revisar</div></div>
+<div class="tarjeta"><div class="n aviso">{{ n_alertas }}</div><div class="l">Alertas pendientes por lote</div></div>
+<div class="tarjeta"><div class="n ok">{{ corregidas }}</div><div class="l">Inspecciones corregidas</div></div>
 </div>
-<div class="grid2"><div><h2>Alertas pendientes por lote</h2>
+<h2>Requieren atención</h2>
+<div class="atencion">
+{% for x in atencion %}<div class="fila"><div class="info"><b>{{ x.insp.lote.codigo }} · {{ x.insp.lote.variedad }}</b> <span class="badge OBJETADO">OBJETADO</span>
+<small>{{ x.motivo }}{% if x.mas %} (y {{ x.mas }} más){% endif %} · {{ x.insp.registrada_en|date:"d-m H:i" }} · {{ x.insp.operario }}</small></div>
+<a class="boton" href="{% url 'detalle' x.insp.pk %}">Revisar</a></div>
+{% empty %}<p>No hay inspecciones objetadas pendientes de revisión.</p>{% endfor %}
+</div>
+{% if n_sin_corregir > 8 %}<p><small>Se muestran las 8 más recientes. <a href="{% url 'inspecciones' %}?resultado=OBJETADO">Ver todas las objetadas</a>.</small></p>{% endif %}
+<h2>Alertas pendientes por lote</h2>
 <table><tr><th>Lote</th><th>Variedad</th><th>Defectos del lote</th><th>Umbral</th></tr>
 {% for a in alertas %}<tr><td><a href="{% url 'trazabilidad' %}?lote={{ a.lote.codigo }}">{{ a.lote.codigo }}</a></td><td>{{ a.umbral.variedad }}</td><td class="mal">{{ a.defectos_pct_lote }} %</td><td>{{ a.umbral.defectos_pct_max }} %</td></tr>
-{% empty %}<tr><td colspan="4">Sin alertas pendientes.</td></tr>{% endfor %}</table></div>
-<div><h2>Últimas sincronizaciones</h2><table><tr><th>Hora</th><th>Usuario</th><th>Dispositivo</th><th>Recibidos</th><th>Estado</th></tr>
+{% empty %}<tr><td colspan="4">Sin alertas pendientes.</td></tr>{% endfor %}</table>
+<h2>Accesos rápidos</h2>
+<div class="rapidos"><a href="{% url 'inspecciones' %}">Inspecciones</a><a href="{% url 'alertas' %}">Gestionar alertas</a><a href="{% url 'lotes' %}">Consultar lotes</a><a href="{% url 'trazabilidad' %}">Trazabilidad</a></div>
+<h2>Últimas sincronizaciones</h2><table><tr><th>Hora</th><th>Usuario</th><th>Dispositivo</th><th>Recibidos</th><th>Estado</th></tr>
 {% for s in sincs %}<tr><td>{{ s.iniciada_en|date:"d-m H:i:s" }}</td><td>{{ s.usuario }}</td><td>{{ s.dispositivo }}</td><td>{{ s.n_registros }} ({{ s.n_creados }} nuevos, {{ s.n_sin_cambios }} repetidos)</td><td>{{ s.estado }}</td></tr>
-{% empty %}<tr><td colspan="5">Aún no hay sincronizaciones.</td></tr>{% endfor %}</table></div></div>
-<h2>Últimas inspecciones</h2>{% include 'panel/_tabla.html' with lista=ultimas %}{% endblock %}
+{% empty %}<tr><td colspan="5">Aún no hay sincronizaciones.</td></tr>{% endfor %}</table>
+<p><small>Conflictos de sincronización registrados: {{ conflictos }}.</small></p>{% endblock %}

@@ -1,1 +1,62 @@
-{% extends 'panel/base.html' %}{% block titulo %}Asistente{% endblock %}{% block contenido %}<h1>Asistente</h1><p>En construcción.</p>{% endblock %}
+{% extends 'panel/base.html' %}{% block titulo %}Asistente{% endblock %}{% block contenido %}
+<style>
+.asist{max-width:900px}
+.asist .intro{display:flex;gap:14px;align-items:flex-start;border-left:5px solid var(--primario)}
+.asist .intro p{margin:0 0 6px}.asist .intro p:last-child{margin:0}
+.asist textarea{width:100%;min-height:5rem;resize:vertical;font-size:1.02rem}
+.asist .ej{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0;padding:0;list-style:none}
+.asist .ej button{background:var(--primario-claro);color:var(--primario-osc);border:1px solid #c9d3f1;padding:6px 13px;font-size:.85rem;font-weight:500;border-radius:999px}
+.asist .ej button:hover{background:#d8e0f8;color:var(--primario-osc)}
+.asist .envio{display:flex;align-items:center;gap:12px;margin:10px 0 4px}.asist .envio button{padding:10px 26px}
+.asist .respuesta{margin-top:16px;border-top:5px solid var(--verde)}
+.asist .respuesta.sin{border-top-color:#c98a00}
+.asist .respuesta h2{margin:0 0 8px;font-size:.78rem;text-transform:uppercase;letter-spacing:.6px;color:var(--gris)}
+.asist .titular{font-size:1.1rem;margin:0 0 12px}
+.asist .ficha{margin-top:12px;background:#f7f9fd;border:1px solid var(--linea);border-radius:12px;padding:12px 16px}
+.asist .ficha h3{margin:0 0 6px;font-size:1rem;color:var(--primario-osc)}.asist .texto{white-space:pre-wrap;margin:6px 0}
+.asist .meta{color:var(--gris);font-size:.85rem}
+.asist .aviso{background:#fff3d6;color:#1c2430;border-radius:10px;padding:9px 12px;margin:8px 0;border-left:4px solid #c98a00}
+.asist .legal{border-left:4px solid var(--primario);padding:8px 12px;margin:14px 0 0;background:var(--primario-claro);border-radius:0 10px 10px 0;font-size:.9rem}
+.asist table{margin-top:6px}
+</style>
+<h1>Asistente</h1>
+<div class="asist">
+<div class="caja intro"><div><p>{{ alcance }}</p>
+<p class="meta">Responde solo con la base cargada del SAG y con sus datos registrados en Frutika. No usa internet ni inventa información.</p></div></div>
+<form method="post" class="caja" style="margin-top:12px">{% csrf_token %}
+<label for="pregunta"><b>Su pregunta</b></label>
+<textarea id="pregunta" name="pregunta" maxlength="{{ maximo }}" required>{{ pregunta }}</textarea>
+<p class="envio"><button type="submit">Consultar</button> <small>Máximo {{ maximo }} caracteres.</small></p>
+<p class="meta" id="ejemplos-titulo">Ejemplos (se copian a la pregunta):</p>
+<ul class="ej" aria-labelledby="ejemplos-titulo">{% for e in ejemplos %}<li><button type="button" class="ejemplo" data-texto="{{ e }}">{{ e }}</button></li>{% endfor %}</ul>
+</form>
+{% if respuesta %}
+<section aria-labelledby="respuesta-titulo" role="region" class="caja respuesta{% if not respuesta.respondio %} sin{% endif %}" aria-live="polite">
+<h2 id="respuesta-titulo">Respuesta</h2>
+{% if respuesta.tipo == 'sag' %}
+  <p class="titular {% if respuesta.respondio %}ok{% else %}aviso{% endif %}"><b>{{ respuesta.mensaje }}</b></p>
+  {% for b in respuesta.bloques %}
+  <article class="ficha"><h3>{{ b.titulo }}</h3>
+  {% if b.desactualizada %}<p class="aviso">Este documento tiene más de un año desde su fecha de consulta y puede estar desactualizado.</p>{% endif %}
+  <p class="texto">{{ b.texto }}</p>
+  <p class="meta">Documento fuente: {{ b.fuente }}. Fecha de consulta: {{ b.fecha_consulta }}. <a href="{{ b.enlace }}" target="_blank" rel="noopener noreferrer">Abrir en el SAG (se abre en una pestaña nueva)</a></p></article>
+  {% endfor %}
+  {% if not respuesta.respondio and respuesta.enlace_buscador %}<p><a class="boton" href="{{ respuesta.enlace_buscador }}" target="_blank" rel="noopener noreferrer">Buscar en Requisitos por País del SAG (pestaña nueva)</a></p>{% endif %}
+  <div class="legal">{% for a in respuesta.avisos %}<p style="margin:2px 0">{{ a }}</p>{% endfor %}</div>
+{% elif respuesta.tipo == 'datos' %}
+  <p class="titular {% if respuesta.respondio %}ok{% else %}aviso{% endif %}"><b>{{ respuesta.mensaje }}</b></p>
+  <p class="meta">Fuente: sus inspecciones registradas en Frutika. Es información registrada, no una decisión.</p>
+{% else %}
+  <p class="aviso">{{ respuesta.mensaje }}</p>
+{% endif %}
+</section>
+{% endif %}
+{% if recientes %}<h2>Mis últimas consultas</h2>
+<table><caption class="meta" style="text-align:left;caption-side:top">Sus cinco consultas más recientes</caption>
+<thead><tr><th scope="col">Fecha</th><th scope="col">Pregunta</th><th scope="col">Tipo</th><th scope="col">Resultado</th></tr></thead>
+<tbody>{% for c in recientes %}<tr><td>{{ c.creada_en|date:"d-m-Y H:i" }}</td><td>{{ c.pregunta }}</td><td>{{ c.get_tipo_display }}</td><td>{% if c.respondio %}Respondió{% else %}No respondió{% endif %}</td></tr>{% endfor %}</tbody></table>{% endif %}
+</div>
+<script>
+document.querySelectorAll('.ejemplo').forEach(function(b){b.addEventListener('click',function(){var t=document.getElementById('pregunta');t.value=b.dataset.texto;t.focus();});});
+</script>
+{% endblock %}

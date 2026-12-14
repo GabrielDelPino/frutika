@@ -1,20 +1,26 @@
 // Almacenamiento local (IndexedDB). Una inspección y su foto se guardan en la misma transacción:
 // o quedan ambas o ninguna (guardado atómico).
-const NOMBRE = 'frutika', VERSION = 1;
+const NOMBRE = 'frutika', VERSION = 2;
 let conexion = null;
 
 export function abrir() {
   if (conexion) return Promise.resolve(conexion);
   return new Promise((ok, mal) => {
     const r = indexedDB.open(NOMBRE, VERSION);
-    r.onupgradeneeded = () => {
+    r.onupgradeneeded = (e) => {
       const db = r.result;
-      db.createObjectStore('config');
-      const i = db.createObjectStore('inspecciones', { keyPath: 'id' });
-      i.createIndex('estado', 'estado');
-      const f = db.createObjectStore('fotos', { keyPath: 'id' });
-      f.createIndex('inspeccion_id', 'inspeccion_id');
-      f.createIndex('estado', 'estado');
+      if (e.oldVersion < 1) {
+        db.createObjectStore('config');
+        const i = db.createObjectStore('inspecciones', { keyPath: 'id' });
+        i.createIndex('estado', 'estado');
+        const f = db.createObjectStore('fotos', { keyPath: 'id' });
+        f.createIndex('inspeccion_id', 'inspeccion_id');
+        f.createIndex('estado', 'estado');
+      }
+      if (e.oldVersion < 2) {   // recepción de lotes (rol Recepcionista); las tablets con la versión 1 conservan sus datos
+        const rc = db.createObjectStore('recepciones', { keyPath: 'id' });
+        rc.createIndex('estado', 'estado');
+      }
     };
     r.onsuccess = () => { conexion = r.result; ok(conexion); };
     r.onerror = () => mal(r.error);
@@ -83,9 +89,32 @@ export async function marcarFoto(id, estado) {
   if (f) s.put({ ...f, estado });
   await hecho(t);
 }
+export async function guardarRecepcion(rec) {
+  const db = await abrir();
+  const t = db.transaction('recepciones', 'readwrite');
+  t.objectStore('recepciones').put(rec);
+  await hecho(t);
+}
+export async function actualizarRecepcion(id, cambios) {
+  const db = await abrir();
+  const t = db.transaction('recepciones', 'readwrite');
+  const s = t.objectStore('recepciones');
+  const actual = await pedir(s.get(id));
+  if (actual) s.put({ ...actual, ...cambios });
+  await hecho(t);
+}
+export async function recepciones() {
+  const db = await abrir();
+  const todas = await pedir(db.transaction('recepciones').objectStore('recepciones').getAll());
+  return todas.sort((a, b) => (b.recibida_en || '').localeCompare(a.recibida_en || ''));
+}
+export async function recepcionesPorEstado(estado) {
+  const db = await abrir();
+  return pedir(db.transaction('recepciones').objectStore('recepciones').index('estado').getAll(estado));
+}
 export async function borrarTodo() {
   const db = await abrir();
-  const t = db.transaction(['inspecciones', 'fotos', 'config'], 'readwrite');
-  ['inspecciones', 'fotos', 'config'].forEach(s => t.objectStore(s).clear());
+  const t = db.transaction(['inspecciones', 'fotos', 'config', 'recepciones'], 'readwrite');
+  ['inspecciones', 'fotos', 'config', 'recepciones'].forEach(s => t.objectStore(s).clear());
   await hecho(t);
 }

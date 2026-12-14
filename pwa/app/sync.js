@@ -49,8 +49,10 @@ function cuerpo(insp) {
   const ts = insp.confirmado_en
     ? Object.fromEntries(Object.entries(insp.campos_ts || {}).filter(([, t]) => t > insp.confirmado_en))
     : insp.campos_ts;
-  return { id: insp.id, registrada_en: insp.registrada_en, lote: insp.lote, valores: insp.valores,
+  const c = { id: insp.id, registrada_en: insp.registrada_en, lote: insp.lote, valores: insp.valores,
     defectos: insp.defectos, campos_ts: ts };
+  if (insp.sugerencia_vision) c.sugerencia_vision = insp.sugerencia_vision;   // spec 005: opcional
+  return c;
 }
 
 export async function sincronizar(motivo = 'manual') {
@@ -64,6 +66,24 @@ export async function sincronizar(motivo = 'manual') {
   const inicio = new Date(), t0 = performance.now();
   const resumen = { motivo, inicio: inicio.toISOString(), enviados: 0, confirmados: 0, rechazados: 0, fotos: 0, errores: [] };
   try {
+    const recs = (await db.recepcionesPorEstado('pendiente')).sort((a, b) => a.recibida_en.localeCompare(b.recibida_en));
+    for (let i = 0; i < recs.length; i += LOTE) {
+      const grupo = recs.slice(i, i + LOTE);
+      const revs = Object.fromEntries(grupo.map(g => [g.id, g.rev]));
+      const r = await api('recepciones/', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ recepciones: grupo.map(({ id, codigo, variedad_id, productor, csg, guia_despacho, cuartel, peso_kg, bins, recibida_en }) =>
+          ({ id, codigo, variedad_id, productor, csg, guia_despacho, cuartel, peso_kg, bins, recibida_en })) }) });
+      if (!r.ok) throw new Error('El servidor respondió ' + r.status);
+      const d = await r.json();
+      resumen.enviados += grupo.length;
+      for (let k = 0; k < d.resultados.length; k++) {
+        const res = d.resultados[k], g = grupo[k];
+        const actual = (await db.recepciones()).find(x => x.id === g.id);
+        if (!actual || actual.rev !== revs[g.id]) continue;   // se editó mientras se enviaba: queda pendiente
+        if (res.estado === 'rechazado') { resumen.rechazados++; await db.actualizarRecepcion(g.id, { estado: 'rechazado', motivo: res.motivo }); }
+        else { resumen.confirmados++; await db.actualizarRecepcion(g.id, { estado: 'sincronizado', motivo: '' }); }
+      }
+    }
     const pendientes = (await db.porEstado('pendiente')).sort((a, b) => a.registrada_en.localeCompare(b.registrada_en));
     for (let i = 0; i < pendientes.length; i += LOTE) {
       const grupo = pendientes.slice(i, i + LOTE);
@@ -116,7 +136,8 @@ export async function sincronizar(motivo = 'manual') {
 
 export async function programar() {
   clearTimeout(temporizador);
-  const quedan = (await db.porEstado('pendiente')).length + (await db.fotosPendientes()).length;
+  const quedan = (await db.porEstado('pendiente')).length + (await db.fotosPendientes()).length
+    + (await db.recepcionesPorEstado('pendiente')).length;
   if (quedan && navigator.onLine) temporizador = setTimeout(() => sincronizar('reintento'), espera);
 }
 

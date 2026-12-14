@@ -16,10 +16,11 @@ class Cliente(models.Model):
 
 class Usuario(AbstractUser):
     class Rol(models.TextChoices):
+        RECEPCIONISTA = 'recepcionista', 'Recepcionista'
         OPERARIO = 'operario', 'Operario de control de calidad'
         SUPERVISOR = 'supervisor', 'Supervisor de calidad'
         GERENTE = 'gerente', 'Gerente'
-        ADMINISTRADOR = 'administrador', 'Administrador del cliente'
+        ADMINISTRADOR = 'administrador', 'Jefe de calidad (administrador)'
 
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
     cliente = models.ForeignKey(Cliente, on_delete=models.PROTECT, null=True, blank=True, related_name='usuarios')
@@ -27,6 +28,7 @@ class Usuario(AbstractUser):
 
     def puede(self, accion):
         permisos = {
+            'recibir': {'recepcionista'},
             'registrar': {'operario', 'supervisor'},
             'consultar': {'supervisor', 'gerente', 'administrador'},
             'corregir': {'supervisor'},

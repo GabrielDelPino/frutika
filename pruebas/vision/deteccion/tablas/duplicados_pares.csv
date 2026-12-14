@@ -1,0 +1,58 @@
+tipo,foto_a,grupo_a,foto_b,grupo_b,bits_distintos,copia_exacta
+"público, misma partición",blueberry-287-,train,blueberry-993-,train,0,False
+"público, particiones distintas",blueberry-5-,train,blueberry-716-,val,0,False
+"público, particiones distintas",blueberry-197-,train,blueberry-901-,test,2,False
+"público, particiones distintas",blueberry-708-,train,blueberry-705-,val,2,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-20 at 11.35.53 PM.jpeg,alan_bandeja01,WhatsApp Image 2026-11-20 at 11.35.54 PM.jpeg,excluida,3,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-20 at 11.35.54 PM (1).jpeg,alan_bandeja01,WhatsApp Image 2026-11-20 at 11.35.54 PM.jpeg,excluida,5,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.35.59 PM.jpeg,alan_bandeja04,WhatsApp Image 2026-11-20 at 11.36.00 PM.jpeg,alan_bandeja04,4,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.00 PM (1).jpeg,alan_bandeja04,WhatsApp Image 2026-11-20 at 11.36.00 PM.jpeg,alan_bandeja04,5,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.01 PM (1).jpeg,alan_bandeja04,WhatsApp Image 2026-11-20 at 11.36.02 PM.jpeg,alan_bandeja04,1,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-20 at 11.36.01 PM (1).jpeg,alan_bandeja04,WhatsApp Image 2026-11-20 at 11.36.03 PM (1).jpeg,excluida,3,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-20 at 11.36.01 PM (1).jpeg,alan_bandeja04,WhatsApp Image 2026-11-20 at 11.36.03 PM.jpeg,excluida,1,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-20 at 11.36.02 PM.jpeg,alan_bandeja04,WhatsApp Image 2026-11-20 at 11.36.03 PM (1).jpeg,excluida,2,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-20 at 11.36.02 PM.jpeg,alan_bandeja04,WhatsApp Image 2026-11-20 at 11.36.03 PM.jpeg,excluida,0,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.03 PM (1).jpeg,excluida,WhatsApp Image 2026-11-20 at 11.36.03 PM.jpeg,excluida,2,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-20 at 11.36.04 PM (1).jpeg,alan_bandeja04,WhatsApp Image 2026-11-20 at 11.36.05 PM.jpeg,alan_bandeja06,5,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-20 at 11.36.04 PM (1).jpeg,alan_bandeja04,WhatsApp Image 2026-11-20 at 11.36.06 PM (1).jpeg,alan_bandeja06,5,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-20 at 11.36.04 PM (1).jpeg,alan_bandeja04,WhatsApp Image 2026-11-20 at 11.36.06 PM.jpeg,alan_bandeja06,6,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.05 PM.jpeg,alan_bandeja06,WhatsApp Image 2026-11-20 at 11.36.06 PM (1).jpeg,alan_bandeja06,6,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.05 PM.jpeg,alan_bandeja06,WhatsApp Image 2026-11-20 at 11.36.06 PM.jpeg,alan_bandeja06,5,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.06 PM (1).jpeg,alan_bandeja06,WhatsApp Image 2026-11-20 at 11.36.06 PM.jpeg,alan_bandeja06,5,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.06 PM (2).jpeg,alan_bandeja06,WhatsApp Image 2026-11-20 at 11.36.07 PM.jpeg,alan_bandeja06,5,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.07 PM (1).jpeg,alan_bandeja06,WhatsApp Image 2026-11-20 at 11.36.07 PM.jpeg,alan_bandeja06,4,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.24 PM (1).jpeg,alan_bandeja06,WhatsApp Image 2026-11-20 at 11.36.24 PM.jpeg,alan_bandeja06,0,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.25 PM (3).jpeg,alan_bandeja06,WhatsApp Image 2026-11-20 at 11.36.25 PM (4).jpeg,alan_bandeja06,6,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.30 PM (1).jpeg,alan_bandeja10,WhatsApp Image 2026-11-20 at 11.36.30 PM (3).jpeg,alan_bandeja10,5,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.31 PM (1).jpeg,alan_bandeja10,WhatsApp Image 2026-11-20 at 11.36.31 PM (2).jpeg,alan_bandeja10,6,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-20 at 11.36.31 PM (5).jpeg,alan_bandeja10,WhatsApp Image 2026-11-20 at 11.36.32 PM.jpeg,alan_bandeja12,0,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-20 at 11.36.33 PM (1).jpeg,alan_bandeja13,WhatsApp Image 2026-11-20 at 11.36.35 PM (1).jpeg,alan_bandeja15,3,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.35 PM (1).jpeg,alan_bandeja15,WhatsApp Image 2026-11-20 at 11.36.35 PM (2).jpeg,alan_bandeja15,5,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.36 PM (2).jpeg,alan_bandeja15,WhatsApp Image 2026-11-20 at 11.36.36 PM (3).jpeg,alan_bandeja15,4,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.36 PM (2).jpeg,alan_bandeja15,WhatsApp Image 2026-11-20 at 11.36.36 PM.jpeg,alan_bandeja15,3,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.36 PM (2).jpeg,alan_bandeja15,WhatsApp Image 2026-11-20 at 11.36.37 PM (1).jpeg,alan_bandeja15,3,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.36 PM (3).jpeg,alan_bandeja15,WhatsApp Image 2026-11-20 at 11.36.36 PM.jpeg,alan_bandeja15,1,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.36 PM (3).jpeg,alan_bandeja15,WhatsApp Image 2026-11-20 at 11.36.37 PM (1).jpeg,alan_bandeja15,1,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.36 PM.jpeg,alan_bandeja15,WhatsApp Image 2026-11-20 at 11.36.37 PM (1).jpeg,alan_bandeja15,0,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-20 at 11.36.37 PM (3).jpeg,alan_bandeja17,WhatsApp Image 2026-11-20 at 11.36.37 PM (4).jpeg,excluida,2,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.37 PM (3).jpeg,alan_bandeja17,WhatsApp Image 2026-11-20 at 11.36.37 PM.jpeg,alan_bandeja17,2,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.37 PM (3).jpeg,alan_bandeja17,WhatsApp Image 2026-11-20 at 11.36.38 PM (1).jpeg,alan_bandeja17,4,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.37 PM (3).jpeg,alan_bandeja17,WhatsApp Image 2026-11-20 at 11.36.38 PM.jpeg,alan_bandeja17,1,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-20 at 11.36.37 PM (4).jpeg,excluida,WhatsApp Image 2026-11-20 at 11.36.37 PM.jpeg,alan_bandeja17,2,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-20 at 11.36.37 PM (4).jpeg,excluida,WhatsApp Image 2026-11-20 at 11.36.38 PM (1).jpeg,alan_bandeja17,2,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-20 at 11.36.37 PM (4).jpeg,excluida,WhatsApp Image 2026-11-20 at 11.36.38 PM.jpeg,alan_bandeja17,3,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.37 PM.jpeg,alan_bandeja17,WhatsApp Image 2026-11-20 at 11.36.38 PM (1).jpeg,alan_bandeja17,4,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.37 PM.jpeg,alan_bandeja17,WhatsApp Image 2026-11-20 at 11.36.38 PM.jpeg,alan_bandeja17,3,False
+"propia, misma bandeja",WhatsApp Image 2026-11-20 at 11.36.38 PM (1).jpeg,alan_bandeja17,WhatsApp Image 2026-11-20 at 11.36.38 PM.jpeg,alan_bandeja17,3,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-20 at 11.36.38 PM (3).jpeg,alan_bandeja17,WhatsApp Image 2026-11-20 at 11.36.38 PM (4).jpeg,excluida,1,False
+"propia, misma bandeja",WhatsApp Image 2026-11-23 at 7.54.18 PM (2).jpeg,excluida,WhatsApp Image 2026-11-23 at 7.54.19 PM (2).jpeg,excluida,5,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-23 at 7.54.26 PM (3).jpeg,gabriel_bandeja40,WhatsApp Image 2026-11-23 at 7.54.27 PM (3).jpeg,gabriel_bandeja42,4,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-23 at 7.54.26 PM (3).jpeg,gabriel_bandeja40,WhatsApp Image 2026-11-23 at 7.54.27 PM.jpeg,excluida,0,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-23 at 7.54.26 PM (3).jpeg,gabriel_bandeja40,WhatsApp Image 2026-11-23 at 7.54.28 PM (1).jpeg,excluida,2,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-23 at 7.54.26 PM (3).jpeg,gabriel_bandeja40,WhatsApp Image 2026-11-23 at 7.54.28 PM (2).jpeg,excluida,5,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-23 at 7.54.27 PM (3).jpeg,gabriel_bandeja42,WhatsApp Image 2026-11-23 at 7.54.27 PM.jpeg,excluida,4,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-23 at 7.54.27 PM (3).jpeg,gabriel_bandeja42,WhatsApp Image 2026-11-23 at 7.54.28 PM (1).jpeg,excluida,4,False
+"propia, bandejas distintas",WhatsApp Image 2026-11-23 at 7.54.27 PM (3).jpeg,gabriel_bandeja42,WhatsApp Image 2026-11-23 at 7.54.28 PM (2).jpeg,excluida,5,False
+"propia, misma bandeja",WhatsApp Image 2026-11-23 at 7.54.27 PM.jpeg,excluida,WhatsApp Image 2026-11-23 at 7.54.28 PM (1).jpeg,excluida,2,False
+"propia, misma bandeja",WhatsApp Image 2026-11-23 at 7.54.27 PM.jpeg,excluida,WhatsApp Image 2026-11-23 at 7.54.28 PM (2).jpeg,excluida,5,False
+"propia, misma bandeja",WhatsApp Image 2026-11-23 at 7.54.28 PM (1).jpeg,excluida,WhatsApp Image 2026-11-23 at 7.54.28 PM (2).jpeg,excluida,5,False

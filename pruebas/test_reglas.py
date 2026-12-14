@@ -46,3 +46,60 @@ def test_muestra_invalida_y_gramos_excesivos():
         evaluar({'muestra_g': 0}, [], {}, None)
     with pytest.raises(ValueError):
         evaluar({'muestra_g': 100}, [('calidad', 80), ('condicion', 30)], {}, None)
+
+
+@pytest.mark.parametrize('param,valor,ok', [
+    ('temperatura_c', '-5', True), ('temperatura_c', '45', True), ('temperatura_c', '45.1', False), ('temperatura_c', '-5.1', False),
+    ('brix', '30', True), ('brix', '140', False), ('brix', '-1', False),
+    ('bloom_pct', '100', True), ('bloom_pct', '150', False), ('bloom_pct', '-1', False),
+    ('calibre_mm', '5', True), ('calibre_mm', '4.9', False), ('calibre_mm', '31', False),
+    ('peso_fruto_g', '0.1', True), ('peso_fruto_g', '0.05', False), ('peso_fruto_g', '11', False),
+    ('firmeza', '1000', True), ('firmeza', '5000', False),
+])
+def test_limites_de_plausibilidad(param, valor, ok):
+    """Atrapan errores de digitación: un valor imposible se rechaza aunque no haya rangos configurados."""
+    if ok:
+        evaluar({'muestra_g': 1000, param: valor}, [], {}, None)
+    else:
+        with pytest.raises(ValueError, match='fuera de lo posible'):
+            evaluar({'muestra_g': 1000, param: valor}, [], {}, None)
+
+
+def test_muestra_maxima_y_gramos_negativos():
+    evaluar({'muestra_g': 100000}, [], {}, None)
+    with pytest.raises(ValueError):
+        evaluar({'muestra_g': 100001}, [], {}, None)
+    with pytest.raises(ValueError, match='negativos'):
+        evaluar({'muestra_g': 1000}, [('calidad', -50), ('condicion', 80)], {}, None)
+
+
+def test_rango_y_mercado_a_la_vez_separan_alertas_y_motivos():
+    """Brix bajo (alerta de rango) y calibre bajo el mínimo (motivo de objeción): se informan por separado."""
+    r = evaluar({'muestra_g': 1000, 'brix': '9', 'calibre_mm': '13'}, [], RANGOS, CHINA)
+    assert r['resultado'] == 'OBJETADO' and r['fuera_de_rango']
+    assert [a['tipo'] for a in r['alertas']].count('rango') >= 1
+    assert [a['tipo'] for a in r['alertas']].count('mercado') == 1
+    assert any('Calibre 13' in a['mensaje'] for a in r['alertas'] if a['tipo'] == 'mercado')
+
+
+def test_solo_alerta_de_rango_no_objeta():
+    r = evaluar({'muestra_g': 1000, 'brix': '9', 'calibre_mm': '15'}, [], RANGOS, CHINA)
+    assert r['resultado'] == 'APROBADO' and r['fuera_de_rango']
+    assert {a['tipo'] for a in r['alertas']} == {'rango'}
+
+
+def test_varios_motivos_de_objecion_juntos():
+    """Calidad 6 % (tope 5), condición 4 % (tope 3), total 10 % (tope 7) y calibre bajo: cuatro motivos."""
+    r = evaluar({'muestra_g': 1000, 'calibre_mm': '13'}, [('calidad', 60), ('condicion', 40)], {}, CHINA)
+    motivos = [a['mensaje'] for a in r['alertas'] if a['tipo'] == 'mercado']
+    assert r['resultado'] == 'OBJETADO' and len(motivos) == 4
+
+
+def test_sin_destino_no_hay_motivos_ni_objecion():
+    r = evaluar({'muestra_g': 1000, 'calibre_mm': '13'}, [('calidad', 600)], {}, None)
+    assert r['resultado'] == 'APROBADO' and not r['alertas']
+
+
+def test_en_el_limite_de_cada_tolerancia_no_objeta():
+    r = evaluar({'muestra_g': 1000, 'calibre_mm': '14'}, [('calidad', 40), ('condicion', 30)], {}, CHINA)
+    assert r['resultado'] == 'APROBADO' and not r['alertas']

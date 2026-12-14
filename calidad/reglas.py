@@ -9,6 +9,15 @@ PARAMETROS = {
     'peso_fruto_g': 'Peso promedio del fruto', 'calibre_mm': 'Calibre', 'bloom_pct': 'Bloom',
 }
 
+# Límites de plausibilidad: no son rangos de calidad (esos los configura el jefe de calidad), sino lo físicamente posible.
+# Sirven para atrapar errores de digitación (un Brix de 140, un bloom de 150 %); fuera de ellos la inspección se rechaza.
+LIMITES = {
+    'temperatura_c': (Decimal('-5'), Decimal('45')), 'brix': (Decimal('0'), Decimal('30')),
+    'firmeza': (Decimal('0'), Decimal('1000')), 'peso_fruto_g': (Decimal('0.1'), Decimal('10')),
+    'calibre_mm': (Decimal('5'), Decimal('30')), 'bloom_pct': (Decimal('0'), Decimal('100')),
+}
+MUESTRA_MAX = Decimal('100000')
+
 
 def _d(v):
     if v is None or v == '':
@@ -28,6 +37,14 @@ def evaluar(valores, defectos, rangos, mercado):
         muestra = Decimal('1000')
     if muestra <= 0:
         raise ValueError('La muestra debe ser mayor que 0 g')
+    if muestra > MUESTRA_MAX:
+        raise ValueError(f'La muestra no puede superar {MUESTRA_MAX} g')
+    for p, (mn, mx) in LIMITES.items():
+        v = _d(valores.get(p))
+        if v is not None and not (mn <= v <= mx):
+            raise ValueError(f'{PARAMETROS[p]} {v} fuera de lo posible (entre {mn} y {mx})')
+    if any((_d(g) or 0) < 0 for c, g in defectos):
+        raise ValueError('Los gramos de defecto no pueden ser negativos')
     calidad = sum((_d(g) or 0 for c, g in defectos if c == 'calidad'), Decimal('0'))
     condicion = sum((_d(g) or 0 for c, g in defectos if c == 'condicion'), Decimal('0'))
     if calidad + condicion > muestra:

@@ -35,10 +35,11 @@ Para detener: `docker compose down` (los datos se conservan). Para borrar todo y
 
 | Usuario | Rol | Dónde |
 |---|---|---|
+| `recepcion` | Recepcionista (registra la llegada del lote: guía, peso, bins, cuartel) | App de terreno |
 | `operario1`, `operario2` | Operario | App de terreno |
 | `supervisor` | Supervisor (consulta, corrige, revisa alertas) | Panel y app |
 | `gerente` | Gerente (consulta) | Panel |
-| `admin` | Administrador del cliente (rangos) | Panel |
+| `admin` | Jefe de calidad (administrador) (rangos) | Panel |
 | `operario1_b`, `supervisor_b`, … | Mismos roles en un segundo cliente | Para probar el aislamiento |
 
 Los rangos, tolerancias por mercado y el catálogo de defectos son **valores de ejemplo** (basados en la pantalla

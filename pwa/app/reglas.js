@@ -5,13 +5,30 @@ export const PARAMETROS = {
   peso_fruto_g: 'Peso promedio del fruto', calibre_mm: 'Calibre', bloom_pct: 'Bloom',
 };
 
+// Límites de plausibilidad (igual que calidad/reglas.py): atrapan errores de digitación, no son rangos de calidad.
+export const LIMITES = {
+  temperatura_c: [-5, 45], brix: [0, 30], firmeza: [0, 1000], peso_fruto_g: [0.1, 10], calibre_mm: [5, 30], bloom_pct: [0, 100],
+};
+const MUESTRA_MAX = 100000;
+
 const num = (v) => (v === null || v === undefined || v === '' ? null : Number(v));
 const pct = (g, m) => Math.round((g * 10000) / m + 1e-9) / 100;
 const f2 = (x) => (Math.round(x * 100 + 1e-9) / 100).toFixed(2);
 
+/** Error de validación que indica qué campo del formulario lo causó (para marcarlo junto al campo). */
+function errorDeCampo(mensaje, campo) {
+  const e = new Error(mensaje); e.campo = campo; return e;
+}
+
 export function evaluar(valores, defectos, rangos, mercado) {
   const muestra = num(valores.muestra_g) ?? 1000;
-  if (!(muestra > 0)) throw new Error('La muestra debe ser mayor que 0 g');
+  if (!(muestra > 0)) throw errorDeCampo('La muestra debe ser mayor que 0 g', 'muestra_g');
+  if (muestra > MUESTRA_MAX) throw errorDeCampo(`La muestra no puede superar ${MUESTRA_MAX} g`, 'muestra_g');
+  for (const [p, [mn, mx]] of Object.entries(LIMITES)) {
+    const v = num(valores[p]);
+    if (v !== null && !(v >= mn && v <= mx)) throw errorDeCampo(`${PARAMETROS[p]} ${v} fuera de lo posible (entre ${mn} y ${mx})`, p);
+  }
+  if (defectos.some(([, g]) => (num(g) || 0) < 0)) throw new Error('Los gramos de defecto no pueden ser negativos');
   let calidad = 0, condicion = 0;
   for (const [cat, g] of defectos) {
     const x = num(g) || 0;

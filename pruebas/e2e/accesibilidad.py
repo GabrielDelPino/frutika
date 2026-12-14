@@ -34,10 +34,14 @@ with sync_playwright() as p:
     app.fill('[name=usuario]', 'operario1'); app.fill('[name=clave]', 'frutika2026'); app.click('#fIngreso button')
     app.wait_for_selector('#vInicio.activa'); revisar(app, 'App: inicio y lista', res)
     app.click('#btnNueva'); app.wait_for_selector('#vForm.activa'); revisar(app, 'App: formulario de inspección', res)
+    rec = nav.new_context(viewport={'width': 800, 'height': 1280}).new_page()   # recepcionista
+    rec.goto(BASE + '/app/'); rec.wait_for_selector('#vIngreso.activa')
+    rec.fill('[name=usuario]', 'recepcion'); rec.fill('[name=clave]', 'frutika2026'); rec.click('#fIngreso button')
+    rec.wait_for_selector('#vRecepcion.activa'); revisar(rec, 'App: recepción de lotes', res)
     pan = nav.new_context(viewport={'width': 1366, 'height': 900}).new_page()
     pan.goto(BASE + '/panel/ingresar/'); revisar(pan, 'Panel: ingreso', res)
     pan.fill('[name=username]', 'supervisor'); pan.fill('[name=password]', 'frutika2026'); pan.click('button'); pan.wait_for_url('**/panel/')
-    for nombre, ruta in [('Panel: inicio', '/panel/'), ('Panel: inspecciones', '/panel/inspecciones/'),
+    for nombre, ruta in [('Panel: inicio', '/panel/'), ('Panel: inspecciones', '/panel/inspecciones/'), ('Panel: lotes', '/panel/lotes/'),
                          ('Panel: alertas', '/panel/alertas/'), ('Panel: trazabilidad', '/panel/trazabilidad/?lote=V00042'),
                          ('Panel: sin permiso (rangos con rol supervisor)', '/panel/rangos/')]:
         pan.goto(BASE + ruta); revisar(pan, nombre, res)
@@ -45,7 +49,12 @@ with sync_playwright() as p:
     version = pan.evaluate('axe.version')
     adm = nav.new_context(viewport={'width': 1366, 'height': 900}).new_page()
     adm.goto(BASE + '/panel/ingresar/'); adm.fill('[name=username]', 'admin'); adm.fill('[name=password]', 'frutika2026')
-    adm.click('button'); adm.wait_for_url('**/panel/'); adm.goto(BASE + '/panel/rangos/'); revisar(adm, 'Panel: rangos (administrador)', res)
+    adm.click('button'); adm.wait_for_url('**/panel/'); revisar(adm, 'Panel: inicio del jefe de calidad', res)
+    adm.goto(BASE + '/panel/rangos/'); revisar(adm, 'Panel: rangos (administrador)', res)
+    ger = nav.new_context(viewport={'width': 1366, 'height': 900}).new_page()
+    ger.goto(BASE + '/panel/ingresar/'); ger.fill('[name=username]', 'gerente'); ger.fill('[name=password]', 'frutika2026')
+    ger.click('button'); ger.wait_for_url('**/panel/'); revisar(ger, 'Panel: inicio del gerente', res)
+    ger.goto(BASE + '/panel/?productor=Los&desde=2026-01-01'); revisar(ger, 'Panel: inicio del gerente con filtros', res)
     nav.close()
 
 salida = {'fecha': time.strftime('%Y-%m-%d %H:%M'), 'herramienta': f'axe-core {version}', 'etiquetas': ETIQUETAS, 'paginas': res,

@@ -16,7 +16,7 @@ def _crear(rut, sufijo):
     c = Cliente.objects.create(nombre=f'Cliente {sufijo}', rut=rut)
     fijar_cliente(c.id)
     us = {}
-    for rol in ['operario', 'supervisor', 'gerente', 'administrador']:
+    for rol in ['recepcionista', 'operario', 'supervisor', 'gerente', 'administrador']:
         u = Usuario(username=f'{rol}_{sufijo}', rol=rol, cliente=c)
         u.set_password('clave-prueba-123')
         u.save()

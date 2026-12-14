@@ -11,7 +11,9 @@ Los nombres y números mostrados a continuación son ejemplos didácticos. **La 
 | 001    | Registro de inspección sin conexión | `specs/001-registro-sin-conexion/` | Implementado; revisión del equipo pendiente (D-001) | Sí, retroactivo (D-001) |
 | 002    | Sincronización sin pérdidas ni duplicados | `specs/002-sincronizacion/` | Implementado; revisión del equipo pendiente (D-001) | Sí, retroactivo (D-001) |
 | 003    | Panel web, correcciones y aislamiento | `specs/003-panel-y-aislamiento/` | Implementado; revisión del equipo pendiente (D-001) | Sí, retroactivo (D-001) |
-| 004    | Asistente propio y requisitos del SAG | `specs/004-asistente/` | No solicitado aún | No |
+| 004    | Asistente propio y requisitos del SAG | `specs/004-asistente/` | Ver la spec 004 | Ver la spec 004 |
+| 005    | Sugerencia de madurez por foto en el dispositivo | `specs/005-vision-madurez/` | Implementado y verificado en entorno de pruebas; falta medir en iPhone (T-005-09) y aceptación del equipo | Sí, T-005-01 a T-005-08 (10-12-2026) |
+| 006    | Recepción de lotes (rol Recepcionista) | `specs/006-recepcion-lotes/` | Implementado en la copia de trabajo; revisión del equipo pendiente | Sí (pedido del 12-12) |
 
 Al incorporar specs reales, reemplazar la fila de ejemplo por los registros del proyecto.
 

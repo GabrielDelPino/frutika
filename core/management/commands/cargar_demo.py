@@ -3,10 +3,11 @@ Los rangos y tolerancias son valores de ejemplo, por validar con el asesor agron
 import random
 import uuid
 from datetime import timedelta
+from decimal import Decimal
 from django.core.management.base import BaseCommand
 from django.db import transaction
 from django.utils import timezone
-from calidad.models import Mercado, RangoCalidad, TipoDefecto, UmbralAlerta, Variedad
+from calidad.models import Lote, Mercado, RangoCalidad, TipoDefecto, UmbralAlerta, Variedad
 from calidad.sync import sincronizar
 from core.models import Cliente, Usuario
 from core.rls import fijar_cliente
@@ -28,6 +29,23 @@ RANGOS = {'temperatura_c': (0, 20), 'brix': (10, None), 'firmeza': (60, None), '
 CLAVE = 'frutika2026'
 
 
+def completar_recepcion(recepcionista):
+    """Da datos de recepción (peso, bins, cuartel, hora y quién recibió) a los lotes que no los tienen.
+    Quien llama debe haber fijado el cliente (RLS). Es repetible: no toca los lotes que ya tienen recepción."""
+    rnd = random.Random(7)
+    n = 0
+    for lote in Lote.objects.filter(recibido_en__isnull=True).order_by('creado_en'):
+        peso = rnd.choice(range(450, 2450, 50))
+        lote.peso_kg = Decimal(peso)
+        lote.bins = max(1, round(peso / rnd.choice([18, 20, 22, 24])))
+        lote.cuartel = lote.cuartel or f'C-{rnd.randint(1, 9)}'
+        lote.recibido_en = lote.creado_en
+        lote.recibido_por = recepcionista
+        lote.save(update_fields=['peso_kg', 'bins', 'cuartel', 'recibido_en', 'recibido_por'])
+        n += 1
+    return n
+
+
 class Command(BaseCommand):
     help = 'Carga clientes, usuarios, catálogo e inspecciones de demostración'
 
@@ -45,7 +63,8 @@ class Command(BaseCommand):
                 c = Cliente.objects.create(nombre=nombre, rut=rut)
                 fijar_cliente(c.id)
                 us = {}
-                for usuario, rol, nom in [(f'operario1{sufijo}', 'operario', 'Operario Uno'), (f'operario2{sufijo}', 'operario', 'Operario Dos'),
+                for usuario, rol, nom in [(f'recepcion{sufijo}', 'recepcionista', 'Recepcionista Uno'),
+                                          (f'operario1{sufijo}', 'operario', 'Operario Uno'), (f'operario2{sufijo}', 'operario', 'Operario Dos'),
                                           (f'supervisor{sufijo}', 'supervisor', 'Supervisora Calidad'), (f'gerente{sufijo}', 'gerente', 'Gerente Planta'),
                                           (f'admin{sufijo}', 'administrador', 'Administración')]:
                     u = Usuario(username=usuario, rol=rol, cliente=c, first_name=nom)
@@ -63,7 +82,8 @@ class Command(BaseCommand):
                 ts = [TipoDefecto.objects.create(cliente=c, codigo=cod, nombre=nom, categoria=cat) for cod, nom, cat in DEFECTOS]
                 if not o['sin_inspecciones']:
                     sincronizar(us['operario'], self._inspecciones(n, vs, ms, ts), 'demo-carga')
-            self.stdout.write(f'{nombre}: usuarios operario1{sufijo}, operario2{sufijo}, supervisor{sufijo}, gerente{sufijo}, admin{sufijo} (clave {CLAVE})')
+                    completar_recepcion(us['recepcionista'])   # los lotes de demostración llegan con peso y bins
+            self.stdout.write(f'{nombre}: usuarios recepcion{sufijo}, operario1{sufijo}, operario2{sufijo}, supervisor{sufijo}, gerente{sufijo}, admin{sufijo} (clave {CLAVE})')
 
     def _inspecciones(self, n, vs, ms, ts):
         rnd = random.Random(42)

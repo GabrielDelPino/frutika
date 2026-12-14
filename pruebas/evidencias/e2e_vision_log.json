@@ -1,0 +1,67 @@
+[
+ {
+  "t": "20:21:23",
+  "paso": "App instalada con red: modelo y ONNX Runtime guardados en el dispositivo (RF-005-09)"
+ },
+ {
+  "t": "20:21:23",
+  "paso": "Red desactivada"
+ },
+ {
+  "t": "20:21:25",
+  "paso": "Sugerencia sin red (RF-005-01)",
+  "estado": "Listo en 1,0 s (modelo 486 ms).",
+  "conteo": "Maduros · 21 · (22 %) · Rojos · 16 · (16 %) · Verdes · 27 · (28 %) · Revisar · 33 · (34 %)"
+ },
+ {
+  "t": "20:21:26",
+  "paso": "axe-core WCAG 2.2 AA con la sugerencia visible",
+  "violaciones": []
+ },
+ {
+  "t": "20:21:26",
+  "paso": "Foto cambiada: la sugerencia anterior se descarta (RF-005-11)"
+ },
+ {
+  "t": "20:21:26",
+  "paso": "Usar sugerencia rellena C01 y C02; se corrige C02 (RF-005-04)",
+  "rojos": 164.9,
+  "verdes": 278.4
+ },
+ {
+  "t": "20:21:27",
+  "paso": "Guardado sin red con decisión «corregida» (RF-005-05)",
+  "sugerencia": {
+   "version_modelo": "frutika-det-v1",
+   "piso": 0.25,
+   "umbral": 0.725,
+   "n_maduro": 21,
+   "n_rojo": 16,
+   "n_verde": 27,
+   "n_revisar": 33,
+   "c01_sugerido_g": 164.9,
+   "c02_sugerido_g": 278.4,
+   "c01_final_g": 164.9,
+   "c02_final_g": 283.4,
+   "decision": "corregida",
+   "ms": 399,
+   "creada_en": "2026-12-10T23:21:26.504Z"
+  }
+ },
+ {
+  "t": "20:21:27",
+  "paso": "Red activada"
+ },
+ {
+  "t": "20:21:27",
+  "paso": "Sincronizado (RF-005-07)"
+ },
+ {
+  "t": "20:21:28",
+  "paso": "Panel: sugerido frente a confirmado (RF-005-10)"
+ },
+ {
+  "t": "20:21:28",
+  "paso": "Modelo no disponible: aviso y registro manual (RF-005-08)"
+ }
+]

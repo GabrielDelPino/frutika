@@ -7,6 +7,12 @@ La trazabilidad permite responder qué requisito se implementó, dónde y con qu
 | Requisito | Tarea(s) | Diseño o código real | Prueba automatizada | Otra evidencia | Estado | Limitaciones |
 |---|---|---|---|---|---|---|
 | (pendiente) | — | Se completa al pasar las specs 001 a 003 a la plantilla del kit | — | — | — | — |
+| RF-005-01, 09 | T-005-01 a 03, 06 | `pwa/app/vision.js`, `vision.worker.js`, `sw.js`, `modelo/`, `vendor/ort/` | `pruebas/e2e/vision_sin_conexion.py` | Capturas `e2e_vision_01*` | Verificado en Chromium | Falta iPhone (T-005-09) |
+| RF-005-02, 03 | T-005-02 | `vision.js` (`resumir`, `decodificar`) | `pruebas/js/vision.test.mjs` | Cuaderno de detección, paso 7 | Verificado | Umbral revisable con datos del piloto |
+| RF-005-04, 05, 11, 12 | T-005-03, 04 | `pwa/app/app.js`, `index.html`, `sync.js` | `vision_sin_conexion.py` | Captura `e2e_vision_02` | Verificado | — |
+| RF-005-05, 06, 07 | T-005-05 | `calidad/models.py` (`SugerenciaVision`), migración 0007, `calidad/sync.py` | `pruebas/test_vision.py` | — | Verificado | — |
+| RF-005-08 | T-005-06 | `app.js` (`pedirSugerencia`), `sw.js` | `vision_sin_conexion.py` | Captura `e2e_vision_04` | Verificado | — |
+| RF-005-10 | T-005-07 | `panel/views.py`, `panel/templates/panel/detalle.html` | `test_vision.py` (por rol) | Captura `e2e_vision_03` | Verificado | — |
 
 ## Reglas
 

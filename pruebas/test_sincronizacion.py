@@ -77,6 +77,14 @@ def test_rechazo_no_bloquea_el_resto(a):
 
 
 @pytest.mark.django_db
+def test_valor_imposible_se_rechaza_y_no_bloquea_el_resto(a):
+    malo = registro(a, 'L9'); malo['valores']['bloom_pct'] = 150
+    _, r = sincronizar(a['usuarios']['operario'], [registro(a, 'L1'), malo], 't1')
+    assert [x['estado'] for x in r] == ['creado', 'rechazado']
+    assert 'fuera de lo posible' in r[1]['motivo']
+
+
+@pytest.mark.django_db
 def test_alerta_por_lote(a):
     regs = []
     for _ in range(3):
