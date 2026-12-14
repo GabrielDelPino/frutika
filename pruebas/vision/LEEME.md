@@ -23,3 +23,22 @@ Datos: el conjunto público de Roboflow Universe y las fotos propias del packing
 el proyecto privado de Roboflow «Frutika madurez arandanos» no se suben al repositorio. Los
 modelos exportados a ONNX (unos 160 MB) se guardan fuera del repositorio por su tamaño; se
 vuelven a generar ejecutando el notebook.
+
+## Ensayo de detección (spec 005, 10-12-2026)
+
+Detector de madurez sobre la **foto completa** (YOLOv8n de detección), en respuesta a los comentarios del profesor del
+5-12-2026. Entrenado solo con las 706 fotos originales del conjunto público; probado con las 149 fotos propias de
+49 bandejas (737 frutos etiquetados), que no se usaron para entrenar ni para elegir el modelo. Ejecutado el 10-12-2026
+en Google Colab con GPU Tesla T4 (14,8 min).
+
+| Archivo | Qué es |
+|---|---|
+| `Frutika_deteccion_vision.ipynb` | Cuaderno del ensayo (la copia ejecutada, con salidas, está en Drive `Frutika_vision`). |
+| `deteccion/resumen.json` | Resultados principales. |
+| `deteccion/tablas/` | División y clases descartadas, duplicados, matrices, umbrales, paridad ONNX y tiempos. |
+| `deteccion/figuras/` | Duplicados a revisar, curvas de entrenamiento, umbral frente a revisión, matrices y ejemplos. |
+| `deteccion/modelo/` | Ficha del modelo. El `.onnx` está en `pwa/app/modelo/` (lo usa la app); el `.pt` queda fuera del repositorio. |
+
+Resultado: 93 % de los frutos etiquetados encontrados en las bandejas propias; con el umbral 0,725 (política «solo
+maduro»), 0,9 % de verdes o rojos aceptados como maduros y 22,7 % de frutos a revisión. Prueba pública: mAP50 0,774.
+Decisión del umbral en `specs/005-vision-madurez/spec.md` (DP-005-02). Modelo con licencia AGPL-3.0 (Ultralytics).

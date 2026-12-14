@@ -1,0 +1,19 @@
+{% extends 'panel/base.html' %}{% block titulo %}Lotes{% endblock %}{% block contenido %}
+<h1>Lotes</h1>
+<p style="color:var(--gris)">El estado indica el avance del lote. El resultado (aprobado u objetado) es la decisión de calidad de su última inspección y es un dato aparte.</p>
+<style>.tarjetas.lotes .tarjeta:nth-child(1){border-top-color:#c98a00}.tarjetas.lotes .tarjeta:nth-child(2){border-top-color:#1f4fa3}.tarjetas.lotes .tarjeta:nth-child(3){border-top-color:var(--verde)}</style>
+<div class="tarjetas lotes">
+<div class="tarjeta"><div class="n aviso">{{ conteo.recibido }}</div><div class="l">Pendientes de inspección</div></div>
+<div class="tarjeta"><div class="n">{{ conteo.inspeccionado }}</div><div class="l">Inspeccionados</div></div>
+<div class="tarjeta"><div class="n ok">{{ conteo.revisado }}</div><div class="l">Con corrección del supervisor</div></div>
+</div>
+<form class="filtros"><input name="lote" placeholder="Lote" aria-label="Lote" value="{{ f.lote }}"><input name="productor" placeholder="Productor o CSG" aria-label="Productor o CSG" value="{{ f.productor }}">
+<select name="variedad" aria-label="Variedad"><option value="">Todas las variedades</option>{% for v in variedades %}<option value="{{ v.id }}" {% if f.variedad == v.id|stringformat:"s" %}selected{% endif %}>{{ v }}</option>{% endfor %}</select>
+<select name="estado" aria-label="Estado"><option value="">Todos los estados</option>{% for clave, texto in etiquetas.items %}<option value="{{ clave }}" {% if f.estado == clave %}selected{% endif %}>{{ texto }}</option>{% endfor %}</select>
+<button>Filtrar</button></form>
+<table><tr><th>Lote</th><th>Variedad</th><th>Productor</th><th>Recibido</th><th>Peso</th><th>Estado</th><th>Inspecciones</th><th>Resultado (última)</th></tr>
+{% for l in lotes %}<tr><td><a href="{% url 'trazabilidad' %}?lote={{ l.codigo }}">{{ l.codigo }}</a></td><td>{{ l.variedad }}</td><td>{{ l.productor|default:"—" }}</td>
+<td>{{ l.recibido_en|default:l.creado_en|date:"d-m-Y H:i" }}</td><td>{% if l.peso_kg %}{{ l.peso_kg }} kg{% else %}—{% endif %}</td>
+<td><span class="badge {{ l.estado }}">{{ l.estado_texto }}</span></td><td>{{ l.n_insp }}</td>
+<td>{% if l.ultimo_resultado %}<span class="badge {{ l.ultimo_resultado }}">{{ l.ultimo_resultado }}</span>{% else %}—{% endif %}</td></tr>
+{% empty %}<tr><td colspan="8">No hay lotes con esos filtros.</td></tr>{% endfor %}</table>{% endblock %}

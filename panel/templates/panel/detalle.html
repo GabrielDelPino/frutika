@@ -1,7 +1,8 @@
 {% extends 'panel/base.html' %}{% block titulo %}Inspección{% endblock %}{% block contenido %}
-<h1>Inspección del lote {{ i.lote.codigo }} <span class="{{ i.resultado }}">{{ i.resultado }}</span></h1>
+<h1>Inspección del lote {{ i.lote.codigo }} <span class="badge {{ i.resultado }}">{{ i.resultado }}</span></h1>
 <div class="grid2"><div class="caja"><dl>
 <dt>Productor</dt><dd>{{ i.lote.productor|default:"—" }} {% if i.lote.csg %}(CSG {{ i.lote.csg }}){% endif %}</dd><dt>Guía de despacho</dt><dd>{{ i.lote.guia_despacho|default:"—" }}</dd>
+{% if i.lote.recibido_en %}<dt>Recepción</dt><dd>{{ i.lote.peso_kg|default:"—" }} kg · {{ i.lote.bins|default:"—" }} bins · cuartel {{ i.lote.cuartel|default:"—" }}</dd>{% endif %}
 <dt>Variedad</dt><dd>{{ i.lote.variedad }}</dd><dt>Destino</dt><dd>{{ i.mercado|default:"—" }}</dd>
 <dt>Registrada</dt><dd>{{ i.registrada_en|date:"d-m-Y H:i:s" }} en {{ i.dispositivo|default:"—" }}</dd><dt>Operario</dt><dd>{{ i.operario }}</dd>
 <dt>Muestra</dt><dd>{{ i.muestra_g }} g</dd><dt>Temperatura</dt><dd>{{ i.temperatura_c|default:"—" }} °C</dd><dt>Brix</dt><dd>{{ i.brix|default:"—" }}</dd>
@@ -9,11 +10,18 @@
 <dt>Sin daño</dt><dd>{{ i.sin_dano_pct }} %</dd><dt>Calidad</dt><dd>{{ i.defectos_calidad_pct }} %</dd><dt>Condición</dt><dd>{{ i.defectos_condicion_pct }} %</dd>
 <dt>Observaciones</dt><dd>{{ i.observaciones|default:"—" }}</dd><dt>Versión</dt><dd>{{ i.version_actual }}</dd></dl>
 {% if puede_corregir %}<p><a class="boton" href="{% url 'corregir' i.pk %}">Corregir con motivo</a></p>{% endif %}</div>
-<div class="caja"><h2 style="margin-top:0">Alertas</h2>{% for a in i.alertas %}<div class="{% if a.tipo == 'mercado' %}mal{% else %}aviso{% endif %}">{{ a.mensaje }}</div>{% empty %}<div class="ok">Sin alertas.</div>{% endfor %}
+<div class="caja">{% if motivos %}<h2 style="margin-top:0">Motivos del objetado</h2>{% for a in motivos %}<div class="mal">{{ a.mensaje }}</div>{% endfor %}{% endif %}
+<h2 {% if not motivos %}style="margin-top:0"{% endif %}>Alertas de rango</h2>{% for a in alertas_rango %}<div class="aviso">{{ a.mensaje }}</div>{% empty %}<div class="ok">Sin alertas de rango.</div>{% endfor %}
 <h2>Defectos</h2><table><tr><th>Código</th><th>Defecto</th><th>Tipo</th><th>Gramos</th></tr>{% for d in defectos %}<tr><td>{{ d.tipo_defecto.codigo }}</td><td>{{ d.tipo_defecto.nombre }}</td><td>{{ d.tipo_defecto.get_categoria_display }}</td><td>{{ d.gramos }}</td></tr>{% empty %}<tr><td colspan="4">Sin defectos.</td></tr>{% endfor %}</table>
-<h2>Fotos</h2>{% for f in fotos %}<a href="{% url 'foto' f.pk %}"><img class="foto" src="{% url 'foto' f.pk %}" alt="Foto de la muestra"></a>{% empty %}<small>Sin fotos.</small>{% endfor %}</div></div>
-<h2>Historial de versiones</h2><table><tr><th>Versión</th><th>Fecha</th><th>Usuario</th><th>Origen</th><th>Motivo</th><th>Valores anteriores</th></tr>
-{% for v in versiones %}<tr><td>{{ v.numero }}</td><td>{{ v.creada_en|date:"d-m-Y H:i" }}</td><td>{{ v.usuario }}</td><td>{{ v.origen }}</td><td>{{ v.motivo }}</td><td><small>{{ v.datos }}</small></td></tr>{% empty %}<tr><td colspan="6">Sin correcciones.</td></tr>{% endfor %}</table>
+<h2>Fotos</h2>{% for f in fotos %}<a href="{% url 'foto' f.pk %}"><img class="foto" src="{% url 'foto' f.pk %}" alt="Foto de la muestra"></a>{% empty %}<small>Sin fotos.</small>{% endfor %}
+<h2>Sugerencia de madurez</h2>{% if sug %}<div class="tabla-scroll"><table><tr><th>Defecto</th><th>Sugerido por la IA</th><th>Confirmado</th></tr>
+<tr><td>C01 Bayas rojas</td><td>{% if sug.c01_sugerido_g is not None %}{{ sug.c01_sugerido_g }} g{% else %}—{% endif %}</td><td>{% if sug.c01_final_g is not None %}{{ sug.c01_final_g }} g{% else %}—{% endif %}</td></tr>
+<tr><td>C02 Bayas verdes</td><td>{% if sug.c02_sugerido_g is not None %}{{ sug.c02_sugerido_g }} g{% else %}—{% endif %}</td><td>{% if sug.c02_final_g is not None %}{{ sug.c02_final_g }} g{% else %}—{% endif %}</td></tr></table></div>
+<p>Decisión de la persona: <span class="badge {% if sug.decision == 'aceptada' %}APROBADO{% elif sug.decision == 'corregida' %}alerta{% else %}okk{% endif %}">{{ sug.get_decision_display }}</span></p>
+<small>Frutos en la foto: {{ sug.n_maduro }} maduros, {{ sug.n_rojo }} rojos, {{ sug.n_verde }} verdes y {{ sug.n_revisar }} por revisar. Modelo {{ sug.version_modelo }}, umbral {{ sug.umbral }}, {{ sug.ms|default:"—" }} ms en el dispositivo, {{ sug.creada_en|date:"d-m-Y H:i" }}. El resultado se calcula con lo confirmado.</small>
+{% else %}<small>Sin sugerencia de la IA: valores registrados a mano.</small>{% endif %}</div></div>
+<h2>Historial de versiones</h2><table><tr><th>Versión</th><th>Fecha</th><th>Usuario</th><th>Origen</th><th>Motivo</th><th>Cambios (antes → después)</th></tr>
+{% for v in versiones %}<tr><td>{{ v.numero }}</td><td>{{ v.creada_en|date:"d-m-Y H:i" }}</td><td>{{ v.usuario }}</td><td>{{ v.origen }}</td><td>{{ v.motivo }}</td><td>{% if v.cambios %}<ul class="cambios">{% for c in v.cambios %}<li>{{ c }}</li>{% endfor %}</ul>{% else %}<small>Sin cambios en los valores.</small>{% endif %}</td></tr>{% empty %}<tr><td colspan="6">Sin correcciones.</td></tr>{% endfor %}</table>
 {% if conflictos %}<h2>Conflictos de sincronización</h2><table><tr><th>Campo</th><th>Valor en servidor</th><th>Valor recibido</th><th>Ganador</th><th>Fecha</th></tr>
 {% for c in conflictos %}<tr><td>{{ c.campo }}</td><td>{{ c.valor_servidor }}</td><td>{{ c.valor_recibido }}</td><td>{{ c.ganador }}</td><td>{{ c.creado_en|date:"d-m H:i:s" }}</td></tr>{% endfor %}</table>{% endif %}
 {% endblock %}

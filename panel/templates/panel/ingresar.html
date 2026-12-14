@@ -1,6 +1,9 @@
 {% extends 'panel/base.html' %}{% block titulo %}Ingresar{% endblock %}{% block contenido %}
-<div class="caja" style="max-width:380px;margin:40px auto"><h1>Frutika · Panel de calidad</h1>
+<div class="ingreso"><div class="caja">
+<div class="logo"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="28" r="15" fill="url(#gl)"/><path d="M24 14l-4-3 4-1 4 1z" fill="#1f2f5e"/><path d="M24 15l3-6c3-1 6 0 7 2-3 1-6 2-10 4z" fill="#5fc17b"/><circle cx="19" cy="25" r="2.2" fill="#fff" opacity=".55"/><defs><radialGradient id="gl" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#7f95e0"/><stop offset="1" stop-color="#2b3f7a"/></radialGradient></defs></svg><h1>Frutika · Panel de calidad</h1></div>
+<p class="sub">Control de calidad de arándanos en el packing</p>
 <form method="post">{% csrf_token %}{% if form.errors %}<div class="msg error">Usuario o contraseña incorrectos.</div>{% endif %}
-<p><input name="username" placeholder="Usuario" autofocus style="width:100%"></p><p><input name="password" type="password" placeholder="Contraseña" style="width:100%"></p>
-<button style="width:100%">Ingresar</button></form>
-<p><small>La aplicación de terreno para tablets está en <a href="/app/">/app/</a>.</small></p></div>{% endblock %}
+<input name="username" placeholder="Usuario" aria-label="Usuario" autocomplete="username" autofocus>
+<input name="password" type="password" placeholder="Contraseña" aria-label="Contraseña" autocomplete="current-password">
+<button>Ingresar</button></form>
+<p><small>La aplicación de terreno para tablets está en <a href="/app/">/app/</a>.</small></p></div></div>{% endblock %}

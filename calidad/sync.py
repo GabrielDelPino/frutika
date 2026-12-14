@@ -16,7 +16,7 @@ from django.db import transaction
 from django.utils import timezone
 from . import reglas
 from .models import (Conflicto, Inspeccion, InspeccionDefecto, Lote, Mercado, Sincronizacion,
-                     TipoDefecto, VersionInspeccion, Variedad)
+                     SugerenciaVision, TipoDefecto, VersionInspeccion, Variedad)
 
 NUMERICOS = ['muestra_g', 'temperatura_c', 'brix', 'firmeza', 'peso_fruto_g', 'calibre_mm', 'bloom_pct']
 
@@ -167,6 +167,33 @@ def procesar_registro(reg, usuario, sinc, dispositivo):
     return insp, ('conflicto' if conflictos else 'actualizado')
 
 
+def guardar_sugerencia(insp, sug):
+    """Guarda o actualiza la sugerencia de madurez de la inspección (spec 005, RF-005-05 y RF-005-07).
+    Es idempotente porque hay una sola sugerencia por inspección. Si los datos no son válidos, se descarta la
+    sugerencia y la inspección se guarda igual: la sugerencia es un registro de auditoría, no un dato de calidad.
+    Devuelve True si se guardó."""
+    if not isinstance(sug, dict):
+        return False
+    try:
+        conteos = {k: int(sug.get(k) or 0) for k in ('n_maduro', 'n_rojo', 'n_verde', 'n_revisar')}
+        gramos = {k: _num(sug.get(k)) for k in ('c01_sugerido_g', 'c02_sugerido_g', 'c01_final_g', 'c02_final_g')}
+        piso, umbral = (Decimal(str(sug.get(k))).quantize(Decimal('0.001')) for k in ('piso', 'umbral'))
+        version, decision = str(sug.get('version_modelo') or '').strip(), sug.get('decision')
+        creada = _ts(sug.get('creada_en')) or timezone.now()
+        ms = int(sug['ms']) if sug.get('ms') is not None else None
+    except (TypeError, ValueError, InvalidOperation, KeyError, Rechazo):
+        return False
+    if (not version or len(version) > 40 or decision not in dict(SugerenciaVision.DECISIONES)
+            or not piso.is_finite() or not umbral.is_finite() or not (0 <= piso <= 1) or not (0 <= umbral <= 1)
+            or any(v < 0 for v in conteos.values()) or any(v is not None and v < 0 for v in gramos.values())
+            or (ms is not None and ms < 0)):
+        return False
+    SugerenciaVision.objects.update_or_create(
+        inspeccion=insp, defaults=dict(cliente_id=insp.cliente_id, version_modelo=version, piso=piso, umbral=umbral,
+                                       decision=decision, ms=ms, creada_en=creada, **conteos, **gramos))
+    return True
+
+
 def sincronizar(usuario, registros, dispositivo=''):
     sinc = Sincronizacion.objects.create(cliente_id=usuario.cliente_id, usuario=usuario, dispositivo=dispositivo,
                                          n_registros=len(registros))
@@ -175,6 +202,7 @@ def sincronizar(usuario, registros, dispositivo=''):
         try:
             with transaction.atomic():
                 insp, estado = procesar_registro(reg, usuario, sinc, dispositivo)
+                guardar_sugerencia(insp, reg.get('sugerencia_vision'))
             resultados.append({'id': str(insp.id), 'estado': estado, 'version': insp.version_actual,
                                'resultado': insp.resultado, 'fuera_de_rango': insp.fuera_de_rango,
                                'alertas': insp.alertas})

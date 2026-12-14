@@ -1,0 +1,4 @@
+particion,fotos,maduro,rojo,verde,objetos
+train,494,4830,799,3740,9369
+val,141,1558,232,1278,3068
+test,71,669,86,469,1224

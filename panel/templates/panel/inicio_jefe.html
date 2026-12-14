@@ -1,0 +1,25 @@
+{% extends 'panel/base.html' %}{% block titulo %}Panel del jefe de calidad{% endblock %}{% block contenido %}
+<h1>Panel del jefe de calidad</h1>
+<p class="sub"><small>Cumplimiento de la fruta recibida y límites con los que se evalúa. Los límites se cambian en <a href="{% url 'rangos' %}">Rangos</a>.</small></p>
+<div class="tarjetas">
+<div class="tarjeta"><div class="n">{{ total }}</div><div class="l">Inspecciones registradas</div></div>
+<div class="tarjeta"><div class="n mal">{{ pct_obj }} %</div><div class="l">Objetadas ({{ objetadas }})</div></div>
+<div class="tarjeta"><div class="n aviso">{{ pct_fuera }} %</div><div class="l">Con valores fuera de rango ({{ fuera }})</div></div>
+</div>
+<div class="grid2">
+<div><h2>Fuera de rango, por parámetro</h2>
+<table><tr><th>Parámetro</th><th>Inspecciones</th></tr>
+{% for nombre, n in por_param %}<tr><td>{{ nombre }}</td><td class="aviso">{{ n }}</td></tr>
+{% empty %}<tr><td colspan="2">Ninguna inspección fuera de rango.</td></tr>{% endfor %}</table></div>
+<div><h2>Resultado por destino</h2>
+<table><tr><th>Destino</th><th>Inspecciones</th><th>Objetadas</th></tr>
+{% for m in por_mercado %}<tr><td>{{ m.mercado__nombre|default:"Sin destino" }}</td><td>{{ m.n }}</td><td class="{% if m.obj %}mal{% endif %}">{{ m.obj }}</td></tr>
+{% empty %}<tr><td colspan="3">Aún no hay inspecciones.</td></tr>{% endfor %}</table></div></div>
+<h2>Rangos vigentes por variedad</h2>
+<table><tr><th>Variedad</th>{% for c in cabeceras %}<th>{{ c }}</th>{% endfor %}</tr>
+{% for nombre, celdas in filas %}<tr><td><b>{{ nombre }}</b></td>{% for c in celdas %}<td>{{ c }}</td>{% endfor %}</tr>{% endfor %}</table>
+<p><small>Valores de ejemplo para el prototipo: cada packing define los suyos.</small> <a class="boton" href="{% url 'rangos' %}">Editar rangos</a></p>
+<h2>Tolerancias por destino</h2>
+<table><tr><th>Destino</th><th>Inspección SAG</th><th>Calidad máx.</th><th>Condición máx.</th><th>Total máx.</th><th>Calibre mín.</th></tr>
+{% for m in mercados %}<tr><td>{{ m }}</td><td>{{ m.get_inspeccion_sag_display }}</td><td>{{ m.tolerancia_calidad_pct }} %</td><td>{{ m.tolerancia_condicion_pct }} %</td><td>{{ m.tolerancia_total_pct }} %</td><td>{{ m.calibre_min_mm|default:"—" }} mm</td></tr>{% endfor %}</table>
+{% endblock %}

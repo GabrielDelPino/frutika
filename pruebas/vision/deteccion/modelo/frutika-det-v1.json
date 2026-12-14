@@ -1,0 +1,60 @@
+{
+ "version": "frutika-det-v1",
+ "fecha": "2026-12-10",
+ "tarea": "detección y clasificación de madurez del arándano",
+ "clases": [
+  "maduro",
+  "rojo",
+  "verde"
+ ],
+ "entrada": {
+  "nombre": "images",
+  "forma": [
+   1,
+   3,
+   640,
+   640
+  ],
+  "formato": "RGB, 0 a 1, letterbox con gris 114"
+ },
+ "salida": {
+  "nombre": "output0",
+  "forma": [
+   1,
+   7,
+   8400
+  ],
+  "formato": "cx, cy, w, h y un puntaje por clase; sin NMS"
+ },
+ "postproceso": {
+  "conf_min": 0.25,
+  "iou_nms": 0.6,
+  "max_det": 1000,
+  "nms": "por clase"
+ },
+ "umbral_sugerido": {
+  "politica": "solo maduro",
+  "umbral": 0.65,
+  "cumple_meta": true,
+  "meta_error_grave": 0.02
+ },
+ "sha256": "1b45ae25dcf6e7e58ed339374d6801410092c630f98b3e3004c2c30769394c26",
+ "tamano_mb": 12.18,
+ "entrenamiento": {
+  "base": "yolov8n.pt",
+  "datos": "Roboflow Universe yybywj/blueberry v2 (CC BY 4.0), solo fotos originales",
+  "epocas": 100,
+  "semilla": 2026,
+  "minutos": 14.8
+ },
+ "licencia_modelo": "AGPL-3.0 (Ultralytics); uso comercial requiere revisar o comprar licencia Enterprise",
+ "entorno": {
+  "fecha": "2026-12-10 20:09",
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "ultralytics": "8.4.218",
+  "onnxruntime": "1.32.0",
+  "gpu": "Tesla T4",
+  "cpu": "x86_64"
+ }
+}

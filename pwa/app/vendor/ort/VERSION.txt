@@ -1,0 +1,1 @@
+onnxruntime-web 1.31.1 (npm), licencia MIT. Archivos: ort.wasm.min.mjs, ort-wasm-simd-threaded.mjs, ort-wasm-simd-threaded.wasm

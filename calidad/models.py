@@ -35,6 +35,7 @@ class Mercado(DelCliente):
     tolerancia_condicion_pct = models.DecimalField(max_digits=5, decimal_places=2)
     tolerancia_total_pct = models.DecimalField(max_digits=5, decimal_places=2)
     calibre_min_mm = models.DecimalField(max_digits=5, decimal_places=2, null=True, blank=True)
+    pais_sag = models.CharField('País en la base de requisitos del SAG', max_length=60, blank=True)
 
     class Meta:
         unique_together = [('cliente', 'nombre')]
@@ -89,6 +90,13 @@ class Lote(DelCliente):
     productor = models.CharField(max_length=120, blank=True)
     csg = models.CharField('Código SAG del productor (CSG)', max_length=20, blank=True)
     guia_despacho = models.CharField(max_length=30, blank=True)
+    # Recepción del lote (paso 1 del flujo del packing): la registra el recepcionista antes de la inspección.
+    cuartel = models.CharField(max_length=40, blank=True)
+    peso_kg = models.DecimalField('Peso del lote (kg)', max_digits=10, decimal_places=2, null=True, blank=True)
+    bins = models.PositiveIntegerField('Bins o bandejas recibidos', null=True, blank=True)
+    recibido_en = models.DateTimeField(null=True, blank=True)
+    recibido_por = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True, blank=True,
+                                     related_name='lotes_recibidos')
     creado_en = models.DateTimeField(auto_now_add=True)
 
     class Meta:
@@ -202,3 +210,27 @@ class Alerta(DelCliente):
     defectos_pct_lote = models.DecimalField(max_digits=5, decimal_places=2)
     generada_en = models.DateTimeField(auto_now_add=True)
     estado = models.CharField(max_length=15, default='pendiente')
+
+
+class SugerenciaVision(DelCliente):
+    """Sugerencia de madurez hecha en el dispositivo con el modelo de visión (spec 005). Una por inspección.
+    Guarda lo sugerido, lo confirmado y la decisión de la persona; el resultado de la inspección se calcula solo
+    con lo confirmado (RF-005-06). No guarda recuadros ni fotos adicionales."""
+    DECISIONES = [('aceptada', 'Aceptada'), ('corregida', 'Corregida'), ('ignorada', 'Ignorada')]
+    G = dict(max_digits=7, decimal_places=2, null=True, blank=True)
+    inspeccion = models.OneToOneField(Inspeccion, on_delete=models.CASCADE, primary_key=True, related_name='sugerencia_vision')
+    version_modelo = models.CharField(max_length=40)
+    piso = models.DecimalField(max_digits=4, decimal_places=3)
+    umbral = models.DecimalField(max_digits=4, decimal_places=3)
+    n_maduro = models.PositiveIntegerField(default=0)
+    n_rojo = models.PositiveIntegerField(default=0)
+    n_verde = models.PositiveIntegerField(default=0)
+    n_revisar = models.PositiveIntegerField(default=0)
+    c01_sugerido_g = models.DecimalField(**G)
+    c02_sugerido_g = models.DecimalField(**G)
+    c01_final_g = models.DecimalField(**G)
+    c02_final_g = models.DecimalField(**G)
+    decision = models.CharField(max_length=10, choices=DECISIONES)
+    ms = models.PositiveIntegerField(null=True, blank=True)
+    creada_en = models.DateTimeField()           # hora del dispositivo
+    recibida_en = models.DateTimeField(auto_now=True)

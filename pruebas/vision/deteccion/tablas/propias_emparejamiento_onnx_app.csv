@@ -1,0 +1,738 @@
+recorte,foto,bandeja,persona,fecha,real,pred,conf,iou
+alan_001_01.jpg,WhatsApp Image 2026-11-20 at 11.35.53 PM.jpeg,alan_bandeja01,alan,2026-11-20,verde,maduro,0.37781235575675964,0.4541218355812026
+alan_001_02.jpg,WhatsApp Image 2026-11-20 at 11.35.53 PM.jpeg,alan_bandeja01,alan,2026-11-20,rojo,verde,0.6316047310829163,0.4760019204403328
+alan_001_03.jpg,WhatsApp Image 2026-11-20 at 11.35.53 PM.jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.8026102185249329,0.8378856058673697
+alan_001_04.jpg,WhatsApp Image 2026-11-20 at 11.35.53 PM.jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.8071098923683167,0.7937378292143967
+alan_001_05.jpg,WhatsApp Image 2026-11-20 at 11.35.53 PM.jpeg,alan_bandeja01,alan,2026-11-20,rojo,rojo,0.6704087257385254,0.6257336203761881
+alan_001_06.jpg,WhatsApp Image 2026-11-20 at 11.35.53 PM.jpeg,alan_bandeja01,alan,2026-11-20,maduro,rojo,0.8448017835617065,0.6833657726254216
+alan_001_07.jpg,WhatsApp Image 2026-11-20 at 11.35.53 PM.jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.6820802688598633,0.8316595053527046
+alan_001_08.jpg,WhatsApp Image 2026-11-20 at 11.35.53 PM.jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.7797147035598755,0.7753672797611103
+alan_001_09.jpg,WhatsApp Image 2026-11-20 at 11.35.53 PM.jpeg,alan_bandeja01,alan,2026-11-20,rojo,rojo,0.528438925743103,0.5542051042744129
+alan_001_10.jpg,WhatsApp Image 2026-11-20 at 11.35.53 PM.jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.7624439001083374,0.3317954536463049
+alan_001_11.jpg,WhatsApp Image 2026-11-20 at 11.35.53 PM.jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.6995134353637695,0.7383722873502869
+alan_002_01.jpg,WhatsApp Image 2026-11-20 at 11.35.54 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.8606019020080566,0.8301720508353209
+alan_002_02.jpg,WhatsApp Image 2026-11-20 at 11.35.54 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.4814293086528778,0.32587099474551684
+alan_002_03.jpg,WhatsApp Image 2026-11-20 at 11.35.54 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.8608624339103699,0.7644979902356523
+alan_002_04.jpg,WhatsApp Image 2026-11-20 at 11.35.54 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.8197362422943115,0.5996590416227221
+alan_002_05.jpg,WhatsApp Image 2026-11-20 at 11.35.54 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,rojo,rojo,0.8192468881607056,0.7315751722439631
+alan_002_06.jpg,WhatsApp Image 2026-11-20 at 11.35.54 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,rojo,rojo,0.5089960098266602,0.5684887268487948
+alan_002_07.jpg,WhatsApp Image 2026-11-20 at 11.35.54 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.7520528435707092,0.47106796672598067
+alan_002_08.jpg,WhatsApp Image 2026-11-20 at 11.35.54 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.7879146337509155,0.8344007904454721
+alan_002_09.jpg,WhatsApp Image 2026-11-20 at 11.35.54 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.7697007060050964,0.6547516333742851
+alan_002_10.jpg,WhatsApp Image 2026-11-20 at 11.35.54 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.7222990393638611,0.6569813364430679
+alan_002_11.jpg,WhatsApp Image 2026-11-20 at 11.35.54 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.491939514875412,0.3735309427388319
+alan_004_01.jpg,WhatsApp Image 2026-11-20 at 11.35.55 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.8295090198516846,0.8017453142848934
+alan_004_03.jpg,WhatsApp Image 2026-11-20 at 11.35.55 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.776930034160614,0.8641903710844643
+alan_004_04.jpg,WhatsApp Image 2026-11-20 at 11.35.55 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,rojo,rojo,0.6838064193725586,0.7501496754287491
+alan_004_05.jpg,WhatsApp Image 2026-11-20 at 11.35.55 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,rojo,rojo,0.5855728983879089,0.7163421514381916
+alan_004_06.jpg,WhatsApp Image 2026-11-20 at 11.35.55 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,rojo,rojo,0.25606125593185425,0.6160683596981021
+alan_004_07.jpg,WhatsApp Image 2026-11-20 at 11.35.55 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.6942294836044312,0.6739869650141528
+alan_004_08.jpg,WhatsApp Image 2026-11-20 at 11.35.55 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,rojo,verde,0.5377967357635498,0.558011454274451
+alan_004_09.jpg,WhatsApp Image 2026-11-20 at 11.35.55 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.6351667642593384,0.4828282730618714
+alan_004_10.jpg,WhatsApp Image 2026-11-20 at 11.35.55 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.44179272651672363,0.3228994748556295
+alan_005_01.jpg,WhatsApp Image 2026-11-20 at 11.35.55 PM.jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.8089349269866943,0.7971984840059919
+alan_005_02.jpg,WhatsApp Image 2026-11-20 at 11.35.55 PM.jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.3492319583892822,0.32977425343556355
+alan_005_03.jpg,WhatsApp Image 2026-11-20 at 11.35.55 PM.jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.8449548482894897,0.8070724691663058
+alan_005_05.jpg,WhatsApp Image 2026-11-20 at 11.35.55 PM.jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.7503378391265869,0.5406671991374224
+alan_005_06.jpg,WhatsApp Image 2026-11-20 at 11.35.55 PM.jpeg,alan_bandeja01,alan,2026-11-20,rojo,rojo,0.7950060963630676,0.6024996492372242
+alan_005_07.jpg,WhatsApp Image 2026-11-20 at 11.35.55 PM.jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.3974806070327759,0.4659929671407513
+alan_005_08.jpg,WhatsApp Image 2026-11-20 at 11.35.55 PM.jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.8338742256164551,0.7524546562518832
+alan_005_11.jpg,WhatsApp Image 2026-11-20 at 11.35.55 PM.jpeg,alan_bandeja01,alan,2026-11-20,rojo,rojo,0.6193914413452148,0.6109774121937448
+alan_006_02.jpg,WhatsApp Image 2026-11-20 at 11.35.56 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.8136199116706848,0.8391107479146502
+alan_006_03.jpg,WhatsApp Image 2026-11-20 at 11.35.56 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.7840583324432373,0.7277940539041534
+alan_006_05.jpg,WhatsApp Image 2026-11-20 at 11.35.56 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.47745922207832336,0.5607514671731851
+alan_006_07.jpg,WhatsApp Image 2026-11-20 at 11.35.56 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.7548191547393799,0.6425501822372794
+alan_006_09.jpg,WhatsApp Image 2026-11-20 at 11.35.56 PM (1).jpeg,alan_bandeja01,alan,2026-11-20,maduro,no detectado,,
+alan_007_01.jpg,WhatsApp Image 2026-11-20 at 11.35.56 PM (2).jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.2646869421005249,0.7104549585664518
+alan_007_02.jpg,WhatsApp Image 2026-11-20 at 11.35.56 PM (2).jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.3221420645713806,0.5818841516485811
+alan_007_03.jpg,WhatsApp Image 2026-11-20 at 11.35.56 PM (2).jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.7733467817306519,0.7511494155504844
+alan_007_06.jpg,WhatsApp Image 2026-11-20 at 11.35.56 PM (2).jpeg,alan_bandeja01,alan,2026-11-20,rojo,maduro,0.2948751449584961,0.5777498989910967
+alan_007_07.jpg,WhatsApp Image 2026-11-20 at 11.35.56 PM (2).jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.7756509780883789,0.6833680590346369
+alan_007_08.jpg,WhatsApp Image 2026-11-20 at 11.35.56 PM (2).jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.7117663621902466,0.704732616372042
+alan_007_10.jpg,WhatsApp Image 2026-11-20 at 11.35.56 PM (2).jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.4741189777851105,0.5904030725730237
+alan_007_11.jpg,WhatsApp Image 2026-11-20 at 11.35.56 PM (2).jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.7967751622200012,0.8371078135485862
+alan_008_01.jpg,WhatsApp Image 2026-11-20 at 11.35.56 PM.jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.7590571641921997,0.6544436759104538
+alan_008_02.jpg,WhatsApp Image 2026-11-20 at 11.35.56 PM.jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.7372937202453613,0.5233892828333242
+alan_008_03.jpg,WhatsApp Image 2026-11-20 at 11.35.56 PM.jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.7997093200683594,0.7577038100761645
+alan_008_04.jpg,WhatsApp Image 2026-11-20 at 11.35.56 PM.jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.8532495498657227,0.7540491104691222
+alan_008_07.jpg,WhatsApp Image 2026-11-20 at 11.35.56 PM.jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.6718600988388062,0.7375791584962148
+alan_008_08.jpg,WhatsApp Image 2026-11-20 at 11.35.56 PM.jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.8151024580001831,0.6651304167193923
+alan_008_10.jpg,WhatsApp Image 2026-11-20 at 11.35.56 PM.jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.6102308630943298,0.5856519015640423
+alan_009_01.jpg,WhatsApp Image 2026-11-20 at 11.35.57 PM.jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.5570874810218811,0.6134175336698567
+alan_009_04.jpg,WhatsApp Image 2026-11-20 at 11.35.57 PM.jpeg,alan_bandeja01,alan,2026-11-20,rojo,rojo,0.7356799244880676,0.8625125790199447
+alan_009_05.jpg,WhatsApp Image 2026-11-20 at 11.35.57 PM.jpeg,alan_bandeja01,alan,2026-11-20,verde,verde,0.5705729722976685,0.7505447234447895
+alan_009_09.jpg,WhatsApp Image 2026-11-20 at 11.35.57 PM.jpeg,alan_bandeja01,alan,2026-11-20,maduro,maduro,0.7024054527282715,0.6996732401427367
+alan_010_01.jpg,WhatsApp Image 2026-11-20 at 11.35.58 PM (1).jpeg,alan_bandeja02,alan,2026-11-20,verde,no detectado,,
+alan_010_06.jpg,WhatsApp Image 2026-11-20 at 11.35.58 PM (1).jpeg,alan_bandeja02,alan,2026-11-20,rojo,no detectado,,
+alan_010_08.jpg,WhatsApp Image 2026-11-20 at 11.35.58 PM (1).jpeg,alan_bandeja02,alan,2026-11-20,maduro,no detectado,,
+alan_011_02.jpg,WhatsApp Image 2026-11-20 at 11.35.58 PM (2).jpeg,alan_bandeja02,alan,2026-11-20,verde,verde,0.2827354669570923,0.5732708401078922
+alan_011_03.jpg,WhatsApp Image 2026-11-20 at 11.35.58 PM (2).jpeg,alan_bandeja02,alan,2026-11-20,verde,no detectado,,
+alan_011_04.jpg,WhatsApp Image 2026-11-20 at 11.35.58 PM (2).jpeg,alan_bandeja02,alan,2026-11-20,verde,no detectado,,
+alan_011_06.jpg,WhatsApp Image 2026-11-20 at 11.35.58 PM (2).jpeg,alan_bandeja02,alan,2026-11-20,rojo,rojo,0.364126592874527,0.5832685035268513
+alan_011_07.jpg,WhatsApp Image 2026-11-20 at 11.35.58 PM (2).jpeg,alan_bandeja02,alan,2026-11-20,maduro,maduro,0.6088059544563293,0.6337714012219794
+alan_011_11.jpg,WhatsApp Image 2026-11-20 at 11.35.58 PM (2).jpeg,alan_bandeja02,alan,2026-11-20,maduro,no detectado,,
+alan_012_01.jpg,WhatsApp Image 2026-11-20 at 11.35.58 PM.jpeg,alan_bandeja03,alan,2026-11-20,verde,verde,0.6222885251045227,0.7025816611089315
+alan_012_02.jpg,WhatsApp Image 2026-11-20 at 11.35.58 PM.jpeg,alan_bandeja03,alan,2026-11-20,verde,verde,0.798869252204895,0.8594201262996405
+alan_012_03.jpg,WhatsApp Image 2026-11-20 at 11.35.58 PM.jpeg,alan_bandeja03,alan,2026-11-20,rojo,no detectado,,
+alan_012_04.jpg,WhatsApp Image 2026-11-20 at 11.35.58 PM.jpeg,alan_bandeja03,alan,2026-11-20,verde,verde,0.6113996505737305,0.1856480735971595
+alan_012_10.jpg,WhatsApp Image 2026-11-20 at 11.35.58 PM.jpeg,alan_bandeja03,alan,2026-11-20,maduro,maduro,0.7859752774238586,0.6612526016433595
+alan_013_04.jpg,WhatsApp Image 2026-11-20 at 11.35.59 PM.jpeg,alan_bandeja04,alan,2026-11-20,verde,verde,0.6272985935211182,0.7972540504757197
+alan_013_05.jpg,WhatsApp Image 2026-11-20 at 11.35.59 PM.jpeg,alan_bandeja04,alan,2026-11-20,rojo,rojo,0.7741871476173401,0.7850894698653252
+alan_013_06.jpg,WhatsApp Image 2026-11-20 at 11.35.59 PM.jpeg,alan_bandeja04,alan,2026-11-20,rojo,rojo,0.6216131448745728,0.8852319884898021
+alan_013_09.jpg,WhatsApp Image 2026-11-20 at 11.35.59 PM.jpeg,alan_bandeja04,alan,2026-11-20,maduro,maduro,0.5626215934753418,0.47138139489402897
+alan_014_03.jpg,WhatsApp Image 2026-11-20 at 11.36.00 PM (1).jpeg,alan_bandeja04,alan,2026-11-20,verde,verde,0.5811482667922974,0.8052484292124665
+alan_014_05.jpg,WhatsApp Image 2026-11-20 at 11.36.00 PM (1).jpeg,alan_bandeja04,alan,2026-11-20,rojo,rojo,0.7720147371292114,0.7482251495344466
+alan_014_07.jpg,WhatsApp Image 2026-11-20 at 11.36.00 PM (1).jpeg,alan_bandeja04,alan,2026-11-20,maduro,maduro,0.4817959666252136,0.5942865987064301
+alan_014_08.jpg,WhatsApp Image 2026-11-20 at 11.36.00 PM (1).jpeg,alan_bandeja04,alan,2026-11-20,rojo,rojo,0.48260200023651123,0.42766381198617287
+alan_014_09.jpg,WhatsApp Image 2026-11-20 at 11.36.00 PM (1).jpeg,alan_bandeja04,alan,2026-11-20,maduro,maduro,0.4292854368686676,0.526230859185385
+alan_014_10.jpg,WhatsApp Image 2026-11-20 at 11.36.00 PM (1).jpeg,alan_bandeja04,alan,2026-11-20,maduro,maduro,0.6014358401298523,0.6250203671804486
+alan_016_01.jpg,WhatsApp Image 2026-11-20 at 11.36.00 PM (3).jpeg,alan_bandeja04,alan,2026-11-20,verde,verde,0.5552369356155396,0.5930604902752169
+alan_016_02.jpg,WhatsApp Image 2026-11-20 at 11.36.00 PM (3).jpeg,alan_bandeja04,alan,2026-11-20,rojo,rojo,0.32983067631721497,0.408750384788875
+alan_016_05.jpg,WhatsApp Image 2026-11-20 at 11.36.00 PM (3).jpeg,alan_bandeja04,alan,2026-11-20,rojo,rojo,0.8511094450950623,0.7247349141453936
+alan_016_06.jpg,WhatsApp Image 2026-11-20 at 11.36.00 PM (3).jpeg,alan_bandeja04,alan,2026-11-20,rojo,rojo,0.6604181528091431,0.7588599387201256
+alan_016_08.jpg,WhatsApp Image 2026-11-20 at 11.36.00 PM (3).jpeg,alan_bandeja04,alan,2026-11-20,rojo,rojo,0.5802133679389954,0.4310098054533533
+alan_016_11.jpg,WhatsApp Image 2026-11-20 at 11.36.00 PM (3).jpeg,alan_bandeja04,alan,2026-11-20,rojo,rojo,0.7505916357040405,0.2751048356754915
+alan_017_02.jpg,WhatsApp Image 2026-11-20 at 11.36.00 PM.jpeg,alan_bandeja04,alan,2026-11-20,verde,verde,0.6410645246505737,0.7943857964440255
+alan_017_05.jpg,WhatsApp Image 2026-11-20 at 11.36.00 PM.jpeg,alan_bandeja04,alan,2026-11-20,rojo,rojo,0.7756580710411072,0.8389657835283589
+alan_017_06.jpg,WhatsApp Image 2026-11-20 at 11.36.00 PM.jpeg,alan_bandeja04,alan,2026-11-20,rojo,rojo,0.5304175019264221,0.8733439870413707
+alan_017_07.jpg,WhatsApp Image 2026-11-20 at 11.36.00 PM.jpeg,alan_bandeja04,alan,2026-11-20,rojo,rojo,0.84951251745224,0.42154233442157474
+alan_017_08.jpg,WhatsApp Image 2026-11-20 at 11.36.00 PM.jpeg,alan_bandeja04,alan,2026-11-20,maduro,maduro,0.6936582326889038,0.4948132703235716
+alan_017_10.jpg,WhatsApp Image 2026-11-20 at 11.36.00 PM.jpeg,alan_bandeja04,alan,2026-11-20,maduro,maduro,0.6131365299224854,0.4537724386493367
+alan_018_03.jpg,WhatsApp Image 2026-11-20 at 11.36.01 PM (1).jpeg,alan_bandeja04,alan,2026-11-20,rojo,rojo,0.7360285520553589,0.8613532653992246
+alan_018_05.jpg,WhatsApp Image 2026-11-20 at 11.36.01 PM (1).jpeg,alan_bandeja04,alan,2026-11-20,maduro,maduro,0.6380185484886169,0.5364653518498106
+alan_018_06.jpg,WhatsApp Image 2026-11-20 at 11.36.01 PM (1).jpeg,alan_bandeja04,alan,2026-11-20,rojo,rojo,0.5926334261894226,0.4620808157280403
+alan_018_08.jpg,WhatsApp Image 2026-11-20 at 11.36.01 PM (1).jpeg,alan_bandeja04,alan,2026-11-20,maduro,maduro,0.6960116028785706,0.4218111413100094
+alan_019_01.jpg,WhatsApp Image 2026-11-20 at 11.36.01 PM.jpeg,alan_bandeja04,alan,2026-11-20,verde,verde,0.6263737082481384,0.6478387427162783
+alan_019_02.jpg,WhatsApp Image 2026-11-20 at 11.36.01 PM.jpeg,alan_bandeja04,alan,2026-11-20,verde,verde,0.5242182016372681,0.7536126449446786
+alan_019_05.jpg,WhatsApp Image 2026-11-20 at 11.36.01 PM.jpeg,alan_bandeja04,alan,2026-11-20,rojo,rojo,0.7042019367218018,0.8689431086305094
+alan_019_06.jpg,WhatsApp Image 2026-11-20 at 11.36.01 PM.jpeg,alan_bandeja04,alan,2026-11-20,rojo,rojo,0.298032283782959,0.7250927030228449
+alan_019_09.jpg,WhatsApp Image 2026-11-20 at 11.36.01 PM.jpeg,alan_bandeja04,alan,2026-11-20,maduro,no detectado,,
+alan_019_10.jpg,WhatsApp Image 2026-11-20 at 11.36.01 PM.jpeg,alan_bandeja04,alan,2026-11-20,maduro,maduro,0.6580380201339722,0.4811234219355137
+alan_020_01.jpg,WhatsApp Image 2026-11-20 at 11.36.02 PM.jpeg,alan_bandeja04,alan,2026-11-20,verde,verde,0.6055042743682861,0.8392298130050432
+alan_020_03.jpg,WhatsApp Image 2026-11-20 at 11.36.02 PM.jpeg,alan_bandeja04,alan,2026-11-20,rojo,rojo,0.7662975788116455,0.7780702145561257
+alan_020_05.jpg,WhatsApp Image 2026-11-20 at 11.36.02 PM.jpeg,alan_bandeja04,alan,2026-11-20,maduro,maduro,0.6611881256103516,0.7459768446816034
+alan_020_06.jpg,WhatsApp Image 2026-11-20 at 11.36.02 PM.jpeg,alan_bandeja04,alan,2026-11-20,maduro,maduro,0.6181915402412415,0.6747933849068394
+alan_020_07.jpg,WhatsApp Image 2026-11-20 at 11.36.02 PM.jpeg,alan_bandeja04,alan,2026-11-20,maduro,maduro,0.7568124532699585,0.9083726050630216
+alan_020_08.jpg,WhatsApp Image 2026-11-20 at 11.36.02 PM.jpeg,alan_bandeja04,alan,2026-11-20,maduro,maduro,0.6354417204856873,0.7057837873399855
+alan_023_01.jpg,WhatsApp Image 2026-11-20 at 11.36.04 PM (1).jpeg,alan_bandeja04,alan,2026-11-20,verde,verde,0.665241539478302,0.7546775124025177
+alan_023_04.jpg,WhatsApp Image 2026-11-20 at 11.36.04 PM (1).jpeg,alan_bandeja04,alan,2026-11-20,verde,verde,0.7396672964096069,0.6831022087595658
+alan_023_05.jpg,WhatsApp Image 2026-11-20 at 11.36.04 PM (1).jpeg,alan_bandeja04,alan,2026-11-20,rojo,no detectado,,
+alan_023_07.jpg,WhatsApp Image 2026-11-20 at 11.36.04 PM (1).jpeg,alan_bandeja04,alan,2026-11-20,maduro,maduro,0.6948230266571045,0.7732472789467889
+alan_023_08.jpg,WhatsApp Image 2026-11-20 at 11.36.04 PM (1).jpeg,alan_bandeja04,alan,2026-11-20,verde,rojo,0.6608361601829529,0.788739610151331
+alan_023_09.jpg,WhatsApp Image 2026-11-20 at 11.36.04 PM (1).jpeg,alan_bandeja04,alan,2026-11-20,maduro,maduro,0.6283372640609741,0.8360454967534362
+alan_023_10.jpg,WhatsApp Image 2026-11-20 at 11.36.04 PM (1).jpeg,alan_bandeja04,alan,2026-11-20,maduro,rojo,0.3058115243911743,0.7587042528852609
+alan_024_01.jpg,WhatsApp Image 2026-11-20 at 11.36.04 PM.jpeg,alan_bandeja05,alan,2026-11-20,verde,verde,0.4598373770713806,0.7106431915220817
+alan_024_03.jpg,WhatsApp Image 2026-11-20 at 11.36.04 PM.jpeg,alan_bandeja05,alan,2026-11-20,rojo,rojo,0.6305693984031677,0.7744465196205582
+alan_024_04.jpg,WhatsApp Image 2026-11-20 at 11.36.04 PM.jpeg,alan_bandeja05,alan,2026-11-20,rojo,rojo,0.8520664572715759,0.552904010924046
+alan_024_05.jpg,WhatsApp Image 2026-11-20 at 11.36.04 PM.jpeg,alan_bandeja05,alan,2026-11-20,rojo,rojo,0.429187536239624,0.7866582373160849
+alan_025_02.jpg,WhatsApp Image 2026-11-20 at 11.36.05 PM.jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.35953289270401,0.5456886182967737
+alan_025_04.jpg,WhatsApp Image 2026-11-20 at 11.36.05 PM.jpeg,alan_bandeja06,alan,2026-11-20,verde,verde,0.7673239707946777,0.6211425439004945
+alan_025_05.jpg,WhatsApp Image 2026-11-20 at 11.36.05 PM.jpeg,alan_bandeja06,alan,2026-11-20,verde,verde,0.8299815654754639,0.7029974358373087
+alan_025_06.jpg,WhatsApp Image 2026-11-20 at 11.36.05 PM.jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.6015883088111877,0.4432185826932493
+alan_025_07.jpg,WhatsApp Image 2026-11-20 at 11.36.05 PM.jpeg,alan_bandeja06,alan,2026-11-20,verde,rojo,0.7411701083183289,0.7731629774184384
+alan_025_09.jpg,WhatsApp Image 2026-11-20 at 11.36.05 PM.jpeg,alan_bandeja06,alan,2026-11-20,rojo,maduro,0.3445689082145691,0.18483445011639854
+alan_026_04.jpg,WhatsApp Image 2026-11-20 at 11.36.06 PM (1).jpeg,alan_bandeja06,alan,2026-11-20,verde,verde,0.8380359411239624,0.7331379097871153
+alan_026_06.jpg,WhatsApp Image 2026-11-20 at 11.36.06 PM (1).jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.7246929407119751,0.4411307595112597
+alan_026_11.jpg,WhatsApp Image 2026-11-20 at 11.36.06 PM (1).jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.48160097002983093,0.2568724394663549
+alan_027_01.jpg,WhatsApp Image 2026-11-20 at 11.36.06 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,verde,verde,0.8453591465950012,0.2348886858424484
+alan_027_02.jpg,WhatsApp Image 2026-11-20 at 11.36.06 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,rojo,verde,0.4012954831123352,0.5730527450815335
+alan_027_04.jpg,WhatsApp Image 2026-11-20 at 11.36.06 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,verde,verde,0.7235641479492188,0.6540510683765176
+alan_027_06.jpg,WhatsApp Image 2026-11-20 at 11.36.06 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.8686221837997437,0.7500905045298724
+alan_027_11.jpg,WhatsApp Image 2026-11-20 at 11.36.06 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.630760669708252,0.18575278432845685
+alan_028_01.jpg,WhatsApp Image 2026-11-20 at 11.36.06 PM.jpeg,alan_bandeja06,alan,2026-11-20,verde,verde,0.8031374216079712,0.7818170676187017
+alan_028_04.jpg,WhatsApp Image 2026-11-20 at 11.36.06 PM.jpeg,alan_bandeja06,alan,2026-11-20,rojo,verde,0.6910858154296875,0.40443730121132243
+alan_028_05.jpg,WhatsApp Image 2026-11-20 at 11.36.06 PM.jpeg,alan_bandeja06,alan,2026-11-20,verde,verde,0.8158294558525085,0.7997390677587157
+alan_028_06.jpg,WhatsApp Image 2026-11-20 at 11.36.06 PM.jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.45600852370262146,0.22204388426720503
+alan_028_07.jpg,WhatsApp Image 2026-11-20 at 11.36.06 PM.jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.5839822888374329,0.3164492741085219
+alan_028_08.jpg,WhatsApp Image 2026-11-20 at 11.36.06 PM.jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.7833449840545654,0.34520816715488245
+alan_029_03.jpg,WhatsApp Image 2026-11-20 at 11.36.07 PM (1).jpeg,alan_bandeja06,alan,2026-11-20,rojo,verde,0.705075740814209,0.5075142169347204
+alan_029_04.jpg,WhatsApp Image 2026-11-20 at 11.36.07 PM (1).jpeg,alan_bandeja06,alan,2026-11-20,verde,verde,0.8135817050933838,0.7029555124774839
+alan_029_07.jpg,WhatsApp Image 2026-11-20 at 11.36.07 PM (1).jpeg,alan_bandeja06,alan,2026-11-20,maduro,no detectado,,
+alan_029_09.jpg,WhatsApp Image 2026-11-20 at 11.36.07 PM (1).jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.8573794364929199,0.6253700074623382
+alan_030_01.jpg,WhatsApp Image 2026-11-20 at 11.36.07 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,verde,verde,0.7948986887931824,0.840330677461619
+alan_030_03.jpg,WhatsApp Image 2026-11-20 at 11.36.07 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,rojo,verde,0.6126285791397095,0.4401265173795997
+alan_030_05.jpg,WhatsApp Image 2026-11-20 at 11.36.07 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,verde,verde,0.796733021736145,0.4595148317732605
+alan_030_06.jpg,WhatsApp Image 2026-11-20 at 11.36.07 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.6796248555183411,0.5597788523716114
+alan_030_07.jpg,WhatsApp Image 2026-11-20 at 11.36.07 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.7381637692451477,0.38866850321458773
+alan_030_08.jpg,WhatsApp Image 2026-11-20 at 11.36.07 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,rojo,maduro,0.49277713894844055,0.2764329758585218
+alan_031_01.jpg,WhatsApp Image 2026-11-20 at 11.36.07 PM (3).jpeg,alan_bandeja06,alan,2026-11-20,verde,verde,0.8081414699554443,0.8605463773981823
+alan_031_04.jpg,WhatsApp Image 2026-11-20 at 11.36.07 PM (3).jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.8438228368759155,0.743987039752999
+alan_031_11.jpg,WhatsApp Image 2026-11-20 at 11.36.07 PM (3).jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.7224241495132446,0.9065398983379513
+alan_032_01.jpg,WhatsApp Image 2026-11-20 at 11.36.07 PM.jpeg,alan_bandeja06,alan,2026-11-20,rojo,verde,0.44731834530830383,0.5171526924969394
+alan_032_02.jpg,WhatsApp Image 2026-11-20 at 11.36.07 PM.jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.3575022518634796,0.7285654895337692
+alan_032_03.jpg,WhatsApp Image 2026-11-20 at 11.36.07 PM.jpeg,alan_bandeja06,alan,2026-11-20,verde,verde,0.8553651571273804,0.7102138881987354
+alan_032_04.jpg,WhatsApp Image 2026-11-20 at 11.36.07 PM.jpeg,alan_bandeja06,alan,2026-11-20,verde,verde,0.6154723167419434,0.24495282527990428
+alan_032_05.jpg,WhatsApp Image 2026-11-20 at 11.36.07 PM.jpeg,alan_bandeja06,alan,2026-11-20,rojo,verde,0.7048859596252441,0.4541578895213424
+alan_032_06.jpg,WhatsApp Image 2026-11-20 at 11.36.07 PM.jpeg,alan_bandeja06,alan,2026-11-20,maduro,rojo,0.4799495041370392,0.47811769650301433
+alan_032_07.jpg,WhatsApp Image 2026-11-20 at 11.36.07 PM.jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.45733457803726196,0.29930670666822956
+alan_033_01.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (1).jpeg,alan_bandeja06,alan,2026-11-20,verde,verde,0.7721590995788574,0.7720806442401038
+alan_033_02.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (1).jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.6013351082801819,0.6009880268698057
+alan_033_04.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (1).jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.8696114420890808,0.7038018409622818
+alan_033_05.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (1).jpeg,alan_bandeja06,alan,2026-11-20,maduro,no detectado,,
+alan_033_08.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (1).jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.7631394863128662,0.7799416257836754
+alan_034_01.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,verde,verde,0.8035891056060791,0.5023759333984005
+alan_034_02.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,verde,verde,0.8035322427749634,0.7674239259608909
+alan_034_03.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,verde,verde,0.916411280632019,0.8000871564876811
+alan_034_04.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.6576993465423584,0.8022287904837478
+alan_034_05.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.6088730692863464,0.6533908115053626
+alan_034_06.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.6336800456047058,0.7393220809897085
+alan_034_07.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.8403507471084595,0.7711764007463071
+alan_034_10.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.3790995478630066,0.7064875598689673
+alan_035_01.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (3).jpeg,alan_bandeja06,alan,2026-11-20,verde,verde,0.7740350961685181,0.7589121593245431
+alan_035_02.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (3).jpeg,alan_bandeja06,alan,2026-11-20,verde,verde,0.6126319766044617,0.2826710273464735
+alan_035_04.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (3).jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.721908450126648,0.8005943790748894
+alan_035_05.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (3).jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.6892359256744385,0.7234262834271799
+alan_035_06.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (3).jpeg,alan_bandeja06,alan,2026-11-20,rojo,no detectado,,
+alan_035_07.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (3).jpeg,alan_bandeja06,alan,2026-11-20,maduro,rojo,0.8252176642417908,0.5427597745113173
+alan_035_08.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (3).jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.6914362907409668,0.6507986591676093
+alan_035_09.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (3).jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.8135946989059448,0.8259650915662625
+alan_035_10.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM (3).jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.5851898193359375,0.46405525314226487
+alan_036_01.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM.jpeg,alan_bandeja06,alan,2026-11-20,verde,verde,0.8446124792098999,0.8675537192837178
+alan_036_03.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM.jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.8444905877113342,0.7193574238990402
+alan_036_05.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM.jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.740888774394989,0.3176119561317022
+alan_036_06.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM.jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.794052004814148,0.8753593060737058
+alan_036_07.jpg,WhatsApp Image 2026-11-20 at 11.36.24 PM.jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.8260474801063538,0.6155719546759274
+alan_037_01.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM (1).jpeg,alan_bandeja06,alan,2026-11-20,rojo,verde,0.5366647243499756,0.5210834045299342
+alan_037_03.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM (1).jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.6709921956062317,0.5363827196609465
+alan_037_04.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM (1).jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.7944924235343933,0.5863114079361827
+alan_037_05.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM (1).jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.2728270888328552,0.636832379730899
+alan_038_01.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.5330430865287781,0.9544540604785067
+alan_038_02.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.6778660416603088,0.4059480689863386
+alan_038_03.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.4050025939941406,0.4027267544837845
+alan_038_04.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.48642849922180176,0.8662451771311344
+alan_038_05.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.8222112655639648,0.5245865008218681
+alan_038_07.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM (2).jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.5915699005126953,0.8854711977234967
+alan_039_03.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM (3).jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.8653258085250854,0.4998990936000475
+alan_039_05.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM (3).jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.7840677499771118,0.7652539355658102
+alan_039_06.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM (3).jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.7899129390716553,0.4869602424751152
+alan_039_07.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM (3).jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.8359885215759277,0.777117514890178
+alan_039_08.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM (3).jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.7822813391685486,0.6990772964657606
+alan_039_09.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM (3).jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.6429817080497742,0.8725288233436135
+alan_040_01.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM (4).jpeg,alan_bandeja06,alan,2026-11-20,rojo,verde,0.28397291898727417,0.7160703140562267
+alan_040_02.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM (4).jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.848631739616394,0.5980386752744216
+alan_040_03.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM (4).jpeg,alan_bandeja06,alan,2026-11-20,rojo,rojo,0.6808290481567383,0.33149715088061404
+alan_040_04.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM (4).jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.7814189195632935,0.7177924699862619
+alan_040_06.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM (4).jpeg,alan_bandeja06,alan,2026-11-20,maduro,maduro,0.36049675941467285,0.26918634095582433
+alan_041_02.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM.jpeg,alan_bandeja07,alan,2026-11-20,rojo,rojo,0.784065306186676,0.7852720102751016
+alan_041_04.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM.jpeg,alan_bandeja07,alan,2026-11-20,rojo,no detectado,,
+alan_041_06.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM.jpeg,alan_bandeja07,alan,2026-11-20,maduro,no detectado,,
+alan_041_07.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM.jpeg,alan_bandeja07,alan,2026-11-20,maduro,maduro,0.5060089230537415,0.6939808345779721
+alan_041_08.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM.jpeg,alan_bandeja07,alan,2026-11-20,rojo,rojo,0.721276044845581,0.27216472664591507
+alan_041_09.jpg,WhatsApp Image 2026-11-20 at 11.36.25 PM.jpeg,alan_bandeja07,alan,2026-11-20,maduro,maduro,0.6244693398475647,0.7378092900295956
+alan_042_02.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (1).jpeg,alan_bandeja08,alan,2026-11-20,verde,verde,0.8364948034286499,0.7730051581268608
+alan_042_03.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (1).jpeg,alan_bandeja08,alan,2026-11-20,verde,verde,0.7173225283622742,0.44301836991774546
+alan_042_04.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (1).jpeg,alan_bandeja08,alan,2026-11-20,verde,verde,0.4053223133087158,0.8203403923860143
+alan_042_05.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (1).jpeg,alan_bandeja08,alan,2026-11-20,rojo,rojo,0.5126423239707947,0.6854924149455589
+alan_042_08.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (1).jpeg,alan_bandeja08,alan,2026-11-20,maduro,maduro,0.7607464790344238,0.7777364385150761
+alan_042_09.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (1).jpeg,alan_bandeja08,alan,2026-11-20,maduro,maduro,0.7816821932792664,0.6662135522562254
+alan_042_10.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (1).jpeg,alan_bandeja08,alan,2026-11-20,maduro,maduro,0.8258422613143921,0.5195063607712606
+alan_043_01.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (2).jpeg,alan_bandeja08,alan,2026-11-20,verde,verde,0.8748772144317627,0.697919559054413
+alan_043_02.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (2).jpeg,alan_bandeja08,alan,2026-11-20,verde,verde,0.5826740264892578,0.4276598676469029
+alan_043_03.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (2).jpeg,alan_bandeja08,alan,2026-11-20,verde,verde,0.7233458757400513,0.4798250177801107
+alan_043_04.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (2).jpeg,alan_bandeja08,alan,2026-11-20,verde,maduro,0.338095486164093,0.4709349160495695
+alan_043_05.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (2).jpeg,alan_bandeja08,alan,2026-11-20,rojo,verde,0.7945241928100586,0.8137259718657903
+alan_043_07.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (2).jpeg,alan_bandeja08,alan,2026-11-20,rojo,rojo,0.7913602590560913,0.6364941781622178
+alan_043_08.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (2).jpeg,alan_bandeja08,alan,2026-11-20,rojo,rojo,0.6894340515136719,0.645261083773693
+alan_043_10.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (2).jpeg,alan_bandeja08,alan,2026-11-20,maduro,maduro,0.845470666885376,0.5268401443439259
+alan_043_12.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (2).jpeg,alan_bandeja08,alan,2026-11-20,maduro,maduro,0.7900656461715698,0.7984263242685589
+alan_043_13.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (2).jpeg,alan_bandeja08,alan,2026-11-20,rojo,rojo,0.7037845253944397,0.5981997705954426
+alan_044_01.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (3).jpeg,alan_bandeja08,alan,2026-11-20,verde,verde,0.809429407119751,0.5379521158388975
+alan_044_03.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (3).jpeg,alan_bandeja08,alan,2026-11-20,verde,verde,0.842477560043335,0.8066131207680132
+alan_044_06.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (3).jpeg,alan_bandeja08,alan,2026-11-20,rojo,no detectado,,
+alan_044_07.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (3).jpeg,alan_bandeja08,alan,2026-11-20,rojo,rojo,0.7202950119972229,0.6290946734910696
+alan_044_10.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (3).jpeg,alan_bandeja08,alan,2026-11-20,maduro,maduro,0.8537869453430176,0.782688750753496
+alan_044_11.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (3).jpeg,alan_bandeja08,alan,2026-11-20,maduro,maduro,0.701103687286377,0.7643295058219997
+alan_044_12.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (3).jpeg,alan_bandeja08,alan,2026-11-20,maduro,maduro,0.7610992193222046,0.7560230989419692
+alan_045_02.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (4).jpeg,alan_bandeja08,alan,2026-11-20,verde,verde,0.7793316841125488,0.44063014118523375
+alan_045_03.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (4).jpeg,alan_bandeja08,alan,2026-11-20,verde,verde,0.7570580840110779,0.8191678713792493
+alan_045_05.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (4).jpeg,alan_bandeja08,alan,2026-11-20,rojo,rojo,0.7338995933532715,0.4985073652549371
+alan_045_06.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (4).jpeg,alan_bandeja08,alan,2026-11-20,maduro,maduro,0.7053765058517456,0.4584114905998496
+alan_045_08.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (4).jpeg,alan_bandeja08,alan,2026-11-20,rojo,no detectado,,
+alan_045_09.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (4).jpeg,alan_bandeja08,alan,2026-11-20,maduro,maduro,0.5357404947280884,0.6777211455517499
+alan_045_10.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (4).jpeg,alan_bandeja08,alan,2026-11-20,maduro,maduro,0.7232155799865723,0.27716539119146966
+alan_046_01.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (5).jpeg,alan_bandeja08,alan,2026-11-20,rojo,verde,0.5049713253974915,0.6191252041319075
+alan_046_02.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (5).jpeg,alan_bandeja08,alan,2026-11-20,verde,verde,0.7750259637832642,0.4651494995500814
+alan_046_04.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (5).jpeg,alan_bandeja08,alan,2026-11-20,verde,verde,0.8163784742355347,0.7879817838274891
+alan_046_05.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (5).jpeg,alan_bandeja08,alan,2026-11-20,verde,verde,0.8552640080451965,0.7632848110976314
+alan_046_06.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (5).jpeg,alan_bandeja08,alan,2026-11-20,rojo,rojo,0.7413210272789001,0.660738176957816
+alan_046_09.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (5).jpeg,alan_bandeja08,alan,2026-11-20,maduro,maduro,0.6823060512542725,0.6075907843202167
+alan_046_10.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (5).jpeg,alan_bandeja08,alan,2026-11-20,maduro,maduro,0.7581237554550171,0.7014219068856371
+alan_046_11.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM (5).jpeg,alan_bandeja08,alan,2026-11-20,rojo,rojo,0.8194841742515564,0.5982169070746567
+alan_047_01.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM.jpeg,alan_bandeja09,alan,2026-11-20,verde,verde,0.8053237199783325,0.8097478535350039
+alan_047_02.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM.jpeg,alan_bandeja09,alan,2026-11-20,verde,verde,0.4625415802001953,0.8419124551622846
+alan_047_03.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM.jpeg,alan_bandeja09,alan,2026-11-20,rojo,rojo,0.6067875623703003,0.6009849770859741
+alan_047_06.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM.jpeg,alan_bandeja09,alan,2026-11-20,maduro,maduro,0.7958632707595825,0.7738795217413746
+alan_047_07.jpg,WhatsApp Image 2026-11-20 at 11.36.26 PM.jpeg,alan_bandeja09,alan,2026-11-20,maduro,maduro,0.8296601176261902,0.77316943712505
+alan_048_01.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.6142996549606323,0.6440399315351917
+alan_048_02.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.7658703327178955,0.5662683990988553
+alan_048_03.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.7622689008712769,0.5954614316294373
+alan_048_04.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.7237617373466492,0.7985126135860227
+alan_048_05.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,rojo,no detectado,,
+alan_048_06.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.4359270930290222,0.7031488521981843
+alan_048_08.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.8188742399215698,0.7986418299056292
+alan_048_11.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.6451030969619751,0.6885643741213965
+alan_049_01.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.5032013058662415,0.5519659111585183
+alan_049_03.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.3812277913093567,0.6508917353870594
+alan_049_04.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,verde,no detectado,,
+alan_049_05.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.6892900466918945,0.7588760245610892
+alan_049_08.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.5399006009101868,0.5681009907261667
+alan_049_09.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,rojo,no detectado,,
+alan_050_02.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.8463455438613892,0.5965332338453456
+alan_050_03.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.8238018751144409,0.7717628406959639
+alan_050_05.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,rojo,verde,0.28584372997283936,0.5244252956971452
+alan_050_06.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.915229082107544,0.25222407368164523
+alan_050_08.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.8479557037353516,0.8461256765689431
+alan_050_09.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.6895604729652405,0.8261898878090521
+alan_050_10.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.8238694667816162,0.40379444495273253
+alan_051_03.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.7791752815246582,0.7659000432154326
+alan_051_04.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.7283397912979126,0.7764000041796092
+alan_051_05.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.8789913654327393,0.6915646977992516
+alan_051_07.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.5605117678642273,0.4800185391483747
+alan_051_08.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.779065728187561,0.835285853115882
+alan_052_01.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (5).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.37364858388900757,0.4066707337598538
+alan_052_03.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (5).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.8430684208869934,0.22797532016942804
+alan_052_04.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (5).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.7978032231330872,0.7131267812520138
+alan_052_07.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (5).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.7972471714019775,0.8082977738231141
+alan_052_09.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM (5).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.51148521900177,0.3116387544858058
+alan_053_01.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM.jpeg,alan_bandeja10,alan,2026-11-20,rojo,no detectado,,
+alan_053_02.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM.jpeg,alan_bandeja10,alan,2026-11-20,rojo,verde,0.2942264676094055,0.7113331105463835
+alan_053_10.jpg,WhatsApp Image 2026-11-20 at 11.36.27 PM.jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.6711552143096924,0.693665361777764
+alan_054_01.jpg,WhatsApp Image 2026-11-20 at 11.36.28 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.5173271894454956,0.7924835280864716
+alan_054_02.jpg,WhatsApp Image 2026-11-20 at 11.36.28 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.7056477665901184,0.6195491547291978
+alan_054_03.jpg,WhatsApp Image 2026-11-20 at 11.36.28 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.4748441278934479,0.7647872716571786
+alan_054_04.jpg,WhatsApp Image 2026-11-20 at 11.36.28 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.7770795822143555,0.6201418152772565
+alan_054_05.jpg,WhatsApp Image 2026-11-20 at 11.36.28 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.8556931018829346,0.5169021284651745
+alan_054_07.jpg,WhatsApp Image 2026-11-20 at 11.36.28 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.8279619216918945,0.5796354003657144
+alan_055_02.jpg,WhatsApp Image 2026-11-20 at 11.36.28 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.5173740983009338,0.7450246871089614
+alan_055_03.jpg,WhatsApp Image 2026-11-20 at 11.36.28 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.5821579694747925,0.6274097067216614
+alan_055_04.jpg,WhatsApp Image 2026-11-20 at 11.36.28 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.7899547815322876,0.36362086478253236
+alan_055_05.jpg,WhatsApp Image 2026-11-20 at 11.36.28 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,rojo,maduro,0.8238168954849243,0.27422457500701514
+alan_055_06.jpg,WhatsApp Image 2026-11-20 at 11.36.28 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.8572110533714294,0.535737408768923
+alan_056_01.jpg,WhatsApp Image 2026-11-20 at 11.36.28 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.6984415054321289,0.8499834484068219
+alan_056_04.jpg,WhatsApp Image 2026-11-20 at 11.36.28 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.5792093276977539,0.7332673974709895
+alan_056_06.jpg,WhatsApp Image 2026-11-20 at 11.36.28 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.631881833076477,0.8314462405911845
+alan_057_02.jpg,WhatsApp Image 2026-11-20 at 11.36.28 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,rojo,maduro,0.31844964623451233,0.7382184661009523
+alan_057_05.jpg,WhatsApp Image 2026-11-20 at 11.36.28 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.6493095755577087,0.480877625291942
+alan_058_01.jpg,WhatsApp Image 2026-11-20 at 11.36.28 PM (5).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.8388292789459229,0.5695502945804752
+alan_058_03.jpg,WhatsApp Image 2026-11-20 at 11.36.28 PM (5).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.6886234283447266,0.4896628691673382
+alan_058_04.jpg,WhatsApp Image 2026-11-20 at 11.36.28 PM (5).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.7291515469551086,0.46062054263408087
+alan_061_01.jpg,WhatsApp Image 2026-11-20 at 11.36.29 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.837801992893219,0.696947718122707
+alan_061_03.jpg,WhatsApp Image 2026-11-20 at 11.36.29 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.7482489943504333,0.7359508332341417
+alan_061_04.jpg,WhatsApp Image 2026-11-20 at 11.36.29 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.6809946298599243,0.7585307194008912
+alan_061_05.jpg,WhatsApp Image 2026-11-20 at 11.36.29 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.8644620180130005,0.6494685966592623
+alan_061_06.jpg,WhatsApp Image 2026-11-20 at 11.36.29 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.7409852147102356,0.6237053049396668
+alan_061_11.jpg,WhatsApp Image 2026-11-20 at 11.36.29 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.829390287399292,0.7360293547013977
+alan_062_01.jpg,WhatsApp Image 2026-11-20 at 11.36.29 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.8326414823532104,0.7093541919301632
+alan_062_02.jpg,WhatsApp Image 2026-11-20 at 11.36.29 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.7887425422668457,0.609260229989201
+alan_062_04.jpg,WhatsApp Image 2026-11-20 at 11.36.29 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,rojo,maduro,0.3973815143108368,0.6687691192081288
+alan_063_02.jpg,WhatsApp Image 2026-11-20 at 11.36.29 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.8497108221054077,0.789672735526133
+alan_063_03.jpg,WhatsApp Image 2026-11-20 at 11.36.29 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.8684698343276978,0.6723836690571569
+alan_063_04.jpg,WhatsApp Image 2026-11-20 at 11.36.29 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,rojo,maduro,0.2847968339920044,0.7797765549772046
+alan_063_06.jpg,WhatsApp Image 2026-11-20 at 11.36.29 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.7678638100624084,0.4008631058084014
+alan_063_07.jpg,WhatsApp Image 2026-11-20 at 11.36.29 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.6445700526237488,0.7229068311605628
+alan_066_01.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.7882484197616577,0.8476306643228458
+alan_066_03.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.6886017322540283,0.8023753687847702
+alan_066_04.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,rojo,maduro,0.5755870938301086,0.5143449163764884
+alan_066_05.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.7900599241256714,0.6862084317301693
+alan_066_07.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.8594035506248474,0.8020629951280728
+alan_066_08.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,maduro,verde,0.42407748103141785,0.7540737303848849
+alan_066_09.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.49832749366760254,0.587063142075859
+alan_066_10.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.8221067190170288,0.8635848293241639
+alan_067_01.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.6016491055488586,0.3493487132871449
+alan_067_02.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.7999633550643921,0.8082996164746792
+alan_067_03.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.7562979459762573,0.7450259487626476
+alan_067_05.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,rojo,maduro,0.778936505317688,0.7776556782374027
+alan_067_06.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.8717986345291138,0.8876804254010253
+alan_067_07.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.8323137164115906,0.7500486424333135
+alan_067_08.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,rojo,maduro,0.3016940653324127,0.7717839006911795
+alan_068_01.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.6544391512870789,0.6270387844804391
+alan_068_02.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.779740571975708,0.7732358097677574
+alan_068_03.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.776429295539856,0.7383869162434631
+alan_068_04.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.7616015076637268,0.7915845472655368
+alan_068_05.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,rojo,maduro,0.5732592344284058,0.44336526096326684
+alan_068_06.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,maduro,rojo,0.6272618174552917,0.6870550059397432
+alan_068_07.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.7803282141685486,0.7556102658864389
+alan_068_08.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.8481045961380005,0.8587791676278519
+alan_068_09.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.859235405921936,0.7126124727224621
+alan_068_10.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (3).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.7855768203735352,0.7329293160024707
+alan_069_01.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.744418740272522,0.7418781508728067
+alan_069_02.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.5458738207817078,0.7819560349988507
+alan_069_03.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.7311035394668579,0.8421456640092809
+alan_069_05.jpg,WhatsApp Image 2026-11-20 at 11.36.30 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.8422740697860718,0.7388848781155166
+alan_071_01.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,rojo,verde,0.655924379825592,0.7702408234154519
+alan_071_02.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.7597494125366211,0.5436653044685728
+alan_071_03.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.859756350517273,0.7741755446707262
+alan_071_04.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (1).jpeg,alan_bandeja10,alan,2026-11-20,rojo,verde,0.8027034997940063,0.7644000582450544
+alan_072_01.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,rojo,verde,0.7736273407936096,0.7513778177588437
+alan_072_02.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.5484356880187988,0.7887318965638574
+alan_072_03.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,rojo,verde,0.7366344332695007,0.7550316900583662
+alan_072_04.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.7755604982376099,0.6021841543339906
+alan_072_09.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (2).jpeg,alan_bandeja10,alan,2026-11-20,maduro,rojo,0.29673296213150024,0.2519954497943924
+alan_074_02.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.304678738117218,0.5528807562007089
+alan_074_03.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.4076041877269745,0.8331890375852793
+alan_074_04.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.7960983514785767,0.841767544418886
+alan_074_05.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,maduro,no detectado,,
+alan_074_06.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.8608497381210327,0.7825044770211297
+alan_074_07.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (4).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.8891661167144775,0.759738833302135
+alan_075_01.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (5).jpeg,alan_bandeja10,alan,2026-11-20,rojo,verde,0.8211553692817688,0.7834283828735157
+alan_075_02.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (5).jpeg,alan_bandeja10,alan,2026-11-20,verde,verde,0.4679103493690491,0.30188339245711177
+alan_075_03.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (5).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.8649108409881592,0.7504155291477876
+alan_075_04.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (5).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.361011266708374,0.7530458862333405
+alan_075_05.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (5).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.6079132556915283,0.8236394878744651
+alan_075_06.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (5).jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.8626168966293335,0.6970281166106875
+alan_075_08.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (5).jpeg,alan_bandeja10,alan,2026-11-20,rojo,maduro,0.44345685839653015,0.762357940200289
+alan_075_09.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM (5).jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.25954559445381165,0.5957780820540215
+alan_076_01.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM.jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.48898863792419434,0.6719841113719471
+alan_076_02.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM.jpeg,alan_bandeja10,alan,2026-11-20,rojo,verde,0.7728813886642456,0.5421141784957743
+alan_076_03.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM.jpeg,alan_bandeja10,alan,2026-11-20,rojo,rojo,0.768588662147522,0.6908774298249514
+alan_076_05.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM.jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.7784240245819092,0.6886647875443282
+alan_076_07.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM.jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.8208645582199097,0.6833805580472889
+alan_076_08.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM.jpeg,alan_bandeja10,alan,2026-11-20,maduro,maduro,0.8565939664840698,0.8297286760074563
+alan_076_09.jpg,WhatsApp Image 2026-11-20 at 11.36.31 PM.jpeg,alan_bandeja10,alan,2026-11-20,rojo,maduro,0.6830536127090454,0.3480395002759997
+alan_077_02.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (1).jpeg,alan_bandeja11,alan,2026-11-20,maduro,maduro,0.5002226829528809,0.7926835940942613
+alan_077_03.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (1).jpeg,alan_bandeja11,alan,2026-11-20,maduro,maduro,0.6425876617431641,0.7130906312651321
+alan_077_04.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (1).jpeg,alan_bandeja11,alan,2026-11-20,maduro,maduro,0.5062392354011536,0.6389821564285116
+alan_078_01.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (2).jpeg,alan_bandeja11,alan,2026-11-20,verde,verde,0.8674924373626709,0.3990656529221053
+alan_078_02.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (2).jpeg,alan_bandeja11,alan,2026-11-20,rojo,verde,0.3392688035964966,0.8344539700894533
+alan_078_04.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (2).jpeg,alan_bandeja11,alan,2026-11-20,verde,verde,0.8572816848754883,0.8598181099070984
+alan_078_05.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (2).jpeg,alan_bandeja11,alan,2026-11-20,verde,no detectado,,
+alan_078_07.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (2).jpeg,alan_bandeja11,alan,2026-11-20,rojo,rojo,0.5901867747306824,0.7345204034323308
+alan_078_08.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (2).jpeg,alan_bandeja11,alan,2026-11-20,rojo,rojo,0.7090173363685608,0.8078268621769431
+alan_078_10.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (2).jpeg,alan_bandeja11,alan,2026-11-20,maduro,maduro,0.48528048396110535,0.589535530119382
+alan_078_11.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (2).jpeg,alan_bandeja11,alan,2026-11-20,rojo,rojo,0.8060587644577026,0.40094794685034846
+alan_078_12.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (2).jpeg,alan_bandeja11,alan,2026-11-20,maduro,maduro,0.7399402260780334,0.5340352642218182
+alan_079_01.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (3).jpeg,alan_bandeja12,alan,2026-11-20,verde,verde,0.8287937641143799,0.5660658012336317
+alan_079_02.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (3).jpeg,alan_bandeja12,alan,2026-11-20,verde,verde,0.6710153818130493,0.39160044329017335
+alan_079_03.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (3).jpeg,alan_bandeja12,alan,2026-11-20,verde,no detectado,,
+alan_079_04.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (3).jpeg,alan_bandeja12,alan,2026-11-20,rojo,rojo,0.327786386013031,0.6839598228835972
+alan_079_06.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (3).jpeg,alan_bandeja12,alan,2026-11-20,rojo,maduro,0.46696487069129944,0.7543506234535777
+alan_079_09.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (3).jpeg,alan_bandeja12,alan,2026-11-20,rojo,rojo,0.6763041019439697,0.30917742015002964
+alan_080_02.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (4).jpeg,alan_bandeja12,alan,2026-11-20,verde,verde,0.5657795667648315,0.44000124560748577
+alan_080_03.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (4).jpeg,alan_bandeja12,alan,2026-11-20,rojo,verde,0.8699544072151184,0.6501769954013484
+alan_080_04.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (4).jpeg,alan_bandeja12,alan,2026-11-20,verde,no detectado,,
+alan_080_05.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (4).jpeg,alan_bandeja12,alan,2026-11-20,verde,verde,0.45102423429489136,0.7850222924580981
+alan_080_06.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (4).jpeg,alan_bandeja12,alan,2026-11-20,rojo,rojo,0.5848743915557861,0.8973857980025709
+alan_080_08.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (4).jpeg,alan_bandeja12,alan,2026-11-20,maduro,maduro,0.6080800294876099,0.721577554158888
+alan_080_09.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (4).jpeg,alan_bandeja12,alan,2026-11-20,maduro,maduro,0.5693944096565247,0.8293010188593217
+alan_080_11.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM (4).jpeg,alan_bandeja12,alan,2026-11-20,maduro,maduro,0.6772576570510864,0.679801624386624
+alan_081_01.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM.jpeg,alan_bandeja12,alan,2026-11-20,rojo,verde,0.801469624042511,0.8550531003946809
+alan_081_02.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM.jpeg,alan_bandeja12,alan,2026-11-20,verde,verde,0.6912093162536621,0.2712610965944857
+alan_081_03.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM.jpeg,alan_bandeja12,alan,2026-11-20,rojo,rojo,0.813782274723053,0.6813806483108449
+alan_081_04.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM.jpeg,alan_bandeja12,alan,2026-11-20,rojo,rojo,0.3573514521121979,0.7782246669053045
+alan_081_06.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM.jpeg,alan_bandeja12,alan,2026-11-20,rojo,no detectado,,
+alan_081_08.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM.jpeg,alan_bandeja12,alan,2026-11-20,rojo,maduro,0.5707637071609497,0.8038282391832657
+alan_081_09.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM.jpeg,alan_bandeja12,alan,2026-11-20,maduro,maduro,0.8090618848800659,0.3868309070623111
+alan_081_10.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM.jpeg,alan_bandeja12,alan,2026-11-20,maduro,maduro,0.8812270164489746,0.8764746866745249
+alan_081_11.jpg,WhatsApp Image 2026-11-20 at 11.36.32 PM.jpeg,alan_bandeja12,alan,2026-11-20,maduro,maduro,0.5960193872451782,0.8489086780406577
+alan_082_02.jpg,WhatsApp Image 2026-11-20 at 11.36.33 PM (1).jpeg,alan_bandeja13,alan,2026-11-20,maduro,maduro,0.5377132892608643,0.6712569070548767
+alan_082_05.jpg,WhatsApp Image 2026-11-20 at 11.36.33 PM (1).jpeg,alan_bandeja13,alan,2026-11-20,maduro,maduro,0.4533546268939972,0.686036531276445
+alan_083_01.jpg,WhatsApp Image 2026-11-20 at 11.36.33 PM.jpeg,alan_bandeja14,alan,2026-11-20,verde,verde,0.3023081421852112,0.813212309971561
+alan_083_02.jpg,WhatsApp Image 2026-11-20 at 11.36.33 PM.jpeg,alan_bandeja14,alan,2026-11-20,rojo,verde,0.47029778361320496,0.8309170270526546
+alan_083_03.jpg,WhatsApp Image 2026-11-20 at 11.36.33 PM.jpeg,alan_bandeja14,alan,2026-11-20,verde,verde,0.8513927459716797,0.7176371015684004
+alan_083_04.jpg,WhatsApp Image 2026-11-20 at 11.36.33 PM.jpeg,alan_bandeja14,alan,2026-11-20,verde,no detectado,,
+alan_083_05.jpg,WhatsApp Image 2026-11-20 at 11.36.33 PM.jpeg,alan_bandeja14,alan,2026-11-20,verde,verde,0.8385457992553711,0.7946516534108772
+alan_083_06.jpg,WhatsApp Image 2026-11-20 at 11.36.33 PM.jpeg,alan_bandeja14,alan,2026-11-20,rojo,rojo,0.748129665851593,0.6354801788404838
+alan_083_07.jpg,WhatsApp Image 2026-11-20 at 11.36.33 PM.jpeg,alan_bandeja14,alan,2026-11-20,rojo,no detectado,,
+alan_083_08.jpg,WhatsApp Image 2026-11-20 at 11.36.33 PM.jpeg,alan_bandeja14,alan,2026-11-20,rojo,rojo,0.8511802554130554,0.7801675537513716
+alan_083_09.jpg,WhatsApp Image 2026-11-20 at 11.36.33 PM.jpeg,alan_bandeja14,alan,2026-11-20,rojo,rojo,0.7481217980384827,0.8238238545044381
+alan_083_10.jpg,WhatsApp Image 2026-11-20 at 11.36.33 PM.jpeg,alan_bandeja14,alan,2026-11-20,maduro,maduro,0.7239454984664917,0.5671049937640517
+alan_083_11.jpg,WhatsApp Image 2026-11-20 at 11.36.33 PM.jpeg,alan_bandeja14,alan,2026-11-20,rojo,maduro,0.5424813032150269,0.39975998824971704
+alan_083_12.jpg,WhatsApp Image 2026-11-20 at 11.36.33 PM.jpeg,alan_bandeja14,alan,2026-11-20,maduro,maduro,0.8200448155403137,0.7761146112398135
+alan_083_14.jpg,WhatsApp Image 2026-11-20 at 11.36.33 PM.jpeg,alan_bandeja14,alan,2026-11-20,maduro,maduro,0.3936745524406433,0.6751362459732654
+alan_084_05.jpg,WhatsApp Image 2026-11-20 at 11.36.35 PM (1).jpeg,alan_bandeja15,alan,2026-11-20,maduro,maduro,0.3998132646083832,0.7063574682602706
+alan_085_01.jpg,WhatsApp Image 2026-11-20 at 11.36.35 PM (2).jpeg,alan_bandeja15,alan,2026-11-20,maduro,maduro,0.4560052156448364,0.5693495444970336
+alan_085_02.jpg,WhatsApp Image 2026-11-20 at 11.36.35 PM (2).jpeg,alan_bandeja15,alan,2026-11-20,maduro,maduro,0.4222974479198456,0.678686008115434
+alan_085_04.jpg,WhatsApp Image 2026-11-20 at 11.36.35 PM (2).jpeg,alan_bandeja15,alan,2026-11-20,maduro,maduro,0.4276021122932434,0.7318001318352623
+alan_085_05.jpg,WhatsApp Image 2026-11-20 at 11.36.35 PM (2).jpeg,alan_bandeja15,alan,2026-11-20,maduro,no detectado,,
+alan_086_05.jpg,WhatsApp Image 2026-11-20 at 11.36.35 PM.jpeg,alan_bandeja15,alan,2026-11-20,maduro,rojo,0.33395540714263916,0.7704791002822973
+alan_087_04.jpg,WhatsApp Image 2026-11-20 at 11.36.36 PM (1).jpeg,alan_bandeja15,alan,2026-11-20,maduro,no detectado,,
+alan_088_01.jpg,WhatsApp Image 2026-11-20 at 11.36.36 PM (2).jpeg,alan_bandeja15,alan,2026-11-20,maduro,verde,0.3732638955116272,0.8310230947962405
+alan_088_02.jpg,WhatsApp Image 2026-11-20 at 11.36.36 PM (2).jpeg,alan_bandeja15,alan,2026-11-20,maduro,maduro,0.5519458055496216,0.8170394624626218
+alan_088_03.jpg,WhatsApp Image 2026-11-20 at 11.36.36 PM (2).jpeg,alan_bandeja15,alan,2026-11-20,maduro,maduro,0.7194252014160156,0.8066119087185463
+alan_088_04.jpg,WhatsApp Image 2026-11-20 at 11.36.36 PM (2).jpeg,alan_bandeja15,alan,2026-11-20,maduro,maduro,0.638368546962738,0.8235623283297844
+alan_088_05.jpg,WhatsApp Image 2026-11-20 at 11.36.36 PM (2).jpeg,alan_bandeja15,alan,2026-11-20,maduro,maduro,0.6616693735122681,0.8648111913582509
+alan_089_01.jpg,WhatsApp Image 2026-11-20 at 11.36.36 PM (3).jpeg,alan_bandeja15,alan,2026-11-20,rojo,rojo,0.6013708710670471,0.6789012089507834
+alan_089_03.jpg,WhatsApp Image 2026-11-20 at 11.36.36 PM (3).jpeg,alan_bandeja15,alan,2026-11-20,maduro,maduro,0.6710150241851807,0.8126155537258809
+alan_089_04.jpg,WhatsApp Image 2026-11-20 at 11.36.36 PM (3).jpeg,alan_bandeja15,alan,2026-11-20,maduro,maduro,0.7027773261070251,0.7187299066504479
+alan_089_05.jpg,WhatsApp Image 2026-11-20 at 11.36.36 PM (3).jpeg,alan_bandeja15,alan,2026-11-20,maduro,maduro,0.2807004153728485,0.8675661787405867
+alan_090_01.jpg,WhatsApp Image 2026-11-20 at 11.36.36 PM.jpeg,alan_bandeja15,alan,2026-11-20,maduro,maduro,0.7036675810813904,0.7552134054000241
+alan_090_02.jpg,WhatsApp Image 2026-11-20 at 11.36.36 PM.jpeg,alan_bandeja15,alan,2026-11-20,maduro,maduro,0.6175159811973572,0.6407238587022859
+alan_090_03.jpg,WhatsApp Image 2026-11-20 at 11.36.36 PM.jpeg,alan_bandeja15,alan,2026-11-20,maduro,maduro,0.6338579058647156,0.9022018494406173
+alan_090_04.jpg,WhatsApp Image 2026-11-20 at 11.36.36 PM.jpeg,alan_bandeja15,alan,2026-11-20,rojo,rojo,0.7448229789733887,0.7401480555001936
+alan_090_05.jpg,WhatsApp Image 2026-11-20 at 11.36.36 PM.jpeg,alan_bandeja15,alan,2026-11-20,maduro,maduro,0.7873023748397827,0.8194716140776298
+alan_091_01.jpg,WhatsApp Image 2026-11-20 at 11.36.37 PM (1).jpeg,alan_bandeja15,alan,2026-11-20,maduro,maduro,0.6466909646987915,0.48771379406131127
+alan_091_02.jpg,WhatsApp Image 2026-11-20 at 11.36.37 PM (1).jpeg,alan_bandeja15,alan,2026-11-20,maduro,maduro,0.7568226456642151,0.8390554199256203
+alan_091_03.jpg,WhatsApp Image 2026-11-20 at 11.36.37 PM (1).jpeg,alan_bandeja15,alan,2026-11-20,rojo,rojo,0.675429105758667,0.4788812393005936
+alan_091_04.jpg,WhatsApp Image 2026-11-20 at 11.36.37 PM (1).jpeg,alan_bandeja15,alan,2026-11-20,maduro,maduro,0.581599235534668,0.6616943820839595
+alan_091_05.jpg,WhatsApp Image 2026-11-20 at 11.36.37 PM (1).jpeg,alan_bandeja15,alan,2026-11-20,maduro,maduro,0.7490198016166687,0.7682280642237714
+alan_092_01.jpg,WhatsApp Image 2026-11-20 at 11.36.37 PM (2).jpeg,alan_bandeja16,alan,2026-11-20,maduro,maduro,0.7537133097648621,0.5623357147474508
+alan_092_02.jpg,WhatsApp Image 2026-11-20 at 11.36.37 PM (2).jpeg,alan_bandeja16,alan,2026-11-20,maduro,maduro,0.7729302644729614,0.5898561516710855
+alan_092_03.jpg,WhatsApp Image 2026-11-20 at 11.36.37 PM (2).jpeg,alan_bandeja16,alan,2026-11-20,maduro,maduro,0.7833448052406311,0.8028223597672967
+alan_092_04.jpg,WhatsApp Image 2026-11-20 at 11.36.37 PM (2).jpeg,alan_bandeja16,alan,2026-11-20,maduro,maduro,0.5172391533851624,0.7301711748492137
+alan_092_05.jpg,WhatsApp Image 2026-11-20 at 11.36.37 PM (2).jpeg,alan_bandeja16,alan,2026-11-20,maduro,maduro,0.6193398833274841,0.6103043062695033
+alan_093_01.jpg,WhatsApp Image 2026-11-20 at 11.36.37 PM (3).jpeg,alan_bandeja17,alan,2026-11-20,maduro,maduro,0.7458981275558472,0.4557940264846297
+alan_093_02.jpg,WhatsApp Image 2026-11-20 at 11.36.37 PM (3).jpeg,alan_bandeja17,alan,2026-11-20,maduro,rojo,0.5891934037208557,0.759411411828004
+alan_093_03.jpg,WhatsApp Image 2026-11-20 at 11.36.37 PM (3).jpeg,alan_bandeja17,alan,2026-11-20,maduro,maduro,0.5549752712249756,0.4691290967659445
+alan_093_04.jpg,WhatsApp Image 2026-11-20 at 11.36.37 PM (3).jpeg,alan_bandeja17,alan,2026-11-20,maduro,maduro,0.5751411318778992,0.6230786554064289
+alan_093_05.jpg,WhatsApp Image 2026-11-20 at 11.36.37 PM (3).jpeg,alan_bandeja17,alan,2026-11-20,maduro,maduro,0.46520906686782837,0.8717743347206519
+alan_095_01.jpg,WhatsApp Image 2026-11-20 at 11.36.37 PM.jpeg,alan_bandeja17,alan,2026-11-20,maduro,maduro,0.5387440919876099,0.6014860308926764
+alan_095_02.jpg,WhatsApp Image 2026-11-20 at 11.36.37 PM.jpeg,alan_bandeja17,alan,2026-11-20,maduro,rojo,0.6243239641189575,0.7375122231033878
+alan_095_03.jpg,WhatsApp Image 2026-11-20 at 11.36.37 PM.jpeg,alan_bandeja17,alan,2026-11-20,maduro,maduro,0.5046850442886353,0.8998217927663678
+alan_095_04.jpg,WhatsApp Image 2026-11-20 at 11.36.37 PM.jpeg,alan_bandeja17,alan,2026-11-20,maduro,maduro,0.5478247404098511,0.6238441528130826
+alan_095_05.jpg,WhatsApp Image 2026-11-20 at 11.36.37 PM.jpeg,alan_bandeja17,alan,2026-11-20,maduro,maduro,0.48729407787323,0.5508625220321055
+alan_096_01.jpg,WhatsApp Image 2026-11-20 at 11.36.38 PM (1).jpeg,alan_bandeja17,alan,2026-11-20,maduro,maduro,0.5943468809127808,0.37135214496538976
+alan_096_02.jpg,WhatsApp Image 2026-11-20 at 11.36.38 PM (1).jpeg,alan_bandeja17,alan,2026-11-20,maduro,rojo,0.2981434464454651,0.8854303440127299
+alan_096_04.jpg,WhatsApp Image 2026-11-20 at 11.36.38 PM (1).jpeg,alan_bandeja17,alan,2026-11-20,maduro,maduro,0.2990933060646057,0.470831471038793
+alan_096_05.jpg,WhatsApp Image 2026-11-20 at 11.36.38 PM (1).jpeg,alan_bandeja17,alan,2026-11-20,maduro,maduro,0.5954257249832153,0.5522744329463551
+alan_098_01.jpg,WhatsApp Image 2026-11-20 at 11.36.38 PM (3).jpeg,alan_bandeja17,alan,2026-11-20,maduro,rojo,0.3259690999984741,0.7101155808682735
+alan_098_02.jpg,WhatsApp Image 2026-11-20 at 11.36.38 PM (3).jpeg,alan_bandeja17,alan,2026-11-20,maduro,maduro,0.6311996579170227,0.39931878429985007
+alan_098_03.jpg,WhatsApp Image 2026-11-20 at 11.36.38 PM (3).jpeg,alan_bandeja17,alan,2026-11-20,maduro,maduro,0.2969023585319519,0.402386581003056
+alan_098_05.jpg,WhatsApp Image 2026-11-20 at 11.36.38 PM (3).jpeg,alan_bandeja17,alan,2026-11-20,maduro,maduro,0.602191150188446,0.6702909347949031
+alan_100_01.jpg,WhatsApp Image 2026-11-20 at 11.36.38 PM.jpeg,alan_bandeja17,alan,2026-11-20,maduro,maduro,0.5262393355369568,0.7477863261055248
+alan_100_02.jpg,WhatsApp Image 2026-11-20 at 11.36.38 PM.jpeg,alan_bandeja17,alan,2026-11-20,maduro,maduro,0.6822260618209839,0.8265814732645896
+alan_100_03.jpg,WhatsApp Image 2026-11-20 at 11.36.38 PM.jpeg,alan_bandeja17,alan,2026-11-20,maduro,maduro,0.3616648018360138,0.7520127738605911
+alan_100_04.jpg,WhatsApp Image 2026-11-20 at 11.36.38 PM.jpeg,alan_bandeja17,alan,2026-11-20,maduro,rojo,0.3694550395011902,0.7918398110983242
+alan_100_05.jpg,WhatsApp Image 2026-11-20 at 11.36.38 PM.jpeg,alan_bandeja17,alan,2026-11-20,maduro,verde,0.36543548107147217,0.8040531162410576
+gabriel_008_01.jpg,WhatsApp Image 2026-11-23 at 7.54.19 PM (3).jpeg,gabriel_bandeja18,gabriel,2026-11-23,verde,verde,0.8484769463539124,0.3120167793561707
+gabriel_008_02.jpg,WhatsApp Image 2026-11-23 at 7.54.19 PM (3).jpeg,gabriel_bandeja18,gabriel,2026-11-23,verde,verde,0.7932932376861572,0.5552774891450757
+gabriel_008_04.jpg,WhatsApp Image 2026-11-23 at 7.54.19 PM (3).jpeg,gabriel_bandeja18,gabriel,2026-11-23,rojo,verde,0.7007589340209961,0.6999914056441164
+gabriel_008_05.jpg,WhatsApp Image 2026-11-23 at 7.54.19 PM (3).jpeg,gabriel_bandeja18,gabriel,2026-11-23,verde,verde,0.7104074358940125,0.3536409882664803
+gabriel_008_06.jpg,WhatsApp Image 2026-11-23 at 7.54.19 PM (3).jpeg,gabriel_bandeja18,gabriel,2026-11-23,maduro,maduro,0.556824266910553,0.5540433019273127
+gabriel_008_07.jpg,WhatsApp Image 2026-11-23 at 7.54.19 PM (3).jpeg,gabriel_bandeja18,gabriel,2026-11-23,maduro,maduro,0.755862295627594,0.8373513457357153
+gabriel_008_08.jpg,WhatsApp Image 2026-11-23 at 7.54.19 PM (3).jpeg,gabriel_bandeja18,gabriel,2026-11-23,maduro,maduro,0.4526544213294983,0.7192651307723393
+gabriel_008_09.jpg,WhatsApp Image 2026-11-23 at 7.54.19 PM (3).jpeg,gabriel_bandeja18,gabriel,2026-11-23,rojo,rojo,0.8107519745826721,0.7877982227751958
+gabriel_009_02.jpg,WhatsApp Image 2026-11-23 at 7.54.19 PM (4).jpeg,gabriel_bandeja19,gabriel,2026-11-23,rojo,verde,0.8135169744491577,0.8621187194318284
+gabriel_009_03.jpg,WhatsApp Image 2026-11-23 at 7.54.19 PM (4).jpeg,gabriel_bandeja19,gabriel,2026-11-23,verde,verde,0.758102297782898,0.7882531274576188
+gabriel_009_04.jpg,WhatsApp Image 2026-11-23 at 7.54.19 PM (4).jpeg,gabriel_bandeja19,gabriel,2026-11-23,verde,verde,0.8730989694595337,0.3208210232771467
+gabriel_009_05.jpg,WhatsApp Image 2026-11-23 at 7.54.19 PM (4).jpeg,gabriel_bandeja19,gabriel,2026-11-23,rojo,verde,0.8495825529098511,0.457237125092773
+gabriel_009_06.jpg,WhatsApp Image 2026-11-23 at 7.54.19 PM (4).jpeg,gabriel_bandeja19,gabriel,2026-11-23,maduro,maduro,0.4886867105960846,0.783636604794876
+gabriel_009_07.jpg,WhatsApp Image 2026-11-23 at 7.54.19 PM (4).jpeg,gabriel_bandeja19,gabriel,2026-11-23,maduro,maduro,0.7117310762405396,0.6353969048885848
+gabriel_009_08.jpg,WhatsApp Image 2026-11-23 at 7.54.19 PM (4).jpeg,gabriel_bandeja19,gabriel,2026-11-23,maduro,maduro,0.5379664301872253,0.6559569905010638
+gabriel_009_09.jpg,WhatsApp Image 2026-11-23 at 7.54.19 PM (4).jpeg,gabriel_bandeja19,gabriel,2026-11-23,maduro,maduro,0.6504413485527039,0.34270316685614033
+gabriel_009_10.jpg,WhatsApp Image 2026-11-23 at 7.54.19 PM (4).jpeg,gabriel_bandeja19,gabriel,2026-11-23,maduro,maduro,0.8423935174942017,0.39527840636358774
+gabriel_011_01.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (1).jpeg,gabriel_bandeja20,gabriel,2026-11-23,verde,verde,0.8441513776779175,0.6898136687931683
+gabriel_011_06.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (1).jpeg,gabriel_bandeja20,gabriel,2026-11-23,rojo,rojo,0.8077913522720337,0.8068619424783245
+gabriel_011_08.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (1).jpeg,gabriel_bandeja20,gabriel,2026-11-23,maduro,maduro,0.7801599502563477,0.44479654392639095
+gabriel_011_09.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (1).jpeg,gabriel_bandeja20,gabriel,2026-11-23,rojo,maduro,0.7381301522254944,0.767277816284168
+gabriel_011_10.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (1).jpeg,gabriel_bandeja20,gabriel,2026-11-23,rojo,rojo,0.8118077516555786,0.6688537344589951
+gabriel_011_11.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (1).jpeg,gabriel_bandeja20,gabriel,2026-11-23,maduro,maduro,0.5526843667030334,0.48807193551964634
+gabriel_012_02.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (2).jpeg,gabriel_bandeja21,gabriel,2026-11-23,rojo,verde,0.6705326437950134,0.39483002990713817
+gabriel_012_03.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (2).jpeg,gabriel_bandeja21,gabriel,2026-11-23,rojo,rojo,0.6195052266120911,0.3467141053912473
+gabriel_012_04.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (2).jpeg,gabriel_bandeja21,gabriel,2026-11-23,verde,rojo,0.5173784494400024,0.6882646476527495
+gabriel_012_05.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (2).jpeg,gabriel_bandeja21,gabriel,2026-11-23,verde,verde,0.7115060687065125,0.3633715630425118
+gabriel_012_06.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (2).jpeg,gabriel_bandeja21,gabriel,2026-11-23,rojo,no detectado,,
+gabriel_012_07.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (2).jpeg,gabriel_bandeja21,gabriel,2026-11-23,rojo,rojo,0.6448192000389099,0.45152301640098996
+gabriel_012_09.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (2).jpeg,gabriel_bandeja21,gabriel,2026-11-23,maduro,maduro,0.7509222030639648,0.754850014839166
+gabriel_012_10.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (2).jpeg,gabriel_bandeja21,gabriel,2026-11-23,rojo,rojo,0.3813689649105072,0.7685502965050764
+gabriel_013_01.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (3).jpeg,gabriel_bandeja22,gabriel,2026-11-23,verde,verde,0.7452629208564758,0.6339509780164775
+gabriel_013_02.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (3).jpeg,gabriel_bandeja22,gabriel,2026-11-23,verde,verde,0.835501492023468,0.565253092096549
+gabriel_013_03.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (3).jpeg,gabriel_bandeja22,gabriel,2026-11-23,rojo,rojo,0.8107286691665649,0.5014690284298642
+gabriel_013_04.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (3).jpeg,gabriel_bandeja22,gabriel,2026-11-23,maduro,maduro,0.8041964769363403,0.9182781903369412
+gabriel_013_05.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (3).jpeg,gabriel_bandeja22,gabriel,2026-11-23,maduro,maduro,0.5977036356925964,0.6114107148744554
+gabriel_014_01.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (4).jpeg,gabriel_bandeja22,gabriel,2026-11-23,rojo,verde,0.7471284866333008,0.7111217794827969
+gabriel_014_03.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (4).jpeg,gabriel_bandeja22,gabriel,2026-11-23,rojo,verde,0.7578063011169434,0.7143278136775562
+gabriel_014_04.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (4).jpeg,gabriel_bandeja22,gabriel,2026-11-23,rojo,rojo,0.8890277147293091,0.5321122472341582
+gabriel_014_06.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (4).jpeg,gabriel_bandeja22,gabriel,2026-11-23,maduro,maduro,0.8885706663131714,0.7667589263670546
+gabriel_014_08.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (4).jpeg,gabriel_bandeja22,gabriel,2026-11-23,maduro,maduro,0.7460497617721558,0.339364618260642
+gabriel_014_09.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (4).jpeg,gabriel_bandeja22,gabriel,2026-11-23,maduro,maduro,0.8619005084037781,0.8467266009360577
+gabriel_014_10.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM (4).jpeg,gabriel_bandeja22,gabriel,2026-11-23,maduro,maduro,0.580842137336731,0.3322452241783959
+gabriel_015_02.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM.jpeg,gabriel_bandeja23,gabriel,2026-11-23,verde,verde,0.8720459938049316,0.7324648359373327
+gabriel_015_03.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM.jpeg,gabriel_bandeja23,gabriel,2026-11-23,rojo,verde,0.6812593936920166,0.8958730097224646
+gabriel_015_04.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM.jpeg,gabriel_bandeja23,gabriel,2026-11-23,verde,verde,0.8237854242324829,0.5371565129963404
+gabriel_015_05.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM.jpeg,gabriel_bandeja23,gabriel,2026-11-23,verde,verde,0.8414794206619263,0.5654091299333013
+gabriel_015_06.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM.jpeg,gabriel_bandeja23,gabriel,2026-11-23,rojo,rojo,0.6223584413528442,0.5748414833684345
+gabriel_015_07.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM.jpeg,gabriel_bandeja23,gabriel,2026-11-23,rojo,rojo,0.8308122158050537,0.8173564698273659
+gabriel_015_10.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM.jpeg,gabriel_bandeja23,gabriel,2026-11-23,maduro,maduro,0.5526344776153564,0.9059222894822001
+gabriel_015_14.jpg,WhatsApp Image 2026-11-23 at 7.54.20 PM.jpeg,gabriel_bandeja23,gabriel,2026-11-23,rojo,rojo,0.4326241910457611,0.4821657271563412
+gabriel_016_02.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (1).jpeg,gabriel_bandeja23,gabriel,2026-11-23,verde,verde,0.629635214805603,0.4402211299977288
+gabriel_016_03.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (1).jpeg,gabriel_bandeja23,gabriel,2026-11-23,rojo,verde,0.7638530731201172,0.8243478886125641
+gabriel_016_04.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (1).jpeg,gabriel_bandeja23,gabriel,2026-11-23,verde,verde,0.5577956438064575,0.5125572100129969
+gabriel_016_05.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (1).jpeg,gabriel_bandeja23,gabriel,2026-11-23,verde,verde,0.7407646179199219,0.4573563335616861
+gabriel_016_06.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (1).jpeg,gabriel_bandeja23,gabriel,2026-11-23,rojo,rojo,0.8531967997550964,0.7164231986230434
+gabriel_016_07.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (1).jpeg,gabriel_bandeja23,gabriel,2026-11-23,rojo,rojo,0.7631362676620483,0.7121215914587851
+gabriel_016_08.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (1).jpeg,gabriel_bandeja23,gabriel,2026-11-23,rojo,rojo,0.8127669095993042,0.6520549059952682
+gabriel_016_09.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (1).jpeg,gabriel_bandeja23,gabriel,2026-11-23,rojo,rojo,0.6930168271064758,0.3241797831487813
+gabriel_016_12.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (1).jpeg,gabriel_bandeja23,gabriel,2026-11-23,maduro,maduro,0.4604966640472412,0.6357328919518189
+gabriel_016_13.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (1).jpeg,gabriel_bandeja23,gabriel,2026-11-23,rojo,rojo,0.6422840356826782,0.40309723242712037
+gabriel_017_01.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (2).jpeg,gabriel_bandeja24,gabriel,2026-11-23,rojo,rojo,0.2626609802246094,0.7943144296001127
+gabriel_017_02.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (2).jpeg,gabriel_bandeja24,gabriel,2026-11-23,verde,verde,0.9028500318527222,0.7695616899942829
+gabriel_017_03.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (2).jpeg,gabriel_bandeja24,gabriel,2026-11-23,rojo,rojo,0.8149346113204956,0.6893250939091048
+gabriel_017_05.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (2).jpeg,gabriel_bandeja24,gabriel,2026-11-23,rojo,verde,0.6798665523529053,0.5009816003181019
+gabriel_017_06.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (2).jpeg,gabriel_bandeja24,gabriel,2026-11-23,rojo,rojo,0.8035577535629272,0.7072783054701735
+gabriel_017_07.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (2).jpeg,gabriel_bandeja24,gabriel,2026-11-23,rojo,rojo,0.7435303330421448,0.7195734214048213
+gabriel_017_10.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (2).jpeg,gabriel_bandeja24,gabriel,2026-11-23,maduro,maduro,0.8566120862960815,0.5789086284732428
+gabriel_017_11.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (2).jpeg,gabriel_bandeja24,gabriel,2026-11-23,maduro,maduro,0.8095269799232483,0.826051185558553
+gabriel_017_12.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (2).jpeg,gabriel_bandeja24,gabriel,2026-11-23,rojo,rojo,0.5078279376029968,0.49213590740683394
+gabriel_018_01.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (3).jpeg,gabriel_bandeja25,gabriel,2026-11-23,verde,verde,0.8480771780014038,0.38705959177773264
+gabriel_018_03.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (3).jpeg,gabriel_bandeja25,gabriel,2026-11-23,rojo,verde,0.5825021862983704,0.543597264013955
+gabriel_018_07.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (3).jpeg,gabriel_bandeja25,gabriel,2026-11-23,rojo,rojo,0.31360357999801636,0.5504607175603635
+gabriel_018_11.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (3).jpeg,gabriel_bandeja25,gabriel,2026-11-23,rojo,verde,0.6227210760116577,0.729657831311944
+gabriel_019_04.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (4).jpeg,gabriel_bandeja25,gabriel,2026-11-23,verde,no detectado,,
+gabriel_019_06.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (4).jpeg,gabriel_bandeja25,gabriel,2026-11-23,rojo,no detectado,,
+gabriel_020_04.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (5).jpeg,gabriel_bandeja25,gabriel,2026-11-23,verde,verde,0.8574472665786743,0.5420205529703866
+gabriel_020_06.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (5).jpeg,gabriel_bandeja25,gabriel,2026-11-23,rojo,rojo,0.8584878444671631,0.6825691262724437
+gabriel_020_07.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (5).jpeg,gabriel_bandeja25,gabriel,2026-11-23,maduro,maduro,0.8338042497634888,0.7562917271049586
+gabriel_020_08.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (5).jpeg,gabriel_bandeja25,gabriel,2026-11-23,maduro,maduro,0.8165162801742554,0.7227662249969752
+gabriel_020_09.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (5).jpeg,gabriel_bandeja25,gabriel,2026-11-23,maduro,maduro,0.5128009915351868,0.6122700588030934
+gabriel_020_10.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM (5).jpeg,gabriel_bandeja25,gabriel,2026-11-23,maduro,maduro,0.7609722018241882,0.5192307567614475
+gabriel_021_03.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM.jpeg,gabriel_bandeja25,gabriel,2026-11-23,verde,verde,0.8681318759918213,0.7295782604176893
+gabriel_021_07.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM.jpeg,gabriel_bandeja25,gabriel,2026-11-23,rojo,rojo,0.8597890138626099,0.8221572145316948
+gabriel_021_10.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM.jpeg,gabriel_bandeja25,gabriel,2026-11-23,maduro,maduro,0.8081469535827637,0.6125605290140975
+gabriel_021_11.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM.jpeg,gabriel_bandeja25,gabriel,2026-11-23,maduro,maduro,0.6905204653739929,0.5600697678306896
+gabriel_021_12.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM.jpeg,gabriel_bandeja25,gabriel,2026-11-23,maduro,maduro,0.6938011646270752,0.5561658214420168
+gabriel_021_13.jpg,WhatsApp Image 2026-11-23 at 7.54.21 PM.jpeg,gabriel_bandeja25,gabriel,2026-11-23,maduro,maduro,0.6826412677764893,0.5369166189882091
+gabriel_022_08.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (1).jpeg,gabriel_bandeja26,gabriel,2026-11-23,rojo,rojo,0.7666768431663513,0.6987368196875169
+gabriel_023_04.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (2).jpeg,gabriel_bandeja27,gabriel,2026-11-23,rojo,verde,0.8328920602798462,0.7040667898063125
+gabriel_023_06.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (2).jpeg,gabriel_bandeja27,gabriel,2026-11-23,rojo,rojo,0.8151231408119202,0.7305424277595806
+gabriel_023_09.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (2).jpeg,gabriel_bandeja27,gabriel,2026-11-23,rojo,rojo,0.8573997020721436,0.6516435423667813
+gabriel_023_10.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (2).jpeg,gabriel_bandeja27,gabriel,2026-11-23,rojo,rojo,0.5012898445129395,0.5548790737200127
+gabriel_023_11.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (2).jpeg,gabriel_bandeja27,gabriel,2026-11-23,rojo,rojo,0.8557316064834595,0.3242632263781877
+gabriel_023_12.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (2).jpeg,gabriel_bandeja27,gabriel,2026-11-23,maduro,maduro,0.79996657371521,0.8704553378540341
+gabriel_024_02.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (3).jpeg,gabriel_bandeja28,gabriel,2026-11-23,rojo,rojo,0.307854562997818,0.40584525730295845
+gabriel_024_03.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (3).jpeg,gabriel_bandeja28,gabriel,2026-11-23,verde,maduro,0.6806881427764893,0.30014409197181896
+gabriel_024_04.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (3).jpeg,gabriel_bandeja28,gabriel,2026-11-23,verde,verde,0.8124847412109375,0.46849295610255803
+gabriel_024_06.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (3).jpeg,gabriel_bandeja28,gabriel,2026-11-23,rojo,rojo,0.7789862155914307,0.8097600557087492
+gabriel_024_07.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (3).jpeg,gabriel_bandeja28,gabriel,2026-11-23,rojo,rojo,0.8965528011322021,0.7268115011436032
+gabriel_024_08.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (3).jpeg,gabriel_bandeja28,gabriel,2026-11-23,maduro,maduro,0.7197297811508179,0.8579953754937361
+gabriel_024_09.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (3).jpeg,gabriel_bandeja28,gabriel,2026-11-23,maduro,maduro,0.7836427688598633,0.7219496485373607
+gabriel_024_10.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (3).jpeg,gabriel_bandeja28,gabriel,2026-11-23,maduro,maduro,0.816497802734375,0.8213841157674262
+gabriel_024_11.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (3).jpeg,gabriel_bandeja28,gabriel,2026-11-23,maduro,maduro,0.7736380100250244,0.8076713582485614
+gabriel_025_01.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (4).jpeg,gabriel_bandeja28,gabriel,2026-11-23,rojo,verde,0.8508111834526062,0.48767711072505626
+gabriel_025_03.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (4).jpeg,gabriel_bandeja28,gabriel,2026-11-23,rojo,verde,0.8276837468147278,0.41017745890839574
+gabriel_025_07.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (4).jpeg,gabriel_bandeja28,gabriel,2026-11-23,rojo,rojo,0.8596934676170349,0.6377405195415567
+gabriel_025_08.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (4).jpeg,gabriel_bandeja28,gabriel,2026-11-23,rojo,rojo,0.8493983745574951,0.4658607762200156
+gabriel_025_11.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (4).jpeg,gabriel_bandeja28,gabriel,2026-11-23,rojo,maduro,0.5919137597084045,0.45593836709015795
+gabriel_025_12.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (4).jpeg,gabriel_bandeja28,gabriel,2026-11-23,maduro,maduro,0.7857799530029297,0.44354336262385907
+gabriel_025_14.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM (4).jpeg,gabriel_bandeja28,gabriel,2026-11-23,maduro,maduro,0.8014237880706787,0.8686010410214935
+gabriel_026_02.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM.jpeg,gabriel_bandeja29,gabriel,2026-11-23,maduro,verde,0.5804886221885681,0.5512076449804587
+gabriel_026_05.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM.jpeg,gabriel_bandeja29,gabriel,2026-11-23,rojo,verde,0.8011709451675415,0.8121699631355609
+gabriel_026_06.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM.jpeg,gabriel_bandeja29,gabriel,2026-11-23,rojo,rojo,0.8403977155685425,0.6743886792405123
+gabriel_026_09.jpg,WhatsApp Image 2026-11-23 at 7.54.22 PM.jpeg,gabriel_bandeja29,gabriel,2026-11-23,rojo,rojo,0.6111945509910583,0.7592166161742797
+gabriel_027_03.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (1).jpeg,gabriel_bandeja30,gabriel,2026-11-23,verde,verde,0.8261557221412659,0.28863008095686277
+gabriel_027_05.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (1).jpeg,gabriel_bandeja30,gabriel,2026-11-23,rojo,verde,0.8011089563369751,0.3342144388818412
+gabriel_027_06.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (1).jpeg,gabriel_bandeja30,gabriel,2026-11-23,rojo,rojo,0.7556114196777344,0.3665385222348079
+gabriel_027_08.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (1).jpeg,gabriel_bandeja30,gabriel,2026-11-23,rojo,rojo,0.8189725875854492,0.847291889857305
+gabriel_027_12.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (1).jpeg,gabriel_bandeja30,gabriel,2026-11-23,maduro,maduro,0.7529398798942566,0.816605416874799
+gabriel_027_13.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (1).jpeg,gabriel_bandeja30,gabriel,2026-11-23,maduro,maduro,0.7458767890930176,0.7290304288520746
+gabriel_027_14.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (1).jpeg,gabriel_bandeja30,gabriel,2026-11-23,maduro,maduro,0.7235475778579712,0.4419776174164086
+gabriel_028_03.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (2).jpeg,gabriel_bandeja30,gabriel,2026-11-23,verde,verde,0.8398092985153198,0.7984749326968703
+gabriel_028_04.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (2).jpeg,gabriel_bandeja30,gabriel,2026-11-23,verde,verde,0.7748680114746094,0.7010631912112694
+gabriel_028_05.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (2).jpeg,gabriel_bandeja30,gabriel,2026-11-23,verde,maduro,0.535470187664032,0.37520395729142964
+gabriel_028_06.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (2).jpeg,gabriel_bandeja30,gabriel,2026-11-23,rojo,maduro,0.7195067405700684,0.4385009470681409
+gabriel_028_07.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (2).jpeg,gabriel_bandeja30,gabriel,2026-11-23,rojo,rojo,0.8243457078933716,0.4480199661673262
+gabriel_028_08.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (2).jpeg,gabriel_bandeja30,gabriel,2026-11-23,rojo,rojo,0.47725459933280945,0.4857575717952273
+gabriel_028_09.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (2).jpeg,gabriel_bandeja30,gabriel,2026-11-23,rojo,rojo,0.7497747540473938,0.38712436697143515
+gabriel_028_10.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (2).jpeg,gabriel_bandeja30,gabriel,2026-11-23,rojo,rojo,0.4754369258880615,0.5935623333215255
+gabriel_028_12.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (2).jpeg,gabriel_bandeja30,gabriel,2026-11-23,maduro,maduro,0.8176494240760803,0.7815317635495195
+gabriel_028_13.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (2).jpeg,gabriel_bandeja30,gabriel,2026-11-23,maduro,maduro,0.8003138303756714,0.5392731077116827
+gabriel_029_01.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (3).jpeg,gabriel_bandeja30,gabriel,2026-11-23,verde,no detectado,,
+gabriel_029_06.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (3).jpeg,gabriel_bandeja30,gabriel,2026-11-23,rojo,rojo,0.8874769806861877,0.6524775737477685
+gabriel_029_08.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (3).jpeg,gabriel_bandeja30,gabriel,2026-11-23,rojo,rojo,0.795073390007019,0.5846983243253867
+gabriel_029_09.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (3).jpeg,gabriel_bandeja30,gabriel,2026-11-23,rojo,rojo,0.7469218373298645,0.6321521104869915
+gabriel_029_11.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (3).jpeg,gabriel_bandeja30,gabriel,2026-11-23,maduro,maduro,0.7492284178733826,0.7506359054036396
+gabriel_029_14.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (3).jpeg,gabriel_bandeja30,gabriel,2026-11-23,maduro,maduro,0.7834097146987915,0.6184169434948544
+gabriel_030_02.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (4).jpeg,gabriel_bandeja31,gabriel,2026-11-23,verde,verde,0.4827965497970581,0.7388748020665917
+gabriel_030_05.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (4).jpeg,gabriel_bandeja31,gabriel,2026-11-23,verde,verde,0.7892947196960449,0.7986528713353721
+gabriel_030_08.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (4).jpeg,gabriel_bandeja31,gabriel,2026-11-23,rojo,rojo,0.6807917356491089,0.4395553565341519
+gabriel_030_10.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (4).jpeg,gabriel_bandeja31,gabriel,2026-11-23,rojo,maduro,0.5786535143852234,0.1990155197221953
+gabriel_030_12.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (4).jpeg,gabriel_bandeja31,gabriel,2026-11-23,maduro,maduro,0.8272494077682495,0.6767062452715487
+gabriel_030_13.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (4).jpeg,gabriel_bandeja31,gabriel,2026-11-23,maduro,maduro,0.6875882148742676,0.6678703530638078
+gabriel_030_14.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (4).jpeg,gabriel_bandeja31,gabriel,2026-11-23,maduro,maduro,0.7781004905700684,0.8157733917914205
+gabriel_030_15.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM (4).jpeg,gabriel_bandeja31,gabriel,2026-11-23,maduro,maduro,0.8395874500274658,0.6918336745722977
+gabriel_031_04.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM.jpeg,gabriel_bandeja32,gabriel,2026-11-23,verde,verde,0.6728741526603699,0.6850641133572543
+gabriel_031_06.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM.jpeg,gabriel_bandeja32,gabriel,2026-11-23,rojo,rojo,0.7847369313240051,0.592318910021768
+gabriel_031_07.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM.jpeg,gabriel_bandeja32,gabriel,2026-11-23,rojo,rojo,0.8263635635375977,0.7272281506480718
+gabriel_031_10.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM.jpeg,gabriel_bandeja32,gabriel,2026-11-23,rojo,verde,0.7113711833953857,0.431740428152477
+gabriel_031_11.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM.jpeg,gabriel_bandeja32,gabriel,2026-11-23,maduro,maduro,0.7177939414978027,0.7991035538408562
+gabriel_031_15.jpg,WhatsApp Image 2026-11-23 at 7.54.23 PM.jpeg,gabriel_bandeja32,gabriel,2026-11-23,maduro,maduro,0.7849019765853882,0.8510249827008881
+gabriel_032_05.jpg,WhatsApp Image 2026-11-23 at 7.54.24 PM (1).jpeg,gabriel_bandeja33,gabriel,2026-11-23,rojo,verde,0.6284719705581665,0.3391185073956675
+gabriel_032_07.jpg,WhatsApp Image 2026-11-23 at 7.54.24 PM (1).jpeg,gabriel_bandeja33,gabriel,2026-11-23,rojo,rojo,0.616125226020813,0.5695823466248884
+gabriel_032_09.jpg,WhatsApp Image 2026-11-23 at 7.54.24 PM (1).jpeg,gabriel_bandeja33,gabriel,2026-11-23,rojo,rojo,0.6846893429756165,0.5731169400535645
+gabriel_032_14.jpg,WhatsApp Image 2026-11-23 at 7.54.24 PM (1).jpeg,gabriel_bandeja33,gabriel,2026-11-23,maduro,maduro,0.7922719120979309,0.7045909419160278
+gabriel_033_01.jpg,WhatsApp Image 2026-11-23 at 7.54.24 PM (2).jpeg,gabriel_bandeja34,gabriel,2026-11-23,maduro,verde,0.4444425702095032,0.5744818465675219
+gabriel_035_01.jpg,WhatsApp Image 2026-11-23 at 7.54.24 PM.jpeg,gabriel_bandeja35,gabriel,2026-11-23,rojo,rojo,0.732040524482727,0.4540065360976846
+gabriel_035_02.jpg,WhatsApp Image 2026-11-23 at 7.54.24 PM.jpeg,gabriel_bandeja35,gabriel,2026-11-23,verde,verde,0.8801640272140503,0.835393720353491
+gabriel_035_03.jpg,WhatsApp Image 2026-11-23 at 7.54.24 PM.jpeg,gabriel_bandeja35,gabriel,2026-11-23,rojo,verde,0.783400297164917,0.7352099002578123
+gabriel_035_04.jpg,WhatsApp Image 2026-11-23 at 7.54.24 PM.jpeg,gabriel_bandeja35,gabriel,2026-11-23,verde,verde,0.8813589811325073,0.8159958963554125
+gabriel_035_06.jpg,WhatsApp Image 2026-11-23 at 7.54.24 PM.jpeg,gabriel_bandeja35,gabriel,2026-11-23,rojo,rojo,0.8654257655143738,0.8404875192863733
+gabriel_035_07.jpg,WhatsApp Image 2026-11-23 at 7.54.24 PM.jpeg,gabriel_bandeja35,gabriel,2026-11-23,rojo,rojo,0.6365777254104614,0.4478304145364646
+gabriel_035_08.jpg,WhatsApp Image 2026-11-23 at 7.54.24 PM.jpeg,gabriel_bandeja35,gabriel,2026-11-23,rojo,rojo,0.7760860919952393,0.5417787329903564
+gabriel_035_09.jpg,WhatsApp Image 2026-11-23 at 7.54.24 PM.jpeg,gabriel_bandeja35,gabriel,2026-11-23,rojo,verde,0.5095608234405518,0.48539745639027715
+gabriel_035_10.jpg,WhatsApp Image 2026-11-23 at 7.54.24 PM.jpeg,gabriel_bandeja35,gabriel,2026-11-23,maduro,maduro,0.7896409034729004,0.7678513804766192
+gabriel_036_03.jpg,WhatsApp Image 2026-11-23 at 7.54.25 PM (1).jpeg,gabriel_bandeja36,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_036_04.jpg,WhatsApp Image 2026-11-23 at 7.54.25 PM (1).jpeg,gabriel_bandeja36,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_037_01.jpg,WhatsApp Image 2026-11-23 at 7.54.25 PM (2).jpeg,gabriel_bandeja36,gabriel,2026-11-23,maduro,rojo,0.25677675008773804,0.27133277951637635
+gabriel_037_04.jpg,WhatsApp Image 2026-11-23 at 7.54.25 PM (2).jpeg,gabriel_bandeja36,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_037_05.jpg,WhatsApp Image 2026-11-23 at 7.54.25 PM (2).jpeg,gabriel_bandeja36,gabriel,2026-11-23,maduro,rojo,0.42399513721466064,0.33563265059329983
+gabriel_038_02.jpg,WhatsApp Image 2026-11-23 at 7.54.25 PM (3).jpeg,gabriel_bandeja36,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_038_03.jpg,WhatsApp Image 2026-11-23 at 7.54.25 PM (3).jpeg,gabriel_bandeja36,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_039_01.jpg,WhatsApp Image 2026-11-23 at 7.54.25 PM (4).jpeg,gabriel_bandeja36,gabriel,2026-11-23,rojo,rojo,0.581832230091095,0.45688799481839504
+gabriel_039_02.jpg,WhatsApp Image 2026-11-23 at 7.54.25 PM (4).jpeg,gabriel_bandeja36,gabriel,2026-11-23,rojo,rojo,0.702351450920105,0.46030593386380364
+gabriel_040_01.jpg,WhatsApp Image 2026-11-23 at 7.54.25 PM.jpeg,gabriel_bandeja37,gabriel,2026-11-23,verde,verde,0.8172288537025452,0.848899498079528
+gabriel_040_04.jpg,WhatsApp Image 2026-11-23 at 7.54.25 PM.jpeg,gabriel_bandeja37,gabriel,2026-11-23,rojo,verde,0.5817922949790955,0.37375745073407396
+gabriel_040_06.jpg,WhatsApp Image 2026-11-23 at 7.54.25 PM.jpeg,gabriel_bandeja37,gabriel,2026-11-23,rojo,rojo,0.6569910049438477,0.8307741805648828
+gabriel_040_08.jpg,WhatsApp Image 2026-11-23 at 7.54.25 PM.jpeg,gabriel_bandeja37,gabriel,2026-11-23,rojo,rojo,0.8275753259658813,0.5818218005715048
+gabriel_040_10.jpg,WhatsApp Image 2026-11-23 at 7.54.25 PM.jpeg,gabriel_bandeja37,gabriel,2026-11-23,rojo,rojo,0.8512139320373535,0.7869593890670971
+gabriel_040_13.jpg,WhatsApp Image 2026-11-23 at 7.54.25 PM.jpeg,gabriel_bandeja37,gabriel,2026-11-23,maduro,maduro,0.7196130752563477,0.40428230997759756
+gabriel_040_15.jpg,WhatsApp Image 2026-11-23 at 7.54.25 PM.jpeg,gabriel_bandeja37,gabriel,2026-11-23,maduro,maduro,0.8073124885559082,0.5606081759819829
+gabriel_041_02.jpg,WhatsApp Image 2026-11-23 at 7.54.26 PM (1).jpeg,gabriel_bandeja38,gabriel,2026-11-23,maduro,maduro,0.5652762651443481,0.8639006446052492
+gabriel_042_01.jpg,WhatsApp Image 2026-11-23 at 7.54.26 PM (2).jpeg,gabriel_bandeja39,gabriel,2026-11-23,maduro,rojo,0.4056185483932495,0.8426026294107994
+gabriel_043_04.jpg,WhatsApp Image 2026-11-23 at 7.54.26 PM (3).jpeg,gabriel_bandeja40,gabriel,2026-11-23,verde,verde,0.6435421705245972,0.09287397739954757
+gabriel_044_02.jpg,WhatsApp Image 2026-11-23 at 7.54.26 PM.jpeg,gabriel_bandeja41,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_044_05.jpg,WhatsApp Image 2026-11-23 at 7.54.26 PM.jpeg,gabriel_bandeja41,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_045_03.jpg,WhatsApp Image 2026-11-23 at 7.54.27 PM (1).jpeg,gabriel_bandeja41,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_046_04.jpg,WhatsApp Image 2026-11-23 at 7.54.27 PM (2).jpeg,gabriel_bandeja41,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_047_02.jpg,WhatsApp Image 2026-11-23 at 7.54.27 PM (3).jpeg,gabriel_bandeja42,gabriel,2026-11-23,verde,verde,0.6006084084510803,0.09525818984920656
+gabriel_051_02.jpg,WhatsApp Image 2026-11-23 at 7.54.28 PM.jpeg,gabriel_bandeja42,gabriel,2026-11-23,rojo,rojo,0.40272608399391174,0.7700754042951217
+gabriel_051_04.jpg,WhatsApp Image 2026-11-23 at 7.54.28 PM.jpeg,gabriel_bandeja42,gabriel,2026-11-23,verde,verde,0.7522401809692383,0.7478043100097839
+gabriel_051_07.jpg,WhatsApp Image 2026-11-23 at 7.54.28 PM.jpeg,gabriel_bandeja42,gabriel,2026-11-23,rojo,rojo,0.7893291711807251,0.6633464442537926
+gabriel_051_09.jpg,WhatsApp Image 2026-11-23 at 7.54.28 PM.jpeg,gabriel_bandeja42,gabriel,2026-11-23,rojo,rojo,0.7645097970962524,0.8633204344934869
+gabriel_051_10.jpg,WhatsApp Image 2026-11-23 at 7.54.28 PM.jpeg,gabriel_bandeja42,gabriel,2026-11-23,rojo,rojo,0.6770704388618469,0.8616110720227526
+gabriel_051_11.jpg,WhatsApp Image 2026-11-23 at 7.54.28 PM.jpeg,gabriel_bandeja42,gabriel,2026-11-23,maduro,maduro,0.5950753092765808,0.642787002915719
+gabriel_051_12.jpg,WhatsApp Image 2026-11-23 at 7.54.28 PM.jpeg,gabriel_bandeja42,gabriel,2026-11-23,maduro,maduro,0.6976720690727234,0.651094872463196
+gabriel_051_15.jpg,WhatsApp Image 2026-11-23 at 7.54.28 PM.jpeg,gabriel_bandeja42,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_052_01.jpg,WhatsApp Image 2026-11-23 at 7.54.29 PM (1).jpeg,gabriel_bandeja42,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_053_03.jpg,WhatsApp Image 2026-11-23 at 7.54.29 PM (2).jpeg,gabriel_bandeja43,gabriel,2026-11-23,verde,verde,0.7096469402313232,0.06690918454178284
+gabriel_054_04.jpg,WhatsApp Image 2026-11-23 at 7.54.29 PM (3).jpeg,gabriel_bandeja44,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_054_05.jpg,WhatsApp Image 2026-11-23 at 7.54.29 PM (3).jpeg,gabriel_bandeja44,gabriel,2026-11-23,maduro,maduro,0.3839544653892517,0.8281981524869935
+gabriel_055_02.jpg,WhatsApp Image 2026-11-23 at 7.54.29 PM.jpeg,gabriel_bandeja45,gabriel,2026-11-23,verde,verde,0.6029258370399475,0.9633365497490228
+gabriel_055_03.jpg,WhatsApp Image 2026-11-23 at 7.54.29 PM.jpeg,gabriel_bandeja45,gabriel,2026-11-23,verde,verde,0.5189249515533447,0.26888455126602195
+gabriel_055_06.jpg,WhatsApp Image 2026-11-23 at 7.54.29 PM.jpeg,gabriel_bandeja45,gabriel,2026-11-23,rojo,rojo,0.8349084854125977,0.676576433280675
+gabriel_055_08.jpg,WhatsApp Image 2026-11-23 at 7.54.29 PM.jpeg,gabriel_bandeja45,gabriel,2026-11-23,rojo,rojo,0.47784754633903503,0.5584150560580278
+gabriel_055_09.jpg,WhatsApp Image 2026-11-23 at 7.54.29 PM.jpeg,gabriel_bandeja45,gabriel,2026-11-23,rojo,rojo,0.7321014404296875,0.5804519076063325
+gabriel_056_01.jpg,WhatsApp Image 2026-11-23 at 7.54.30 PM (1).jpeg,gabriel_bandeja46,gabriel,2026-11-23,maduro,maduro,0.2877296209335327,0.8280262874835943
+gabriel_056_02.jpg,WhatsApp Image 2026-11-23 at 7.54.30 PM (1).jpeg,gabriel_bandeja46,gabriel,2026-11-23,maduro,rojo,0.3544725775718689,0.6703874005519955
+gabriel_056_03.jpg,WhatsApp Image 2026-11-23 at 7.54.30 PM (1).jpeg,gabriel_bandeja46,gabriel,2026-11-23,maduro,verde,0.25698575377464294,0.7754672998888021
+gabriel_056_04.jpg,WhatsApp Image 2026-11-23 at 7.54.30 PM (1).jpeg,gabriel_bandeja46,gabriel,2026-11-23,maduro,rojo,0.36766916513442993,0.5913776434564516
+gabriel_057_03.jpg,WhatsApp Image 2026-11-23 at 7.54.30 PM (2).jpeg,gabriel_bandeja46,gabriel,2026-11-23,maduro,verde,0.6589089035987854,0.5690682134567933
+gabriel_058_02.jpg,WhatsApp Image 2026-11-23 at 7.54.30 PM (3).jpeg,gabriel_bandeja46,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_058_03.jpg,WhatsApp Image 2026-11-23 at 7.54.30 PM (3).jpeg,gabriel_bandeja46,gabriel,2026-11-23,maduro,verde,0.3812773823738098,0.4148942000848673
+gabriel_058_04.jpg,WhatsApp Image 2026-11-23 at 7.54.30 PM (3).jpeg,gabriel_bandeja46,gabriel,2026-11-23,maduro,verde,0.5310583114624023,0.38602441572534657
+gabriel_059_01.jpg,WhatsApp Image 2026-11-23 at 7.54.30 PM.jpeg,gabriel_bandeja46,gabriel,2026-11-23,maduro,maduro,0.3727618455886841,0.8539707669222932
+gabriel_059_03.jpg,WhatsApp Image 2026-11-23 at 7.54.30 PM.jpeg,gabriel_bandeja46,gabriel,2026-11-23,maduro,maduro,0.6342053413391113,0.3945005946852955
+gabriel_060_01.jpg,WhatsApp Image 2026-11-23 at 7.54.31 PM (1).jpeg,gabriel_bandeja46,gabriel,2026-11-23,rojo,rojo,0.655638575553894,0.5037683868863249
+gabriel_060_06.jpg,WhatsApp Image 2026-11-23 at 7.54.31 PM (1).jpeg,gabriel_bandeja46,gabriel,2026-11-23,maduro,rojo,0.4171842932701111,0.6576179895142015
+gabriel_061_03.jpg,WhatsApp Image 2026-11-23 at 7.54.31 PM (2).jpeg,gabriel_bandeja47,gabriel,2026-11-23,maduro,verde,0.30347535014152527,0.4387880382002347
+gabriel_061_04.jpg,WhatsApp Image 2026-11-23 at 7.54.31 PM (2).jpeg,gabriel_bandeja47,gabriel,2026-11-23,maduro,maduro,0.2788766026496887,0.6011718323652386
+gabriel_062_04.jpg,WhatsApp Image 2026-11-23 at 7.54.31 PM.jpeg,gabriel_bandeja47,gabriel,2026-11-23,maduro,maduro,0.35199597477912903,0.7116862193046974
+gabriel_062_05.jpg,WhatsApp Image 2026-11-23 at 7.54.31 PM.jpeg,gabriel_bandeja47,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_063_01.jpg,WhatsApp Image 2026-11-23 at 7.54.32 PM (1).jpeg,gabriel_bandeja47,gabriel,2026-11-23,rojo,rojo,0.831925630569458,0.7222650052432465
+gabriel_063_03.jpg,WhatsApp Image 2026-11-23 at 7.54.32 PM (1).jpeg,gabriel_bandeja47,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_063_05.jpg,WhatsApp Image 2026-11-23 at 7.54.32 PM (1).jpeg,gabriel_bandeja47,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_064_04.jpg,WhatsApp Image 2026-11-23 at 7.54.32 PM (2).jpeg,gabriel_bandeja48,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_065_01.jpg,WhatsApp Image 2026-11-23 at 7.54.32 PM.jpeg,gabriel_bandeja48,gabriel,2026-11-23,maduro,verde,0.3333691358566284,0.6512112552249264
+gabriel_065_02.jpg,WhatsApp Image 2026-11-23 at 7.54.32 PM.jpeg,gabriel_bandeja48,gabriel,2026-11-23,maduro,verde,0.6643146872520447,0.4800299511961761
+gabriel_065_03.jpg,WhatsApp Image 2026-11-23 at 7.54.32 PM.jpeg,gabriel_bandeja48,gabriel,2026-11-23,maduro,rojo,0.3497871160507202,0.7681702701829873
+gabriel_065_04.jpg,WhatsApp Image 2026-11-23 at 7.54.32 PM.jpeg,gabriel_bandeja48,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_066_01.jpg,WhatsApp Image 2026-11-23 at 7.54.33 PM (1).jpeg,gabriel_bandeja48,gabriel,2026-11-23,rojo,rojo,0.8706943988800049,0.7859772705990051
+gabriel_066_02.jpg,WhatsApp Image 2026-11-23 at 7.54.33 PM (1).jpeg,gabriel_bandeja48,gabriel,2026-11-23,maduro,verde,0.44116416573524475,0.3135558348067981
+gabriel_066_06.jpg,WhatsApp Image 2026-11-23 at 7.54.33 PM (1).jpeg,gabriel_bandeja48,gabriel,2026-11-23,maduro,rojo,0.30181485414505005,0.865467736071079
+gabriel_067_01.jpg,WhatsApp Image 2026-11-23 at 7.54.33 PM (2).jpeg,gabriel_bandeja49,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_067_04.jpg,WhatsApp Image 2026-11-23 at 7.54.33 PM (2).jpeg,gabriel_bandeja49,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_068_01.jpg,WhatsApp Image 2026-11-23 at 7.54.33 PM (3).jpeg,gabriel_bandeja49,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_068_03.jpg,WhatsApp Image 2026-11-23 at 7.54.33 PM (3).jpeg,gabriel_bandeja49,gabriel,2026-11-23,maduro,maduro,0.32985904812812805,0.38309627736049673
+gabriel_070_01.jpg,WhatsApp Image 2026-11-23 at 7.54.33 PM.jpeg,gabriel_bandeja49,gabriel,2026-11-23,maduro,verde,0.33515119552612305,0.6354790943083889
+gabriel_070_03.jpg,WhatsApp Image 2026-11-23 at 7.54.33 PM.jpeg,gabriel_bandeja49,gabriel,2026-11-23,maduro,maduro,0.31548601388931274,0.6307252015341657
+gabriel_071_06.jpg,WhatsApp Image 2026-11-23 at 7.54.34 PM (1).jpeg,gabriel_bandeja49,gabriel,2026-11-23,maduro,maduro,0.5021165609359741,0.7636920135204466
+gabriel_072_02.jpg,WhatsApp Image 2026-11-23 at 7.54.34 PM.jpeg,gabriel_bandeja49,gabriel,2026-11-23,maduro,no detectado,,
+gabriel_072_03.jpg,WhatsApp Image 2026-11-23 at 7.54.34 PM.jpeg,gabriel_bandeja49,gabriel,2026-11-23,maduro,maduro,0.5738658905029297,0.09528993299903096

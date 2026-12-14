@@ -1,0 +1,9 @@
+{
+ "fecha": "2026-12-10 20:09",
+ "python": "3.13.18",
+ "torch": "2.14.1+cu130",
+ "ultralytics": "8.4.218",
+ "onnxruntime": "1.32.0",
+ "gpu": "Tesla T4",
+ "cpu": "x86_64"
+}

@@ -1,0 +1,47 @@
+{
+ "modelo": "frutika-det-v1",
+ "tamano_onnx_mb": 12.18,
+ "publico_prueba": {
+  "fotos": 71,
+  "mAP50": 0.774,
+  "mAP50_95": 0.517,
+  "frutos_detectados": 0.829,
+  "detecciones_falsas_con_umbral": 351,
+  "error_grave": 0.002,
+  "a_revision": 0.127
+ },
+ "bandejas_propias": {
+  "fotos": 149,
+  "bandejas": 49,
+  "frutos_etiquetados": 737,
+  "frutos_detectados": 0.931,
+  "exactitud_aceptados": 0.855,
+  "error_grave": 0.018,
+  "a_revision": 0.166,
+  "exhaustividad_maduro": 0.497,
+  "exhaustividad_rojo": 0.704,
+  "exhaustividad_verde": 0.898
+ },
+ "umbral": {
+  "politica": "solo maduro",
+  "valor": 0.65,
+  "cumple_meta": true
+ },
+ "cpu_colab_ms_foto": 145.6,
+ "paridad_onnx": {
+  "coinciden_ultralytics": 1.0,
+  "coinciden_ultralytics_conf50": 1.0,
+  "coinciden_navegador": 0.969,
+  "coinciden_navegador_conf50": 0.97
+ },
+ "bandejas_propias_procedimiento_app": {
+  "error_grave": 0.014,
+  "a_revision": 0.164,
+  "exactitud_aceptados": 0.845,
+  "exhaustividad_maduro": 0.467,
+  "exhaustividad_rojo": 0.707,
+  "exhaustividad_verde": 0.898
+ },
+ "duplicados_que_cruzan": 26,
+ "entrenamiento_min": 14.8
+}
