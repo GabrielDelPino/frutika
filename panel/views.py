@@ -4,6 +4,8 @@ from datetime import datetime, time
 from decimal import Decimal, InvalidOperation
 from django.contrib import messages
 from django.contrib.auth import views as auth_views
+from django.contrib.auth.password_validation import validate_password
+from django.core.exceptions import ValidationError
 from django.db import transaction
 from django.db.models import Count, Q, Sum
 from django.http import FileResponse, HttpResponse
@@ -13,8 +15,9 @@ from django.utils.dateparse import parse_date
 from calidad import estados, reglas
 from calidad.alertas import revisar_lotes
 from calidad.models import (Alerta, Conflicto, Inspeccion, Lote, Mercado, RangoCalidad, Sincronizacion, SugerenciaVision,
-                            TipoDefecto, Variedad, VersionInspeccion, Foto, InspeccionDefecto)
+                            TipoDefecto, UmbralAlerta, Variedad, VersionInspeccion, Foto, InspeccionDefecto)
 from calidad.sync import NUMERICOS, foto_de_valores
+from core.models import Usuario
 from core.rls import con_cliente
 
 
@@ -332,6 +335,136 @@ def rangos(request):
     filas = [(p, nombre, actuales.get(p)) for p, nombre in RangoCalidad.PARAMETROS]
     return render(request, 'panel/rangos.html', {'variedades': Variedad.objects.all(), 'variedad': variedad,
                                                  'filas': filas, 'mercados': Mercado.objects.all()})
+
+
+# ---------------------------------------------------------------- UC-18: umbrales de alerta
+
+def _porcentaje(txt, nombre):
+    """Umbral escrito en el formulario: número entre 0 y 100 (más de 0); acepta coma o punto decimal."""
+    txt = txt.strip().replace(',', '.')
+    if not txt:
+        raise ValueError(f'{nombre}: escriba el porcentaje máximo de defectos')
+    try:
+        v = Decimal(txt)
+    except InvalidOperation:
+        raise ValueError(f'{nombre}: «{txt.replace(".", ",")}» no es un número') from None
+    if not v.is_finite() or not (0 < v <= 100):
+        raise ValueError(f'{nombre}: el umbral debe ser mayor que 0 y no superar 100 %')
+    return v.quantize(Decimal('0.01'))
+
+
+@con_cliente('configurar')
+def umbrales(request):
+    """El administrador define, por variedad, el porcentaje de defectos de un lote sobre el cual se genera una alerta."""
+    variedades = list(Variedad.objects.all())
+    actuales = {}
+    for u in UmbralAlerta.objects.order_by('id'):
+        actuales.setdefault(u.variedad_id, u)
+    if request.method == 'POST':
+        try:
+            with transaction.atomic():
+                for v in variedades:
+                    txt = request.POST.get(f'umbral_{v.id}', '')
+                    activo = request.POST.get(f'activo_{v.id}') == 'on'
+                    u = actuales.get(v.id)
+                    if not txt.strip() and u is None and not activo:
+                        continue   # variedad sin umbral y sin pedir uno
+                    valor = _porcentaje(txt, v.nombre)
+                    if u is None:
+                        UmbralAlerta.objects.create(cliente_id=request.user.cliente_id, variedad=v, defectos_pct_max=valor, activo=activo)
+                    else:
+                        UmbralAlerta.objects.filter(pk=u.pk).update(defectos_pct_max=valor, activo=activo)
+            messages.success(request, 'Umbrales de alerta guardados. Se aplican a los lotes desde la próxima inspección que se sincronice.')
+            return redirect('umbrales')
+        except ValueError as e:
+            messages.error(request, f'No se guardó: {e}')
+    filas = [(v, actuales.get(v.id)) for v in variedades]
+    return render(request, 'panel/umbrales.html', {'filas': filas})
+
+
+# ---------------------------------------------------------------- UC-19: usuarios y roles
+
+ROLES = Usuario.Rol.choices
+
+
+def _usuarios_del_cliente(request):
+    """Los usuarios no tienen RLS: el aislamiento entre clientes se aplica aquí, filtrando por el cliente de quien administra."""
+    return Usuario.objects.filter(cliente_id=request.user.cliente_id)
+
+
+def _clave_valida(clave, clave2, usuario=None):
+    if clave != clave2:
+        raise ValueError('las dos contraseñas no coinciden')
+    try:
+        validate_password(clave, usuario)
+    except ValidationError as e:
+        raise ValueError(' '.join(e.messages)) from None
+
+
+@con_cliente('configurar')
+def usuarios(request):
+    lista = _usuarios_del_cliente(request).order_by('-is_active', 'rol', 'username')
+    return render(request, 'panel/usuarios.html', {'usuarios': lista})
+
+
+@con_cliente('configurar')
+def usuario_nuevo(request):
+    datos = {'username': '', 'first_name': '', 'last_name': '', 'email': '', 'rol': 'operario'}
+    if request.method == 'POST':
+        datos = {k: request.POST.get(k, '').strip() for k in datos}
+        try:
+            if datos['rol'] not in dict(ROLES):
+                raise ValueError('elija uno de los cinco roles de la lista')
+            u = Usuario(username=datos['username'], first_name=datos['first_name'], last_name=datos['last_name'],
+                        email=datos['email'], rol=datos['rol'], cliente_id=request.user.cliente_id)
+            try:
+                u.full_clean(exclude=['password'])
+            except ValidationError as e:
+                raise ValueError(' '.join(m for ms in e.message_dict.values() for m in ms)) from None
+            _clave_valida(request.POST.get('clave', ''), request.POST.get('clave2', ''), u)
+            u.set_password(request.POST['clave'])
+            u.save()
+            messages.success(request, f'Usuario «{u.username}» creado con el rol {u.get_rol_display()}.')
+            return redirect('usuarios')
+        except ValueError as e:
+            messages.error(request, f'No se creó: {e}')
+    return render(request, 'panel/usuario_form.html', {'u': None, 'datos': datos, 'roles': ROLES})
+
+
+@con_cliente('configurar')
+def usuario_editar(request, pk):
+    u = get_object_or_404(_usuarios_del_cliente(request), pk=pk)
+    propio = u.pk == request.user.pk
+    if request.method == 'POST':
+        accion = request.POST.get('accion', 'datos')
+        try:
+            if accion == 'clave':
+                _clave_valida(request.POST.get('clave', ''), request.POST.get('clave2', ''), u)
+                u.set_password(request.POST['clave'])
+                u.save(update_fields=['password'])
+                messages.success(request, f'Contraseña de «{u.username}» restablecida.')
+            else:
+                rol = request.POST.get('rol', u.rol)
+                activo = request.POST.get('activo') == 'on'
+                if rol not in dict(ROLES):
+                    raise ValueError('elija uno de los cinco roles de la lista')
+                # Quien administra no puede degradarse ni desactivarse: así el packing siempre conserva un administrador activo.
+                if propio and (rol != u.rol or not activo):
+                    raise ValueError('no puede cambiar su propio rol ni desactivar su propia cuenta; pídaselo a otro administrador')
+                u.first_name = request.POST.get('first_name', '').strip()
+                u.last_name = request.POST.get('last_name', '').strip()
+                u.email = request.POST.get('email', '').strip()
+                u.rol, u.is_active = rol, activo
+                try:
+                    u.full_clean(exclude=['password'])
+                except ValidationError as e:
+                    raise ValueError(' '.join(m for ms in e.message_dict.values() for m in ms)) from None
+                u.save(update_fields=['first_name', 'last_name', 'email', 'rol', 'is_active'])
+                messages.success(request, f'Usuario «{u.username}» actualizado: {u.get_rol_display()}, {"activo" if u.is_active else "desactivado"}.')
+            return redirect('usuario_editar', pk=u.pk)
+        except ValueError as e:
+            messages.error(request, f'No se guardó: {e}')
+    return render(request, 'panel/usuario_form.html', {'u': u, 'propio': propio, 'datos': None, 'roles': ROLES})
 
 
 @con_cliente('consultar')
