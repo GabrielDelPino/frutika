@@ -90,7 +90,9 @@ img.foto{max-width:220px;border-radius:10px;margin:4px}
 <a class="enlace" href="{% url 'alertas' %}" {% if u == 'alertas' %}aria-current="page"{% endif %}>Alertas</a>
 <a class="enlace" href="{% url 'trazabilidad' %}" {% if u == 'trazabilidad' %}aria-current="page"{% endif %}>Trazabilidad</a>
 <a class="enlace" href="{% url 'asistente' %}" {% if u == 'asistente' %}aria-current="page"{% endif %}>Asistente</a>
-{% if user.rol == 'administrador' %}<a class="enlace config" href="{% url 'rangos' %}" {% if u == 'rangos' %}aria-current="page"{% endif %}>Rangos</a>{% endif %}
+{% if user.rol == 'administrador' %}<a class="enlace config" href="{% url 'rangos' %}" {% if u == 'rangos' %}aria-current="page"{% endif %}>Rangos</a>
+<a class="enlace config" href="{% url 'umbrales' %}" {% if u == 'umbrales' %}aria-current="page"{% endif %}>Umbrales</a>
+<a class="enlace config" href="{% url 'usuarios' %}" {% if u == 'usuarios' or u == 'usuario_nuevo' or u == 'usuario_editar' %}aria-current="page"{% endif %}>Usuarios</a>{% endif %}
 <span class="der"><span class="quien"><b>{{ user.get_full_name|default:user.username }}</b><span>{{ user.get_rol_display }} · {{ user.cliente }}</span></span>
 <form method="post" action="{% url 'salir' %}">{% csrf_token %}<button>Salir</button></form></span></nav>{% endwith %}{% endif %}
 <main>{% for m in messages %}<div class="msg {{ m.tags }}">{{ m }}</div>{% endfor %}{% block contenido %}{% endblock %}</main>

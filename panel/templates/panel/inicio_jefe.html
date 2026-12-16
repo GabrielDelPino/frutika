@@ -18,7 +18,7 @@
 <h2>Rangos vigentes por variedad</h2>
 <table><tr><th>Variedad</th>{% for c in cabeceras %}<th>{{ c }}</th>{% endfor %}</tr>
 {% for nombre, celdas in filas %}<tr><td><b>{{ nombre }}</b></td>{% for c in celdas %}<td>{{ c }}</td>{% endfor %}</tr>{% endfor %}</table>
-<p><small>Valores de ejemplo para el prototipo: cada packing define los suyos.</small> <a class="boton" href="{% url 'rangos' %}">Editar rangos</a></p>
+<p><small>Valores de ejemplo para el prototipo: cada packing define los suyos.</small> <a class="boton" href="{% url 'rangos' %}">Editar rangos</a> <a class="boton" href="{% url 'umbrales' %}">Umbrales de alerta</a> <a class="boton" href="{% url 'usuarios' %}">Usuarios y roles</a></p>
 <h2>Tolerancias por destino</h2>
 <table><tr><th>Destino</th><th>Inspección SAG</th><th>Calidad máx.</th><th>Condición máx.</th><th>Total máx.</th><th>Calibre mín.</th></tr>
 {% for m in mercados %}<tr><td>{{ m }}</td><td>{{ m.get_inspeccion_sag_display }}</td><td>{{ m.tolerancia_calidad_pct }} %</td><td>{{ m.tolerancia_condicion_pct }} %</td><td>{{ m.tolerancia_total_pct }} %</td><td>{{ m.calibre_min_mm|default:"—" }} mm</td></tr>{% endfor %}</table>

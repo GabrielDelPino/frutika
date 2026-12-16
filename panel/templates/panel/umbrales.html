@@ -1,0 +1,9 @@
+{% extends 'panel/base.html' %}{% block titulo %}Umbrales de alerta{% endblock %}{% block contenido %}
+<h1>Umbrales de alerta por variedad</h1>
+<p><small>Se genera una alerta cuando el promedio de defectos de un lote (calidad más condición) supera el umbral de su variedad. Puede escribir coma o punto decimal.</small></p>
+<form method="post" class="caja">{% csrf_token %}<table><tr><th>Variedad</th><th>Defectos máximos del lote (%)</th><th>Alerta activa</th></tr>
+{% for v, u in filas %}<tr><td>{{ v }}</td><td><input name="umbral_{{ v.id }}" aria-label="{{ v }}, defectos máximos del lote en porcentaje" value="{% if u %}{{ u.defectos_pct_max|stringformat:'s' }}{% endif %}" size="7" inputmode="decimal" placeholder="Sin umbral"></td>
+<td><label><input type="checkbox" name="activo_{{ v.id }}" {% if u and u.activo %}checked{% endif %}> Activa</label></td></tr>
+{% empty %}<tr><td colspan="3">No hay variedades registradas.</td></tr>{% endfor %}</table>
+<p><small>Una variedad sin umbral no genera alertas. Si desmarca «Activa», el umbral se conserva pero deja de generar alertas.</small></p>
+<p><button>Guardar umbrales</button> <a class="boton" href="{% url 'alertas' %}">Ver alertas</a></p></form>{% endblock %}

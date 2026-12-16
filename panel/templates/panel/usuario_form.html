@@ -1,0 +1,30 @@
+{% extends 'panel/base.html' %}{% block titulo %}{% if u %}Editar usuario{% else %}Crear usuario{% endif %}{% endblock %}{% block contenido %}
+{% if u %}<h1>Editar usuario «{{ u.username }}»</h1>{% else %}<h1>Crear usuario</h1>{% endif %}
+<p><a href="{% url 'usuarios' %}">← Volver a usuarios</a></p>
+{% if u %}
+<form method="post" class="caja">{% csrf_token %}<input type="hidden" name="accion" value="datos">
+<p><label>Nombre<br><input name="first_name" value="{{ u.first_name }}" maxlength="150"></label></p>
+<p><label>Apellido<br><input name="last_name" value="{{ u.last_name }}" maxlength="150"></label></p>
+<p><label>Correo<br><input type="email" name="email" value="{{ u.email }}" maxlength="254"></label></p>
+<p><label>Rol<br><select name="rol" {% if propio %}aria-describedby="nota-propio"{% endif %}>{% for k, nombre in roles %}<option value="{{ k }}" {% if k == u.rol %}selected{% endif %}>{{ nombre }}</option>{% endfor %}</select></label></p>
+<p><label><input type="checkbox" name="activo" {% if u.is_active %}checked{% endif %}> Cuenta activa</label></p>
+{% if propio %}<p id="nota-propio"><small>Es su propia cuenta: no puede cambiar su rol ni desactivarla.</small></p>{% endif %}
+<p><small>Si desactiva la cuenta, la persona ya no puede ingresar al panel ni a la tablet. Sus registros se conservan.</small></p>
+<p><button>Guardar cambios</button></p></form>
+<h2>Restablecer contraseña</h2>
+<form method="post" class="caja">{% csrf_token %}<input type="hidden" name="accion" value="clave">
+<p><label>Nueva contraseña (mínimo 8 caracteres)<br><input type="password" name="clave" autocomplete="new-password" required></label></p>
+<p><label>Repetir la contraseña<br><input type="password" name="clave2" autocomplete="new-password" required></label></p>
+<p><button>Restablecer contraseña</button></p></form>
+{% else %}
+<form method="post" class="caja">{% csrf_token %}
+<p><label>Usuario (para ingresar)<br><input name="username" value="{{ datos.username }}" maxlength="150" required autocapitalize="none"></label></p>
+<p><label>Nombre<br><input name="first_name" value="{{ datos.first_name }}" maxlength="150"></label></p>
+<p><label>Apellido<br><input name="last_name" value="{{ datos.last_name }}" maxlength="150"></label></p>
+<p><label>Correo<br><input type="email" name="email" value="{{ datos.email }}" maxlength="254"></label></p>
+<p><label>Rol<br><select name="rol">{% for k, nombre in roles %}<option value="{{ k }}" {% if k == datos.rol %}selected{% endif %}>{{ nombre }}</option>{% endfor %}</select></label></p>
+<p><label>Contraseña inicial (mínimo 8 caracteres)<br><input type="password" name="clave" autocomplete="new-password" required></label></p>
+<p><label>Repetir la contraseña<br><input type="password" name="clave2" autocomplete="new-password" required></label></p>
+<p><small>El usuario queda en el mismo packing que usted.</small></p>
+<p><button>Crear usuario</button></p></form>
+{% endif %}{% endblock %}
