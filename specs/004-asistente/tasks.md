@@ -1,7 +1,7 @@
 # Tareas · 004 Asistente propio y requisitos del SAG
 
 Spec: [spec.md](spec.md). Plan: [plan.md](plan.md).
-Estado: en implementación parcial. Implementación autorizada: T-004-02 a T-004-05 (2026-12-07) T-004-06, la pantalla del panel (2026-12-08), y T-004-07, la tablet (2026-12-08), por Gabriel Del Pino. No autorizadas: T-004-08 a T-004-10 ni el despliegue.
+Estado: en implementación parcial. Implementación autorizada: T-004-02 a T-004-05 (2026-12-07) T-004-06, la pantalla del panel (2026-12-08), y T-004-07, la tablet (2026-12-08), por Gabriel Del Pino. T-004-09 ejecutada en parte por Gabriel Del Pino (evaluación del 2026-12-15 y 2026-12-16). No autorizadas: T-004-08 y T-004-10 ni el despliegue.
 No ejecutar tareas de código por el hecho de aparecer aquí.
 
 - [ ] T-004-01 — Cerrar las decisiones críticas con el equipo (DP-004-01, 02, 05 y 06) y validar el cuestionario con Alan Rifo (DP-004-08).
@@ -46,7 +46,7 @@ No ejecutar tareas de código por el hecho de aparecer aquí.
   - Depende de: T-004-04, T-004-05, T-004-06.
   - Avance 2026-12-08: el catálogo (`/api/catalogo/`) trae `requisitos_sag` por destino (inspección, región del huerto en EE. UU., etiquetado y envase, y resumen de plagas con cantidad y ejemplos), calculado por `asistente/resumen.py`; la app lo muestra en un desplegable bajo el destino, sin red; `sw.js` pasó de v7 a v8. El destino se vincula con `Mercado.pais_sag` y, si está vacío, por coincidencia exacta del nombre del destino con el país de la ficha (propuesta añadida al implementar, para no exigir una migración de datos en Azure; reversible). Las tablets con un catálogo antiguo no muestran el resumen hasta sincronizar.
   - Hecho cuando: las pruebas nuevas y la regresión existente pasan, y el número real queda en `validation.md`.
-- [ ] T-004-09 — Ejecutar la evaluación del asistente con el set de preguntas y registrar los resultados.
+- [ ] T-004-09 — Ejecutar la evaluación del asistente con el set de preguntas y registrar los resultados. Ejecutada en parte el 2026-12-15 y 2026-12-16 por Gabriel Del Pino: 33 de 45 preguntas, metas no alcanzadas; no se hizo la revisión de Alan; ver `validation.md`.
   - RF: RF-004-01, RF-004-02, RF-004-05, RF-004-07.
   - Depende de: T-004-04, T-004-05, T-004-06.
   - Hecho cuando: Gabriel y Alan evalúan por separado, se resuelven los desacuerdos y los resultados reales quedan en `validation.md`.
@@ -71,7 +71,7 @@ No ejecutar tareas de código por el hecho de aparecer aquí.
 | 2026-12-07 | Verificación | `PGPASSWORD=frutika python -m pytest` (cloud, PostgreSQL 16) | 85 passed en 63,67 s (37 de la base + 48 nuevas). Al probar el motor con el cuestionario aparecieron 4 fallos reales (un `envío` activaba transporte; `lote de 80 unidades` se leía como consulta de lote; `objetaron` no se reconocía; faltaba la regla de dos especies en transporte) y se corrigieron con prueba de regresión. No se ejecutaron `node pruebas/js/reglas.test.mjs` ni el recorrido sin conexión |
 
 ## Reanudación
-Última acción real: tablet (T-004-07) el 2026-12-08 (pytest 106 passed en base de prueba, `node` 18 casos, recorrido sin conexión OK). Siguiente paso: decidir cómo mostrarlo en la demo del 9-12; pedir autorización para T-004-09 (evaluación), T-004-10 y el despliegue. Fase permitida: implementar hasta T-004-07. Bloqueos: ninguno crítico; pendientes DP-004-03 y 04; DP-004-07 cerrada; DP-004-08 no bloquea.
+Última acción real: tablet (T-004-07) el 2026-12-08 (pytest 106 passed en base de prueba, `node` 18 casos, recorrido sin conexión OK). Siguiente paso: decidir cómo mostrarlo en la demo del 9-12; pedir autorización para T-004-09 (evaluación), T-004-10 y el despliegue. Evaluación del asistente ejecutada en parte el 2026-12-15 y 2026-12-16 (33 de 45 preguntas); ver `validation.md`. Fase permitida: implementar hasta T-004-07. Bloqueos: ninguno crítico; pendientes DP-004-03 y 04; DP-004-07 cerrada; DP-004-08 no bloquea.
 
 ## Aceptación del usuario
 Pendiente; no marcarla automáticamente después de ejecutar tests.
