@@ -25,7 +25,8 @@
  "umbral": {
   "politica": "solo maduro",
   "valor": 0.65,
-  "cumple_meta": true
+  "cumple_meta": true,
+  "nota": "Valor sugerido por el cuaderno el 10-12-2026; los resultados de 'bandejas_propias' son con este umbral. El umbral usado por la aplicación es 0,725 (ver 'umbral_decidido')."
  },
  "cpu_colab_ms_foto": 145.6,
  "paridad_onnx": {
@@ -43,5 +44,15 @@
   "exhaustividad_verde": 0.898
  },
  "duplicados_que_cruzan": 26,
- "entrenamiento_min": 14.8
+ "entrenamiento_min": 14.8,
+ "umbral_decidido": {
+  "valor": 0.725,
+  "politica": "solo maduro",
+  "error_grave_bandejas_propias": 0.009,
+  "a_revision_de_frutos_detectados": 0.227,
+  "error_grave_sesion_alan": 0.007,
+  "error_grave_sesion_gabriel": 0.015,
+  "error_grave_procedimiento_app": 0.007,
+  "fuente": "specs/005-vision-madurez/spec.md, DP-005-02; calculado desde tablas/propias_emparejamiento.csv"
+ }
 }
