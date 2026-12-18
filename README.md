@@ -1,49 +1,113 @@
 # Frutika · Prototipo
 
 Control de calidad de arándano en packing: registro en tablet **sin conexión**, sincronización sin pérdidas ni
-duplicados, panel web con trazabilidad y aislamiento entre clientes. Proyecto de título TIHI84, INACAP
-(Gabriel Del Pino y Alan Rifo).
+duplicados, panel web con trazabilidad, asistente propio que cita sus fuentes y aislamiento entre clientes.
+Proyecto de título TIHI84, INACAP (Gabriel Del Pino y Alan Rifo).
+
+Repositorio: https://github.com/GabrielDelPino/frutika
 
 | Parte | Tecnología | Dirección |
 |---|---|---|
-| App de terreno (PWA) | HTML, CSS y JavaScript; IndexedDB y service worker | `/app/` |
+| App de terreno (PWA) | HTML, CSS y JavaScript; IndexedDB, service worker y visión con ONNX Runtime Web | `/app/` |
 | Prueba de almacenamiento persistente | Página independiente | `/prueba/` |
-| Panel web | Django 5.2 (plantillas) | `/panel/` |
-| API | Django REST Framework 3.16 | `/api/` |
+| Panel web y asistente | Django 5.2 (plantillas) | `/panel/` |
+| API | Django REST Framework 3.18 | `/api/` |
 | Base de datos | PostgreSQL 18 con seguridad por filas (RLS) | — |
 
-## Levantarlo en un notebook (Windows, Mac o Linux)
+## Requisitos
 
-1. Instale **Docker Desktop** (https://www.docker.com/products/docker-desktop/) y ábralo.
-2. Descargue el código: `git clone <url-del-repositorio>` y entre a la carpeta `frutika`.
-3. Copie `.env.example` como `.env` y cambie `DJANGO_SECRET_KEY` por una frase larga.
-4. Ejecute:
+- **Docker Desktop** (Windows, Mac o Linux): https://www.docker.com/products/docker-desktop/
+- **Git**, para descargar el código.
+- Opcional, solo para las pruebas: Python 3.13 o superior y Node 22.
+
+## Instalación y ejecución con Docker
+
+1. Abra Docker Desktop.
+2. Descargue el código y entre a la carpeta:
+   ```
+   git clone https://github.com/GabrielDelPino/frutika.git
+   cd frutika
+   ```
+3. Configure el entorno: copie `.env.example` como `.env` y cambie `DJANGO_SECRET_KEY` por una frase larga y
+   aleatoria (ver la sección Configuración).
+4. Levante los servicios:
    ```
    docker compose up -d --build
    ```
-   La primera vez tarda unos minutos. Crea la base, aplica las migraciones y carga datos de demostración.
-5. Obtenga la dirección HTTPS pública (cambia cada vez que se reinicia el túnel):
+   La primera vez tarda unos minutos. Crea la base, aplica las migraciones y carga los datos de demostración.
+5. Cargue la base de requisitos del SAG que usa el asistente (27 fichas):
+   ```
+   docker compose exec web python manage.py cargar_requisitos_sag
+   ```
+6. Abra el panel en `http://localhost:8000/panel/` y la app de terreno en `http://localhost:8000/app/`.
+7. Para probar desde un celular se necesita HTTPS. Obtenga la dirección pública del túnel (cambia cada vez que se
+   reinicia):
    ```
    docker compose logs tunel
    ```
    Busque una línea como `https://palabras-al-azar.trycloudflare.com`.
-6. En el notebook también funciona `http://localhost:8000/panel/`.
 
 Para detener: `docker compose down` (los datos se conservan). Para borrar todo y empezar de cero: `docker compose down -v`.
 
-## Usuarios de demostración (clave `frutika2026`)
+## Configuración
+
+Las variables están en `.env` (no se sube al repositorio; el modelo es `.env.example`):
+
+| Variable | Para qué sirve |
+|---|---|
+| `DJANGO_SECRET_KEY` | Clave secreta de Django. Obligatorio cambiarla. |
+| `DJANGO_DEBUG` | `0` en uso normal; `1` solo para desarrollo. |
+| `DJANGO_ALLOWED_HOSTS` | Dominios desde los que se puede abrir el sistema. |
+| `DJANGO_CSRF_ORIGINS` | Orígenes permitidos para los formularios (incluye el túnel HTTPS). |
+| `DB_NAME`, `DB_USER`, `DB_PASSWORD` | Base de datos y usuario de la aplicación (sin privilegios de superusuario, para que se aplique RLS). |
+| `POSTGRES_PASSWORD` | Clave del superusuario de PostgreSQL dentro del contenedor. |
+
+Los rangos de calidad, las tolerancias por destino, los umbrales de alerta y los usuarios se configuran después
+desde el panel, con el rol de jefe de calidad (administrador).
+
+## Ejecución sin Docker (opcional)
+
+Con PostgreSQL 16 o superior instalado:
+
+```
+psql -U postgres -f db/init.sql                  # crea el rol y la base de la aplicación
+python -m venv .venv && source .venv/bin/activate   # en Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+python manage.py migrate
+python manage.py cargar_demo
+python manage.py cargar_requisitos_sag
+python manage.py runserver                       # para desarrollo, defina antes DJANGO_DEBUG=1
+```
+
+## Usuarios de demostración
+
+`cargar_demo` crea dos packings de ejemplo con un usuario por rol. La clave de todos es la de demostración definida
+en `core/management/commands/cargar_demo.py` (constante `CLAVE`); úsela solo en pruebas y cámbiela en cualquier
+instalación con datos reales.
 
 | Usuario | Rol | Dónde |
 |---|---|---|
 | `recepcion` | Recepcionista (registra la llegada del lote: guía, peso, bins, cuartel) | App de terreno |
-| `operario1`, `operario2` | Operario | App de terreno |
-| `supervisor` | Supervisor (consulta, corrige, revisa alertas) | Panel y app |
-| `gerente` | Gerente (consulta) | Panel |
-| `admin` | Jefe de calidad (administrador) (rangos) | Panel |
-| `operario1_b`, `supervisor_b`, … | Mismos roles en un segundo cliente | Para probar el aislamiento |
+| `operario1`, `operario2` | Operario de control de calidad | App de terreno |
+| `supervisor` | Supervisor (consulta, corrige con motivo, revisa alertas, usa el asistente) | Panel |
+| `gerente` | Gerente (resumen y consultas) | Panel |
+| `admin` | Jefe de calidad (administrador: rangos, umbrales y usuarios) | Panel |
+| `recepcion_b`, `operario1_b`, `supervisor_b`, … | Mismos roles en un segundo packing | Para probar el aislamiento |
 
 Los rangos, tolerancias por mercado y el catálogo de defectos son **valores de ejemplo** (basados en la pantalla
 de calidad del packing visitado), por validar con el asesor agronómico.
+
+## Uso básico
+
+1. **Recepción** (`/app/`, recepcionista): registra el lote que llega; queda pendiente de inspección.
+2. **Inspección** (`/app/`, operario): elige el lote y el destino, ingresa la muestra y los defectos en gramos y,
+   si quiere, toma una foto para la sugerencia de madurez. La app calcula el resultado (aprobado u objetado) y
+   guarda en la tablet aunque no haya red; al volver la conexión sincroniza.
+3. **Revisión** (`/panel/`, supervisor): inspecciones, detalle, corrección con motivo e historial de versiones,
+   alertas por lote, lotes, trazabilidad con exportación CSV y asistente.
+4. **Resumen** (`/panel/`, gerente) y **configuración** (`/panel/`, jefe de calidad: rangos, umbrales y usuarios).
+
+El manual de usuario completo se entrega junto con el informe del proyecto.
 
 ## Pruebas en los celulares
 
