@@ -89,7 +89,7 @@ instalación con datos reales.
 |---|---|---|
 | `recepcion` | Recepcionista (registra la llegada del lote: guía, peso, bins, cuartel) | App de terreno |
 | `operario1`, `operario2` | Operario de control de calidad | App de terreno |
-| `supervisor` | Supervisor (consulta, corrige con motivo, revisa alertas, usa el asistente) | Panel |
+| `supervisor` | Supervisor (consulta, corrige con motivo, revisa alertas, usa el asistente) | Panel y app |
 | `gerente` | Gerente (resumen y consultas) | Panel |
 | `admin` | Jefe de calidad (administrador: rangos, umbrales y usuarios) | Panel |
 | `recepcion_b`, `operario1_b`, `supervisor_b`, … | Mismos roles en un segundo packing | Para probar el aislamiento |
@@ -153,8 +153,8 @@ python pruebas/e2e/accesibilidad.py http://127.0.0.1:8000                      #
 ```
 
 Los resultados están en `pruebas/evidencias/carga_azure/`, `pruebas/evidencias/sincronizacion/` y en los JSON
-`requisitos_app_*` y `accesibilidad_*` de `pruebas/evidencias/`. Con PostgreSQL 18.6 y Python 3.14 pasan las 37
-pruebas de pytest.
+`requisitos_app_*` y `accesibilidad_*` de `pruebas/evidencias/`. Con PostgreSQL 18.6 y Python 3.14, en esa fecha
+pasaban las 37 pruebas de pytest.
 
 La integración continua (`.github/workflows/ci.yml`) corre lo mismo en cada push a `main`, con PostgreSQL real
 para probar RLS, y busca secretos con gitleaks. Dependabot revisa dependencias cada semana.
