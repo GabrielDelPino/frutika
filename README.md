@@ -107,7 +107,7 @@ de calidad del packing visitado), por validar con el asesor agronómico.
    alertas por lote, lotes, trazabilidad con exportación CSV y asistente.
 4. **Resumen** (`/panel/`, gerente) y **configuración** (`/panel/`, jefe de calidad: rangos, umbrales y usuarios).
 
-El manual de usuario completo se entrega junto con el informe del proyecto.
+El manual de usuario completo, con capturas por rol, está en [`docs/Frutika_Manual_de_usuario.pdf`](docs/Frutika_Manual_de_usuario.pdf).
 
 ## Pruebas en los celulares
 
